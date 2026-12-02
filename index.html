@@ -1225,8 +1225,6 @@ text-rendering: geometricPrecision;
 }
 
 
-
-
 /* ===== WELCOME TITLE SMOOTH COLOR ANIMATION ===== */
 
 #homePage .banner h2.welcome-title {
@@ -1238,50 +1236,52 @@ text-rendering: geometricPrecision;
 
   background: none !important;
   background-image: none !important;
+
   -webkit-background-clip: border-box !important;
   background-clip: border-box !important;
 
   animation: welcomeTitleSmooth 8s ease-in-out infinite alternate !important;
 
   text-shadow: none !important;
--webkit-text-stroke: 1px #000000 !important;
-paint-order: stroke fill !important;
-}
-
-@keyframes welcomeTitleSmooth {
-  0% {
-    color: #B5D8FF !important;
-    -webkit-text-fill-color: #B5D8FF !important;
-  }
-
-  25% {
-    color: #D2BFFF !important;
-    -webkit-text-fill-color: #D2BFFF !important;
-  }
-
-  50% {
-    color: #FFBFD8 !important;
-    -webkit-text-fill-color: #FFBFD8 !important;
-  }
-
-  75% {
-    color: #FFD6A5 !important;
-    -webkit-text-fill-color: #FFD6A5 !important;
-  }
-
-  100% {
-  color: #A9E6CF !important;
-  -webkit-text-fill-color: #A9E6CF !important;
-}
-
-} /* welcomeTitleSmooth শেষ */
-
-#homePage .banner h2.welcome-title {
   -webkit-text-stroke: 1.3px #000000 !important;
   paint-order: stroke fill !important;
 }
+
+/* ===== TITLE COLOR KEYFRAMES ===== */
+
+@keyframes welcomeTitleSmooth {
+
+  0% {
+    color: #B5D8FF;
+    -webkit-text-fill-color: #B5D8FF;
+  }
+
+  25% {
+    color: #D2BFFF;
+    -webkit-text-fill-color: #D2BFFF;
+  }
+
+  50% {
+    color: #FFBFD8;
+    -webkit-text-fill-color: #FFBFD8;
+  }
+
+  75% {
+    color: #FFD6A5;
+    -webkit-text-fill-color: #FFD6A5;
+  }
+
+  100% {
+    color: #A9E6CF;
+    -webkit-text-fill-color: #A9E6CF;
+  }
+}
+
+/* ===== TECHNIQUE TEXT & ICON COLOR ===== */
+
 .technique-item span {
   color: #FB923C !important;
+  -webkit-text-fill-color: #FB923C !important;
 }
 
 .technique-item svg {
@@ -1289,119 +1289,6 @@ paint-order: stroke fill !important;
 }
 
 
-/* ===== SAME ANIMATED BANNER IN DARK & LIGHT MODE ===== */
-
-#homePage .banner {
-  background: transparent !important;
-  background-image: none !important;
-  border: 1px solid rgba(255,255,255,0.8) !important;
-  box-shadow: 0 5px 18px rgba(0,0,0,0.15) !important;
-  color: #ffffff !important;
-}
-
-
-/* WELCOME TITLE */
-
-#homePage .banner h2.welcome-title {
-  color: #B5D8FF !important;
-  -webkit-text-fill-color: #B5D8FF !important;
-  -webkit-text-stroke: 1.3px #000000 !important;
-  paint-order: stroke fill !important;
-  text-shadow: 1px 2px 3px rgba(0,0,0,0.4) !important;
-  animation: welcomeTitleSmooth 8s ease-in-out infinite alternate !important;
-}
-
-
-/* FEATURE ICON COLORS */
-
-#homePage .banner .feature-item:nth-child(1) svg {
-  color: #00BFFF !important;
-  stroke: #00BFFF !important;
-}
-
-#homePage .banner .feature-item:nth-child(2) svg {
-  color: #FFD000 !important;
-  stroke: #FFD000 !important;
-}
-
-#homePage .banner .feature-item:nth-child(3) svg {
-  color: #00E5A0 !important;
-  stroke: #00E5A0 !important;
-}
-
-#homePage .banner .feature-item:nth-child(4) svg {
-  color: #C000FF !important;
-  stroke: #C000FF !important;
-}
-
-#homePage .banner .feature-item:nth-child(5) svg {
-  color: #FF168A !important;
-  stroke: #FF168A !important;
-}
-
-/* SIXTH TECHNIQUE ITEM */
-
-#homePage .banner .technique-item span {
-  color: #FB923C !important;
-  font-weight: 900 !important;
-  -webkit-text-stroke: 0.7px #000000 !important;
-  text-shadow: 1px 2px 2px rgba(0,0,0,0.8) !important;
-}
-
-#homePage .banner .technique-item svg {
-  color: #FB923C !important;
-  stroke: #FB923C !important;
-}
-/* ===== RESTORE BRIGHT WELCOME TEXT COLORS ===== */
-
-/* Welcome Title */
-#homePage .banner h2.welcome-title {
-  -webkit-text-stroke: 1.5px #000000 !important;
-  text-shadow: 1px 2px 3px rgba(0,0,0,0.65) !important;
-}
-
-/* Feature Text Outline */
-#homePage .banner .feature-item span {
-  font-weight: 900 !important;
-  -webkit-text-stroke: 0.9px #000000 !important;
-  paint-order: stroke fill !important;
-  text-shadow: 1px 2px 3px rgba(0,0,0,0.85) !important;
-}
-
-/* Bright Text Colors */
-#homePage .banner .feature-item:nth-child(1) span {
-  color: #00D9FF !important;
-  -webkit-text-fill-color: #00D9FF !important;
-}
-
-#homePage .banner .feature-item:nth-child(2) span {
-  color: #FFE600 !important;
-  -webkit-text-fill-color: #FFE600 !important;
-}
-
-#homePage .banner .feature-item:nth-child(3) span {
-  color: #00E5B5 !important;
-  -webkit-text-fill-color: #00E5B5 !important;
-}
-
-#homePage .banner .feature-item:nth-child(4) span {
-  color: #DDAAFF !important;
-  -webkit-text-fill-color: #DDAAFF !important;
-}
-
-#homePage .banner .feature-item:nth-child(5) span {
-  color: #FF72B7 !important;
-  -webkit-text-fill-color: #FF72B7 !important;
-}
-
-/* Sixth Line */
-#homePage .banner .technique-item span {
-  color: #FF9A45 !important;
-  -webkit-text-fill-color: #FF9A45 !important;
-  -webkit-text-stroke: 0.9px #000000 !important;
-  text-shadow: 1px 2px 3px rgba(0,0,0,0.85) !important;
-  }
-  
 </style>
 </head>
 <body>
