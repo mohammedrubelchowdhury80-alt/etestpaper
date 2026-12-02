@@ -955,36 +955,6 @@ text-rendering: geometricPrecision;
   }
 }
 
-/* ===== FAST DEEP COLOR ANIMATION ===== */
-
-.banner {
-  background: linear-gradient(
-    120deg,
-    #087a42,
-    #0756a5,
-    #a01872,
-    #6633a8,
-    #bd6500,
-    #087a42
-  ) !important;
-
-  background-size: 500% 500% !important;
-  animation: deepColorMove 3s ease infinite !important;
-
-  box-shadow:
-    0 5px 20px rgba(0,0,0,0.18),
-    0 0 15px rgba(20,100,150,0.2);
-}
-
-@keyframes deepColorMove {
-  0% { background-position: 0% 50%; }
-  25% { background-position: 50% 100%; }
-  50% { background-position: 100% 50%; }
-  75% { background-position: 50% 0%; }
-  100% { background-position: 0% 50%; }
-}
-
-
 /* ===== SOFT SMOOTH COLOR ANIMATION ===== */
 
 .banner {
@@ -1042,78 +1012,6 @@ text-rendering: geometricPrecision;
     0 3px 5px rgba(0,0,0,0.9) !important;
 }
 
-/* ===== EXTRA BRIGHT FEATURE ICONS ===== */
-
-.feature-item svg {
-  width: 22px !important;
-  height: 22px !important;
-  min-width: 22px !important;
-  stroke-width: 2.8 !important;
-  filter:
-    brightness(1.8)
-    saturate(2)
-    drop-shadow(0 0 3px currentColor)
-    drop-shadow(0 0 5px currentColor) !important;
-}
-
-/* Individual Bright Colors */
-
-.feature-item:nth-child(1) svg {
-  color: #168cff !important;
-}
-
-.feature-item:nth-child(2) svg {
-  color: #ffbd00 !important;
-}
-
-.feature-item:nth-child(3) svg {
-  color: #00d99a !important;
-}
-
-.feature-item:nth-child(4) svg {
-  color: #a66aff !important;
-}
-
-.feature-item:nth-child(5) svg {
-  color: #ff4fa3 !important;
-}
-
-/* ===== CRISP AND SHARP FEATURE ICONS ===== */
-
-.feature-item svg {
-  width: 22px !important;
-  height: 22px !important;
-  min-width: 22px !important;
-
-  stroke-width: 2.5 !important;
-  stroke-linecap: round !important;
-  stroke-linejoin: round !important;
-
-  filter: none !important;
-  opacity: 1 !important;
-}
-
-/* Sharp Bright Icon Colors */
-
-.feature-item:nth-child(1) svg {
-  color: #008cff !important;
-}
-
-.feature-item:nth-child(2) svg {
-  color: #e5a900 !important;
-}
-
-.feature-item:nth-child(3) svg {
-  color: #00a879 !important;
-}
-
-.feature-item:nth-child(4) svg {
-  color: #8b45e8 !important;
-}
-
-.feature-item:nth-child(5) svg {
-  color: #e52d85 !important;
-}
 
 /* ===== ULTRA BRIGHT SHARP ICONS ===== */
 
@@ -1389,8 +1287,6 @@ paint-order: stroke fill !important;
 .technique-item svg {
   stroke: #FB923C !important;
 }
-  
-/* ===== SAME WELCOME BANNER IN DARK & LIGHT MODE ===== */
 
 
 /* ===== SAME ANIMATED BANNER IN DARK & LIGHT MODE ===== */
@@ -1415,36 +1311,6 @@ paint-order: stroke fill !important;
   animation: welcomeTitleSmooth 8s ease-in-out infinite alternate !important;
 }
 
-/* FEATURE TEXT */
-
-#homePage .banner .feature-item span {
-  font-weight: 900 !important;
-  -webkit-text-stroke: 0.7px #000000 !important;
-  paint-order: stroke fill !important;
-  text-shadow: 1px 2px 2px rgba(0,0,0,0.8) !important;
-}
-
-/* INDIVIDUAL FEATURE COLORS */
-
-#homePage .banner .feature-item:nth-child(1) span {
-  color: #00CFFF !important;
-}
-
-#homePage .banner .feature-item:nth-child(2) span {
-  color: #FFD700 !important;
-}
-
-#homePage .banner .feature-item:nth-child(3) span {
-  color: #00E6A0 !important;
-}
-
-#homePage .banner .feature-item:nth-child(4) span {
-  color: #D8B4FE !important;
-}
-
-#homePage .banner .feature-item:nth-child(5) span {
-  color: #F472B6 !important;
-}
 
 /* FEATURE ICON COLORS */
 
