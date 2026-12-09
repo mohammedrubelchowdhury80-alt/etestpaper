@@ -15263,8 +15263,5008 @@ Q. ক্যাম্পাসে ইন্টারনেট ব্যবহা
   explain: "Google Drive একটি ক্লাউড স্টোরেজ সেবা, যেখানে ইন্টারনেটের মাধ্যমে ফাইল সংরক্ষণ ও ব্যবহার করা যায়।"
 }
 
-],    
+],  
 
+"তথ্য ও যোগাযোগ প্রযুক্তি|সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস": [
+
+
+{
+  q: `(100)₁₀ গণনা করার জন্য কতটি বাইনারি ডিজিট প্রয়োজন? [Combined . 2026]`,
+  options: ["3", "7", "12", "16"],
+  answer: 1,
+  explain: "100-এর বাইনারি রূপ (1100100)₂। এখানে মোট 7টি বাইনারি ডিজিট রয়েছে। তাই উত্তর 7।"
+},
+{
+  q: `(100)₂ এবং (AA)₁₆ এর যোগফল কত? [Combined . 2026]`,
+  options: ["AE", "3B", "AF", "3AA"],
+  answer: 0,
+  explain: "(100)₂ = 4 এবং (AA)₁₆ = 170। যোগফল 4 + 170 = 174। 174-এর হেক্সাডেসিমেল রূপ AE।"
+},
+{
+  q: `<span style="white-space:nowrap;display:inline-block;border-top:2px solid;padding-top:3px;"><span style="display:inline-block;border-top:2px solid;padding-top:3px;">(<span style="display:inline-block;border-top:2px solid;padding-top:3px;">A</span> + B)</span> · B</span> এর সরলীকৃত মান হলো— [Combined . 2026]`,
+  options: ["0", "1", "A", "Ā"],
+  answer: 1,
+  explain: "প্রদত্ত রাশির সরলীকৃত মান 1।"
+},
+
+{
+  q: `নিচের উদ্দীপকটির আলোকে প্রশ্নের উত্তর দাও:
+
+  <svg viewBox="0 0 560 210" width="100%" xmlns="http://www.w3.org/2000/svg" style="background:white;display:block;margin:10px auto;">
+    <rect x="0" y="0" width="560" height="210" fill="white"/>
+
+    <g fill="black" font-family="serif" font-size="34" font-style="italic">
+      <text x="12" y="68">A</text>
+      <text x="12" y="105">B</text>
+      <text x="12" y="170">C</text>
+      <text x="520" y="120">F</text>
+    </g>
+
+    <g stroke="black" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Input A -->
+      <path d="M55 60 H240"/>
+
+      <!-- Input B and branch -->
+      <path d="M55 96 H240"/>
+      <path d="M150 96 V135 H240"/>
+
+      <!-- Input C -->
+      <path d="M55 160 H240"/>
+
+      <!-- Upper NOR gate -->
+      <path d="M240 40 Q270 76 240 112 Q285 112 322 76 Q285 40 240 40 Z"/>
+      <circle cx="332" cy="76" r="7" fill="white"/>
+
+      <!-- Lower NOR gate -->
+      <path d="M240 116 Q270 152 240 188 Q285 188 322 152 Q285 116 240 116 Z"/>
+      <circle cx="332" cy="152" r="7" fill="white"/>
+
+      <!-- Upper output wire -->
+      <path d="M339 76 H420 V116 H455"/>
+
+      <!-- Lower output wire -->
+      <path d="M339 152 H420 V140 H455"/>
+
+      <!-- Final NAND gate -->
+      <path d="M455 105 H480 A30 22 0 0 1 480 151 H455 Z"/>
+      <circle cx="510" cy="128" r="7" fill="white"/>
+      <path d="M517 128 H550"/>
+    </g>
+  </svg>
+
+  প্রশ্ন: উদ্দীপকের লজিক গেইট আউটপুট 1 পেতে হলে ইনপুট দিতে হবে— [Combined . 2026]
+<br>
+  i. A = 0, B = 0, C = 0
+<br>
+  ii. A = 0, B = 1, C = 1
+<br>
+  iii. A = 1, B = 0, C = 1
+<br>
+  নিচের কোনটি সঠিক?`,
+
+  options: [
+    "i ও ii",
+    "i ও iii",
+    "ii ও iii",
+    "i, ii ও iii"
+  ],
+
+  answer: 2,
+
+  explain: "প্রথম ও দ্বিতীয় গেট NOR এবং শেষের গেট NAND। i ক্ষেত্রে আউটপুট 0 হয়। ii ও iii ক্ষেত্রে আউটপুট 1 হয়। তাই সঠিক উত্তর ii ও iii।"
+},
+{
+  q: `নিচের উদ্দীপকটির আলোকে প্রশ্নের উত্তর দাও:
+
+  <svg viewBox="0 0 560 210" width="100%" xmlns="http://www.w3.org/2000/svg" style="background:white;display:block;margin:10px auto;">
+    <rect width="560" height="210" fill="white"/>
+    <g fill="black" font-family="serif" font-size="34" font-style="italic">
+      <text x="12" y="68">A</text>
+      <text x="12" y="105">B</text>
+      <text x="12" y="170">C</text>
+      <text x="520" y="120">F</text>
+    </g>
+    <g stroke="black" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M55 60 H240 M55 96 H240 M150 96 V135 H240 M55 160 H240"/>
+      <path d="M240 40 Q270 76 240 112 Q285 112 322 76 Q285 40 240 40 Z"/>
+      <circle cx="332" cy="76" r="7" fill="white"/>
+      <path d="M240 116 Q270 152 240 188 Q285 188 322 152 Q285 116 240 116 Z"/>
+      <circle cx="332" cy="152" r="7" fill="white"/>
+      <path d="M339 76 H420 V116 H455 M339 152 H420 V140 H455"/>
+      <path d="M455 105 H480 A30 22 0 0 1 480 151 H455 Z"/>
+      <circle cx="510" cy="128" r="7" fill="white"/>
+      <path d="M517 128 H550"/>
+    </g>
+  </svg>
+
+  প্রশ্ন: উপরের লজিক চিত্রটির জন্য সরলীকৃত মান নিচের কোনটি? 
+
+  
+<svg viewBox="0 0 560 690" width="100%" xmlns="http://www.w3.org/2000/svg" style="background:white;display:block;margin:10px auto;">
+  <rect width="560" height="690" fill="white"/>
+
+  <g stroke="black" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+
+    <!-- (ক) Two AND gates with OR gate -->
+
+    <path d="M145 35 H290 M145 58 H290"/>
+    <path d="M205 58 V91 H290 M145 112 H290"/>
+
+    <!-- Upper AND -->
+    <path d="M290 22 H315 A25 25 0 0 1 315 72 H290 Z"/>
+
+    <!-- Lower AND -->
+    <path d="M290 78 H315 A25 25 0 0 1 315 128 H290 Z"/>
+
+    <!-- Upper output with vertical connection -->
+    <path d="M340 47 H395 V72 H414"/>
+    <circle cx="420" cy="72" r="6" fill="white"/>
+
+    <!-- Lower output -->
+    <path d="M340 103 H395 V88 H426"/>
+
+    <!-- OR gate -->
+    <path d="M426 47 Q451 72 426 97 Q475 97 500 72 Q475 47 426 47 Z"/>
+    <path d="M500 72 H535"/>
+
+    <text x="510" y="58" stroke="none" fill="black" font-size="27" font-family="serif">F</text>
+
+
+    <!-- (খ) Three input AND with NOT -->
+
+    <path d="M145 190 H365 M145 214 H365"/>
+
+    <!-- Bottom input -->
+    <path d="M145 263 H230"/>
+    <path d="M230 250 L250 263 L230 276 Z"/>
+    <circle cx="256" cy="263" r="5" fill="white"/>
+
+    <!-- Bent connection to AND -->
+    <path d="M261 263 H275 V245 H365"/>
+
+    <!-- AND gate -->
+    <path d="M365 178 H395 A40 40 0 0 1 395 276 H365 Z"/>
+    <path d="M435 227 H535"/>
+
+    <text x="445" y="211" stroke="none" fill="black" font-size="27" font-family="serif">F</text>
+
+
+    <!-- (গ) Three input OR with two NOT gates -->
+
+    <path d="M145 365 H355 M145 390 H355"/>
+
+    <!-- Bottom input and first NOT -->
+    <path d="M145 438 H190"/>
+    <path d="M190 426 L210 438 L190 450 Z"/>
+    <circle cx="216" cy="438" r="5" fill="white"/>
+
+    <!-- Second NOT -->
+    <path d="M221 438 H235"/>
+    <path d="M235 426 L255 438 L235 450 Z"/>
+    <circle cx="261" cy="438" r="5" fill="white"/>
+
+    <!-- Bent connection -->
+    <path d="M266 438 H275 V420 H355"/>
+
+    <!-- OR gate -->
+    <path d="M355 350 Q385 402 355 462 Q425 462 455 406 Q425 350 355 350 Z"/>
+    <path d="M455 406 H535"/>
+
+    <text x="465" y="390" stroke="none" fill="black" font-size="27" font-family="serif">F</text>
+
+
+    <!-- (ঘ) Three input NOR with one NOT -->
+
+    <path d="M145 535 H355 M145 560 H355"/>
+
+    <!-- Bottom NOT input -->
+    <path d="M145 608 H190"/>
+    <path d="M190 596 L210 608 L190 620 Z"/>
+    <circle cx="216" cy="608" r="5" fill="white"/>
+
+    <!-- Bent connection -->
+    <path d="M221 608 H275 V590 H355"/>
+
+    <!-- OR gate -->
+    <path d="M355 520 Q385 572 355 632 Q425 632 455 576 Q425 520 355 520 Z"/>
+
+    <!-- Output bubble -->
+    <circle cx="465" cy="576" r="7" fill="white"/>
+    <path d="M472 576 H535"/>
+
+    <text x="480" y="560" stroke="none" fill="black" font-size="27" font-family="serif">F</text>
+
+  </g>
+
+  <!-- Bengali option labels -->
+  <g fill="black" font-family="serif" font-size="43" font-weight="bold">
+    <text x="20" y="95">(ক)</text>
+    <text x="20" y="245">(খ)</text>
+    <text x="20" y="420">(গ)</text>
+    <text x="20" y="595">(ঘ)</text>
+  </g>
+</svg>
+
+  [Combined . 2026]`,
+
+  options: ["ক", "খ", "গ", "ঘ"],
+
+  answer: 2,
+
+  explain: "প্রদত্ত সার্কিটের সরলীকৃত মান A + B + C। তাই সঠিক উত্তর (গ)।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও:
+  </div>
+
+  <svg viewBox="0 0 560 270" width="100%" xmlns="http://www.w3.org/2000/svg" style="background:white;display:block;margin:10px auto;">
+    <rect width="560" height="270" fill="white"/>
+
+    <g stroke="black" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+
+      <!-- X and Y input lines -->
+      <path d="M35 55 H210"/>
+      <path d="M35 100 H210"/>
+
+      <!-- X branch -->
+      <path d="M95 55 V205 H220"/>
+      <circle cx="95" cy="55" r="4" fill="black"/>
+
+      <!-- Y branch -->
+      <path d="M150 100 V155 H220"/>
+      <circle cx="150" cy="100" r="4" fill="black"/>
+
+      <!-- NAND gate -->
+      <path d="M210 20 H245 A35 35 0 0 1 245 90 H210 Z"/>
+      <circle cx="285" cy="55" r="6" fill="white"/>
+
+      <!-- NAND output connection -->
+      <path d="M291 55 H345 V85 H410"/>
+
+      <!-- NOR gate (lower) -->
+      <path d="M220 130 Q250 180 220 230 Q285 230 310 180 Q285 130 220 130 Z"/>
+      <circle cx="318" cy="180" r="6" fill="white"/>
+
+      <!-- Lower NOR output -->
+      <path d="M324 180 H345 V155 H410"/>
+
+      <!-- Final NOR gate -->
+      <path d="M410 65 Q440 120 410 175 Q475 175 500 120 Q475 65 410 65 Z"/>
+      <circle cx="508" cy="120" r="7" fill="white"/>
+
+      <!-- Final output -->
+      <path d="M515 120 H550"/>
+
+    </g>
+
+    <g fill="black" font-family="serif" font-size="22">
+      <text x="12" y="62">X</text>
+      <text x="12" y="107">Y</text>
+      <text x="525" y="105">F</text>
+    </g>
+  </svg>
+
+  <div style="font-size:17px;margin-top:12px;">
+    <b>Q.</b> F-এর সরলীকৃত মান কোনটি? <b>[Barishal Board 2025]</b>
+  </div>
+  `,
+
+  options: [
+    "X + Y",
+    "XY",
+    "<span style='text-decoration:overline'>X</span> + <span style='text-decoration:overline'>Y</span>",
+    "<span style='text-decoration:overline'>X</span><span style='text-decoration:overline'>Y</span>"
+  ],
+
+  answer: 1,
+
+  explain: `
+  <b>সমাধান:</b><br>
+  প্রথম NAND গেটের আউটপুট = (XY)̅<br>
+  দ্বিতীয় NOR গেটের আউটপুট = (X + Y)̅<br>
+  শেষ NOR গেটের আউটপুট,<br>
+  F = [(XY)̅ + (X + Y)̅]̅<br>
+  = XY × (X + Y)<br>
+  = XY<br><br>
+  অতএব, সঠিক উত্তর **(খ) XY**।
+  `
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও:
+  <svg viewBox="0 0 560 270" width="100%" xmlns="http://www.w3.org/2000/svg" style="background:white;display:block;margin:10px auto;">
+    <rect width="560" height="270" fill="white"/>
+
+    <g stroke="black" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+
+      <!-- X and Y input lines -->
+      <path d="M35 55 H210"/>
+      <path d="M35 100 H210"/>
+
+      <!-- X branch -->
+      <path d="M95 55 V205 H220"/>
+      <circle cx="95" cy="55" r="4" fill="black"/>
+
+      <!-- Y branch -->
+      <path d="M150 100 V155 H220"/>
+      <circle cx="150" cy="100" r="4" fill="black"/>
+
+      <!-- NAND gate -->
+      <path d="M210 20 H245 A35 35 0 0 1 245 90 H210 Z"/>
+      <circle cx="285" cy="55" r="6" fill="white"/>
+
+      <!-- NAND output connection -->
+      <path d="M291 55 H345 V85 H410"/>
+
+      <!-- NOR gate (lower) -->
+      <path d="M220 130 Q250 180 220 230 Q285 230 310 180 Q285 130 220 130 Z"/>
+      <circle cx="318" cy="180" r="6" fill="white"/>
+
+      <!-- Lower NOR output -->
+      <path d="M324 180 H345 V155 H410"/>
+
+      <!-- Final NOR gate -->
+      <path d="M410 65 Q440 120 410 175 Q475 175 500 120 Q475 65 410 65 Z"/>
+      <circle cx="508" cy="120" r="7" fill="white"/>
+
+      <!-- Final output -->
+      <path d="M515 120 H550"/>
+
+    </g>
+
+    <g fill="black" font-family="serif" font-size="22">
+      <text x="12" y="62">X</text>
+      <text x="12" y="107">Y</text>
+      <text x="525" y="105">F</text>
+    </g>
+  </svg>
+  Q. F-এর সরলীকৃত মানকে প্রতিষ্ঠাপন করা যাবে— 
+   <br>
+  i. NAND Gate দিয়ে
+  <br>
+  ii. NOR Gate দিয়ে
+  <br>
+  iii. AND Gate দিয়ে
+  <br>
+  নিচের কোনটি সঠিক? [Barishal Board 2025]`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "F = XY। AND গেট সরাসরি XY তৈরি করে। NAND গেট দিয়ে NAND-এর আউটপুটকে আবার NAND ইনপুটে ব্যবহার করে এবং NOR গেট দিয়ে De Morgan-এর সূত্র প্রয়োগ করে XY তৈরি করা যায়। তাই তিনটিই সঠিক।"
+},
+
+{
+  q: `সুমেরীয়ান-ব্যাবিলিয়ান সংখ্যা পদ্ধতি ছিল—`,
+  options: ["১০ ভিত্তিক", "১৬ ভিত্তিক", "২০ ভিত্তিক", "৬০ ভিত্তিক"],
+  answer: 3,
+  explain: "সুমেরীয়ান-ব্যাবিলিয়ান সংখ্যা পদ্ধতি ছিল ষাটভিত্তিক বা Sexagesimal Number System।"
+},
+{
+  q: `(BC)₁₆ এর সমতুল্য মান হবে— [Barishal Board 2025]
+  <br>
+  i. (10111100)₂
+  <br>
+  ii. (274)₈
+  <br>
+  iii. (188)₁₀
+  <br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "(BC)₁₆ = 11×16 + 12 = 188। বাইনারি রূপ 10111100 এবং অক্টাল রূপ 274। তাই তিনটি রূপই সঠিক।"
+},
+{
+  q: `এক বাইটের অর্ধেককে কী বলা হয়? [Barishal Board 2025]`,
+  options: ["নিবল", "কম্পিউটার শব্দ", "ডেসিমাল", "ক্যারেক্টার"],
+  answer: 0,
+  explain: "এক বাইটে 8 বিট থাকে। এর অর্ধেক অর্থাৎ 4 বিটকে Nibble বা নিবল বলা হয়।"
+},
+{
+  q: `101101 এর বাইনারি কমপ্লিমেন্ট কোনটি? [Dhaka Board 2025]`,
+  options: ["101100", "010010", "101000", "101111"],
+  answer: 1,
+  explain: "প্রতিটি বিটের বিপরীত মান নিলে 101101-এর 1's complement হয় 010010। প্রদত্ত বিকল্পে এটিই সঠিক।"
+},
+
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও:
+  
+  <svg viewBox="0 0 700 440" width="100%" xmlns="http://www.w3.org/2000/svg"
+       style="background:#fff;display:block;margin:10px auto;">
+
+    <rect width="700" height="440" fill="#fff"/>
+
+    <g stroke="#000" stroke-width="3.2" fill="none"
+       stroke-linecap="round" stroke-linejoin="round">
+
+      <!-- LEFT OUTER CIRCUIT -->
+      <path d="M65 125 H120 V350 H220"/>
+
+      <!-- FIRST SWITCH BOX -->
+      <path d="M120 65 V190"/>
+      <path d="M305 65 V190"/>
+
+      <!-- FIRST UPPER SWITCH A -->
+      <path d="M120 65 H190 L235 30"/>
+      <circle cx="239" cy="27" r="6" fill="#fff"/>
+      <circle cx="256" cy="65" r="6" fill="#fff"/>
+      <path d="M262 65 H305"/>
+
+      <!-- FIRST LOWER SWITCH B -->
+      <path d="M120 190 H190 L235 155"/>
+      <circle cx="239" cy="152" r="6" fill="#fff"/>
+      <circle cx="256" cy="190" r="6" fill="#fff"/>
+      <path d="M262 190 H305"/>
+
+      <!-- MIDDLE CONNECTION -->
+      <path d="M305 125 H350"/>
+      <path d="M318 125 H350"/>
+      <path d="M350 125 L335 116 V134 Z" fill="#000"/>
+
+      <!-- SECOND SWITCH BOX -->
+      <path d="M350 65 V190"/>
+      <path d="M535 65 V190"/>
+
+      <!-- SECOND UPPER SWITCH A BAR -->
+      <path d="M350 65 H420 L465 30"/>
+      <circle cx="469" cy="27" r="6" fill="#fff"/>
+      <circle cx="486" cy="65" r="6" fill="#fff"/>
+      <path d="M492 65 H535"/>
+
+      <!-- SECOND LOWER SWITCH B BAR -->
+      <path d="M350 190 H420 L465 155"/>
+      <circle cx="469" cy="152" r="6" fill="#fff"/>
+      <circle cx="486" cy="190" r="6" fill="#fff"/>
+      <path d="M492 190 H535"/>
+
+      <!-- RIGHT SIDE CONNECTION -->
+      <path d="M535 125 H580 V165"/>
+
+      <!-- DOWNWARD ARROW -->
+      <path d="M548 145 H580 V190"/>
+      <path d="M580 190 L570 174 H590 Z" fill="#000"/>
+
+      <!-- BULB OUTER CIRCLE -->
+      <ellipse cx="580" cy="240" rx="32" ry="43"/>
+
+      <!-- BULB FILAMENT: THREE LOOPS -->
+      <path d="
+        M580 201
+        C557 207 603 217 580 225
+        C557 233 603 241 580 249
+        C557 257 603 265 580 273
+        C557 281 603 287 580 283
+      " />
+
+      <!-- BULB BOTTOM WIRE -->
+      <path d="M580 283 V350 H265"/>
+
+      <!-- BATTERY AND LOWER CIRCUIT -->
+      <path d="M220 350 H65 V125"/>
+
+      <!-- BATTERY POSITIVE PLATE -->
+      <path d="M220 310 V390" stroke-width="3.5"/>
+
+      <!-- BATTERY NEGATIVE PLATE -->
+      <path d="M265 325 V375" stroke-width="7"/>
+
+      <!-- LEFT SIDE CURRENT ARROW -->
+      <path d="M95 260 V165 H120"/>
+      <path d="M120 165 L105 156 V174 Z" fill="#000"/>
+
+      <!-- BOTTOM LEFT ARROW -->
+      <path d="M290 300 H145"/>
+      <path d="M145 300 L160 290 V310 Z" fill="#000"/>
+
+      <!-- BOTTOM RIGHT ARROW -->
+      <path d="M475 300 H365"/>
+      <path d="M365 300 L380 290 V310 Z" fill="#000"/>
+
+    </g>
+
+    <!-- LABELS -->
+    <g fill="#000" font-family="serif" font-weight="500">
+
+      <text x="255" y="34" font-size="36">A</text>
+      <text x="255" y="232" font-size="36">B</text>
+
+      <text x="486" y="34" font-size="36">A</text>
+      <text x="486" y="232" font-size="36">B</text>
+
+      <text x="650" y="245" font-size="38">Y</text>
+
+      <text x="185" y="414" font-size="34">+</text>
+      <text x="275" y="367" font-size="32">−</text>
+
+    </g>
+
+    <!-- OVERLINE ON A BAR AND B BAR -->
+    <g stroke="#000" stroke-width="3">
+      <path d="M484 7 H511"/>
+      <path d="M484 204 H511"/>
+    </g>
+
+  </svg>
+  
+    Q. উদ্দীপকের Y এর সমীকরণ কোনটি? [Dhaka Board 2025]
+</div>
+`,
+  options: [
+    "A̅B̅ + AB",
+    "A̅B + AB̅",
+    "A̅ · B̅",
+    "A̅ + B̅"
+  ],
+
+  answer: 1,
+
+  explain: `প্রথম সুইচের সমীকরণ = A + B।
+
+  <br>
+  দ্বিতীয় সুইচের সমীকরণ = A̅ + B̅।
+
+  <br><br>
+  Y = (A + B)(A̅ + B̅)
+
+  <br>
+  = AA̅ + AB̅ + A̅B + BB̅
+
+  <br>
+  = 0 + AB̅ + A̅B + 0
+
+  <br>
+  = A̅B + AB̅
+
+  <br><br>
+  <b>অতএব, সঠিক উত্তর (খ)।</b>
+  `
+},    
+
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও:
+
+  <svg viewBox="0 0 700 440" width="100%" xmlns="http://www.w3.org/2000/svg"
+       style="background:#fff;display:block;margin:10px auto;">
+
+    <rect width="700" height="440" fill="#fff"/>
+
+    <g stroke="#000" stroke-width="3.2" fill="none"
+       stroke-linecap="round" stroke-linejoin="round">
+
+      <!-- LEFT OUTER CIRCUIT -->
+      <path d="M65 125 H120 V350 H220"/>
+
+      <!-- FIRST SWITCH BOX -->
+      <path d="M120 65 V190"/>
+      <path d="M305 65 V190"/>
+
+      <!-- FIRST UPPER SWITCH A -->
+      <path d="M120 65 H190 L235 30"/>
+      <circle cx="239" cy="27" r="6" fill="#fff"/>
+      <circle cx="256" cy="65" r="6" fill="#fff"/>
+      <path d="M262 65 H305"/>
+
+      <!-- FIRST LOWER SWITCH B -->
+      <path d="M120 190 H190 L235 155"/>
+      <circle cx="239" cy="152" r="6" fill="#fff"/>
+      <circle cx="256" cy="190" r="6" fill="#fff"/>
+      <path d="M262 190 H305"/>
+
+      <!-- MIDDLE CONNECTION -->
+      <path d="M305 125 H350"/>
+      <path d="M318 125 H350"/>
+      <path d="M350 125 L335 116 V134 Z" fill="#000"/>
+
+      <!-- SECOND SWITCH BOX -->
+      <path d="M350 65 V190"/>
+      <path d="M535 65 V190"/>
+
+      <!-- SECOND UPPER SWITCH A BAR -->
+      <path d="M350 65 H420 L465 30"/>
+      <circle cx="469" cy="27" r="6" fill="#fff"/>
+      <circle cx="486" cy="65" r="6" fill="#fff"/>
+      <path d="M492 65 H535"/>
+
+      <!-- SECOND LOWER SWITCH B BAR -->
+      <path d="M350 190 H420 L465 155"/>
+      <circle cx="469" cy="152" r="6" fill="#fff"/>
+      <circle cx="486" cy="190" r="6" fill="#fff"/>
+      <path d="M492 190 H535"/>
+
+      <!-- RIGHT SIDE CONNECTION -->
+      <path d="M535 125 H580 V165"/>
+
+      <!-- DOWNWARD ARROW -->
+      <path d="M548 145 H580 V190"/>
+      <path d="M580 190 L570 174 H590 Z" fill="#000"/>
+
+      <!-- BULB OUTER CIRCLE -->
+      <ellipse cx="580" cy="240" rx="32" ry="43"/>
+
+      <!-- BULB FILAMENT -->
+      <path d="
+        M580 201
+        C557 207 603 217 580 225
+        C557 233 603 241 580 249
+        C557 257 603 265 580 273
+        C557 281 603 287 580 283
+      "/>
+
+      <!-- BULB BOTTOM WIRE -->
+      <path d="M580 283 V350 H265"/>
+
+      <!-- BATTERY AND LOWER CIRCUIT -->
+      <path d="M220 350 H65 V125"/>
+
+      <!-- BATTERY POSITIVE PLATE -->
+      <path d="M220 310 V390" stroke-width="3.5"/>
+
+      <!-- BATTERY NEGATIVE PLATE -->
+      <path d="M265 325 V375" stroke-width="7"/>
+
+      <!-- LEFT SIDE CURRENT ARROW -->
+      <path d="M95 260 V165 H120"/>
+      <path d="M120 165 L105 156 V174 Z" fill="#000"/>
+
+      <!-- BOTTOM LEFT ARROW -->
+      <path d="M290 300 H145"/>
+      <path d="M145 300 L160 290 V310 Z" fill="#000"/>
+
+      <!-- BOTTOM RIGHT ARROW -->
+      <path d="M475 300 H365"/>
+      <path d="M365 300 L380 290 V310 Z" fill="#000"/>
+
+    </g>
+
+    <!-- LABELS -->
+    <g fill="#000" font-family="serif" font-weight="500">
+
+      <text x="255" y="34" font-size="36">A</text>
+      <text x="255" y="232" font-size="36">B</text>
+
+      <text x="486" y="34" font-size="36">A</text>
+      <text x="486" y="232" font-size="36">B</text>
+
+      <text x="650" y="245" font-size="38">Y</text>
+
+      <text x="185" y="414" font-size="34">+</text>
+      <text x="275" y="367" font-size="32">−</text>
+
+    </g>
+
+    <!-- OVERLINE -->
+    <g stroke="#000" stroke-width="3">
+      <path d="M484 7 H511"/>
+      <path d="M484 204 H511"/>
+    </g>
+
+  </svg>
+
+    প্রশ্ন: উদ্দীপকে Y এর মান 0, যখন-
+    <br>
+    i. A = 1, B = 0
+    <br>
+    ii. A = 0, B = 1
+    <br>
+    iii. A = 1, B = 1
+    <br>
+    নিচের কোনটি সঠিক? [Dhaka Board 2025]
+  </div>
+  `,
+
+  options: [
+    "i",
+    "ii",
+    "iii",
+    "i, ii ও iii"
+  ],
+
+  answer: 2,
+
+  explain: `প্রথম সুইচের সমীকরণ = A + B।
+
+  <br>
+  দ্বিতীয় সুইচের সমীকরণ = A̅ + B̅।
+
+  <br><br>
+  Y = (A + B)(A̅ + B̅)
+
+  <br>
+  = A̅B + AB̅
+
+  <br><br>
+  এখন,
+
+  <br>
+  i. A = 1, B = 0 হলে Y = 1
+
+  <br>
+  ii. A = 0, B = 1 হলে Y = 1
+
+  <br>
+  iii. A = 1, B = 1 হলে Y = 0
+
+  <br><br>
+  অতএব, শুধু iii সঠিক।
+
+  <br>
+  <b>সঠিক উত্তর: (গ) iii।</b>
+  `
+},
+{
+  q: `একটি বইয়ের মূল্য (AA)₁₆ হলে তার সমকক্ষ- [Dhaka Board 2025]
+  <br>
+  i. (170)₁₀
+  <br>
+  ii. (252)₈
+  <br>
+  iii. (10101010)₂
+  <br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "(AA)₁₆ = (170)₁₀ = (252)₈ = (10101010)₂। তাই i, ii ও iii তিনটিই সঠিক।"
+},
+{
+  q: `হায়ারোগ্লিফিক্স ভাষা হতে বর্তমানে ইমোজি পর্যন্ত কোন কোডের অন্তর্ভুক্ত? [Dhaka Board 2025]`,
+  options: ["EBCDIC", "ASCII-7", "ASCII-8", "Unicode"],
+  answer: 3,
+  explain: "Unicode একটি আন্তর্জাতিক ক্যারেক্টার এনকোডিং স্ট্যান্ডার্ড। এতে বিশ্বের বিভিন্ন ভাষার বর্ণ, প্রতীক ও আধুনিক ইমোজি প্রকাশ করা যায়। তাই সঠিক উত্তর Unicode।"
+},
+{
+  q: `হাফ অ্যাডারের ক্যারি তৈরিতে কোন গেইট ব্যবহৃত হয়? [Comilla Board 2025]`,
+  options: ["OR", "XOR", "AND", "XNOR"],
+  answer: 2,
+  explain: "Half Adder-এর Carry = A·B। অর্থাৎ দুটি ইনপুটের AND অপারেশনের মাধ্যমে Carry তৈরি হয়।"
+},
+{
+  q: `কোন গেইটে সকল ইনপুট 1 হলে আউটপুট 0 হয়, অন্যথায় আউটপুট 1 হয়? [Comilla Board 2025]`,
+  options: ["NAND", "NOR", "XNOR", "AND"],
+  answer: 0,
+  explain: "NAND গেট হলো AND গেটের বিপরীত। সব ইনপুট 1 হলেই AND আউটপুট 1 হয়, ফলে NAND আউটপুট 0 হয়। অন্য সব ক্ষেত্রে আউটপুট 1।"
+},
+{
+  q: `(+34)₁₀ এর 2's পরিপূরক কোনটি? [Comilla Board 2025]`,
+  options: ["1010011", "1100101", "1011100", "1011110"],
+  answer: 3,
+  explain: "34-এর 7-বিট বাইনারি রূপ 0100010। বিটগুলো উল্টালে 1011101 পাওয়া যায়। এর সঙ্গে 1 যোগ করলে 1011110 হয়।"
+},
+
+{
+  q: `উদ্দীপকের আলোকে প্রশ্নের উত্তর দাও:
+  
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1536 670"
+     width="100%"
+     style="display:block;background:#fff;">
+
+  <rect x="2" y="2" width="1532" height="666"
+        fill="white" stroke="black" stroke-width="4"/>
+
+  <g fill="none" stroke="#000"
+     stroke-width="6"
+     stroke-linecap="square"
+     stroke-linejoin="miter">
+
+    <!-- A INPUT -->
+    <path d="M120 120 H212"/>
+
+    <!-- A NOT GATE -->
+    <path d="M212 68 L212 172 L302 120 Z"/>
+    <circle cx="326" cy="120" r="20" fill="white"/>
+
+    <!-- A NOT OUTPUT -->
+    <path d="M346 120 H490"/>
+
+    <!-- VERTICAL CONNECTION FROM A -->
+    <path d="M435 120 V470 H520"/>
+
+    <!-- B INPUT -->
+    <path d="M120 230 H520"/>
+
+    <!-- B JUNCTION -->
+    <circle cx="260" cy="230" r="13" fill="black" stroke="none"/>
+
+    <!-- B VERTICAL LINE -->
+    <path d="M260 230 V416"/>
+
+    <!-- B NOT GATE -->
+    <path d="M218 416 H302 L260 500 Z"/>
+    <circle cx="260" cy="522" r="20" fill="white"/>
+
+    <!-- B NOT OUTPUT -->
+    <path d="M260 542 V585 H520"/>
+
+    <!-- UPPER OR GATE -->
+    <path d="
+      M490 68
+      C565 68 645 105 695 175
+      C645 245 565 282 490 282
+      C530 238 550 205 550 175
+      C550 145 530 112 490 68
+      Z"/>
+
+    <!-- LOWER OR GATE -->
+    <path d="
+      M490 416
+      C565 416 645 453 695 523
+      C645 593 565 630 490 630
+      C530 586 550 553 550 523
+      C550 493 530 460 490 416
+      Z"/>
+
+    <!-- UPPER OR OUTPUT -->
+    <path d="M695 175 H940 V230 H1030"/>
+
+    <!-- LOWER OR OUTPUT -->
+    <path d="M695 523 H940 V420 H1030"/>
+
+    <!-- AND GATE -->
+    <path d="
+      M1030 230
+      H1140
+      A110 110 0 0 1 1140 450
+      H1030
+      Z"/>
+
+    <!-- Y OUTPUT -->
+    <path d="M1250 340 H1420"/>
+
+  </g>
+
+  <!-- LABELS -->
+  <g fill="#000"
+     font-family="Times New Roman, serif"
+     font-style="italic"
+     font-weight="bold">
+
+    <text x="35" y="155" font-size="70">A</text>
+    <text x="35" y="260" font-size="70">B</text>
+    <text x="1445" y="355" font-size="70">Y</text>
+
+  </g>
+
+</svg>
+
+  প্রশ্ন: Y এর সরলীকৃত মান হলো—[Comilla Board 2025]`,
+  options: ["A", "Ā", "B", "B̄"],
+  answer: 1,
+  explain: "উপরের OR গেটের আউটপুট = Ā+B এবং নিচের OR গেটের আউটপুট = Ā+B̄। দুটি আউটপুট AND করলে Y = (Ā+B)(Ā+B̄) = Ā।"
+},
+{
+  q: `উদ্দীপকের আলোকে প্রশ্নের উত্তর দাও:
+  
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1536 670"
+     width="100%"
+     style="display:block;background:#fff;">
+
+  <rect x="2" y="2" width="1532" height="666"
+        fill="white" stroke="black" stroke-width="4"/>
+
+  <g fill="none" stroke="#000"
+     stroke-width="6"
+     stroke-linecap="square"
+     stroke-linejoin="miter">
+
+    <!-- A INPUT -->
+    <path d="M120 120 H212"/>
+
+    <!-- A NOT GATE -->
+    <path d="M212 68 L212 172 L302 120 Z"/>
+    <circle cx="326" cy="120" r="20" fill="white"/>
+
+    <!-- A NOT OUTPUT -->
+    <path d="M346 120 H490"/>
+
+    <!-- VERTICAL CONNECTION FROM A -->
+    <path d="M435 120 V470 H520"/>
+
+    <!-- B INPUT -->
+    <path d="M120 230 H520"/>
+
+    <!-- B JUNCTION -->
+    <circle cx="260" cy="230" r="13" fill="black" stroke="none"/>
+
+    <!-- B VERTICAL LINE -->
+    <path d="M260 230 V416"/>
+
+    <!-- B NOT GATE -->
+    <path d="M218 416 H302 L260 500 Z"/>
+    <circle cx="260" cy="522" r="20" fill="white"/>
+
+    <!-- B NOT OUTPUT -->
+    <path d="M260 542 V585 H520"/>
+
+    <!-- UPPER OR GATE -->
+    <path d="
+      M490 68
+      C565 68 645 105 695 175
+      C645 245 565 282 490 282
+      C530 238 550 205 550 175
+      C550 145 530 112 490 68
+      Z"/>
+
+    <!-- LOWER OR GATE -->
+    <path d="
+      M490 416
+      C565 416 645 453 695 523
+      C645 593 565 630 490 630
+      C530 586 550 553 550 523
+      C550 493 530 460 490 416
+      Z"/>
+
+    <!-- UPPER OR OUTPUT -->
+    <path d="M695 175 H940 V230 H1030"/>
+
+    <!-- LOWER OR OUTPUT -->
+    <path d="M695 523 H940 V420 H1030"/>
+
+    <!-- AND GATE -->
+    <path d="
+      M1030 230
+      H1140
+      A110 110 0 0 1 1140 450
+      H1030
+      Z"/>
+
+    <!-- Y OUTPUT -->
+    <path d="M1250 340 H1420"/>
+
+  </g>
+
+  <!-- LABELS -->
+  <g fill="#000"
+     font-family="Times New Roman, serif"
+     font-style="italic"
+     font-weight="bold">
+
+    <text x="35" y="155" font-size="70">A</text>
+    <text x="35" y="260" font-size="70">B</text>
+    <text x="1445" y="355" font-size="70">Y</text>
+
+  </g>
+
+</svg>
+
+  প্রশ্ন: উদ্দীপকের বর্তনীর AND গেইটের পরিবর্তে OR গেইট বসালে Y এর মান কত হবে? [Comilla Board 2025]`,
+  options: ["A", "B", "0", "1"],
+  answer: 3,
+  explain: "উপরের OR গেটের আউটপুট Ā+B এবং নিচের OR গেটের আউটপুট Ā+B̄। শেষ গেট OR হলে Y = (Ā+B)+(Ā+B̄) = Ā+B+B̄ = 1।"
+},
+{
+  q: `(10101)₂ এর সমতুল্য মান- [Dinajpur . 2025]
+  <br>
+  i. (21)₁₀
+  <br>
+  ii. (25)₈
+  <br>
+  iii. (15)₁₆
+  <br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "(10101)₂ = (21)₁₀ = (25)₈ = (15)₁₆। তাই i, ii ও iii তিনটিই সঠিক।"
+},
+{
+  q: `উদ্দীপকের আলোকে প্রশ্নের উত্তর দাও:
+  <br>
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 900 340"
+       width="100%"
+       style="display:block;background:#fff;">
+
+    <rect x="2" y="2" width="896" height="336"
+          fill="#fff" stroke="#000" stroke-width="3"/>
+
+    <g fill="none" stroke="#000"
+       stroke-width="5"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+
+      <!-- Input A -->
+      <path d="M145 105 H255"/>
+
+      <!-- Input B -->
+      <path d="M145 215 H255"/>
+
+      <!-- প্রথম NAND Gate -->
+<path d="M255 65 H300
+         A95 95 0 0 1 300 255
+         H255 Z"/>
+<circle cx="395" cy="160" r="15" fill="white"/>
+<path d="M410 160 H500"/>
+
+<!-- দ্বিতীয় NAND Gate -->
+<path d="M500 65 H545
+         A95 95 0 0 1 545 255
+         H500 Z"/>
+<circle cx="640" cy="160" r="15" fill="white"/>
+<path d="M655 160 H775"/>
+
+    <!-- Input and output labels -->
+    <g fill="#000"
+       font-family="Arial, sans-serif"
+       font-size="48"
+       font-weight="normal">
+      <text x="95" y="120">A</text>
+      <text x="95" y="230">B</text>
+      <text x="790" y="175">Y</text>
+    </g>
+  </svg>
+  <br>
+  Q. উদ্দীপকে আউটপুট কত? [Dinajpur . 2025]`,
+  options: ["A.B", "A + B", "A̅ + B̅", "A̅.B̅"],
+  answer: 0,
+  explain: "প্রথম NAND গেটের আউটপুট = (A.B)̅। দ্বিতীয় NAND গেটের একটিমাত্র ইনপুটে এই আউটপুট প্রবেশ করায়, চূড়ান্ত আউটপুট Y = ((A.B)̅)̅ = A.B।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: [Dinajpur . 2025]
+  <br>
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 900 340"
+       width="100%"
+       style="display:block;background:#fff;">
+
+    <rect x="2" y="2" width="896" height="336"
+          fill="#fff" stroke="#000" stroke-width="3"/>
+
+    <g fill="none" stroke="#000"
+       stroke-width="5"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+
+      <!-- A and B Inputs -->
+      <path d="M145 105 H255"/>
+      <path d="M145 215 H255"/>
+
+      <!-- First NAND Gate -->
+      <path d="M255 65 H315
+               A95 95 0 0 1 315 255
+               H255 Z"/>
+      <circle cx="425" cy="160" r="15" fill="white"/>
+
+      <!-- First NAND Output -->
+      <path d="M440 160 H465"/>
+
+      <!-- Same signal connected to both inputs -->
+<path d="M440 160 H500"/>
+<path d="M465 160 V185 H500"/>
+      <!-- Second NAND Gate -->
+      <path d="M500 80 H560
+               A85 85 0 0 1 560 250
+               H500 Z"/>
+      <circle cx="660" cy="165" r="15" fill="white"/>
+
+      <!-- Final Output -->
+      <path d="M675 165 H790"/>
+
+    </g>
+
+    <!-- Labels -->
+    <g fill="#000"
+       font-family="Arial, sans-serif"
+       font-size="48">
+      <text x="95" y="120">A</text>
+      <text x="95" y="230">B</text>
+      <text x="800" y="180">Y</text>
+    </g>
+  </svg>
+  <br>
+  Q. চিত্রে Y এর মান 0 পেতে হলে A ও B এর মান হবে-`,
+  options: ["A = 0, B = 0", "A = 1, B = 1", "A = 0, B = 1", "A = 1, B = 0"],
+  answer: [0, 2, 3],
+  explain: "প্রথম NAND গেটের আউটপুট = (A.B)̅। দ্বিতীয় NAND গেটের দুটি ইনপুট একই হওয়ায় Y = ((A.B)̅)̅ = A.B। তাই Y = 0 হবে (0,0), (0,1) এবং (1,0) ইনপুটে।"
+},
+{
+  q: `
+  <span style="display:inline-block;border-top:2px solid currentColor;padding-top:2px;">(A + B)</span><span style="display:inline-block;border-top:2px solid currentColor;padding-top:2px;">(<span style="display:inline-block;border-top:2px solid currentColor;padding-top:2px;">A</span> + <span style="display:inline-block;border-top:2px solid currentColor;padding-top:2px;">B</span>)</span>
+  এর সরলীকৃত মান-[Dinajpur . 2025]`,
+  options: ["0", "1", "A", "AB"],
+  answer: 0,
+  explain: "ডি-মরগ্যানের সূত্র অনুযায়ী, প্রথম অংশের মান = A̅B̅ এবং দ্বিতীয় অংশের মান = AB। সুতরাং A̅B̅ × AB = 0। তাই সরলীকৃত মান 0।"
+},
+{
+  q: `এক বাইটের অর্ধেককে কী বলা হয়? [Dinajpur . 2025]`,
+  options: ["নিবল", "কম্পিউটার শব্দ", "ডেসিমাল", "ক্যারেক্টার"],
+  answer: 0,
+  explain: "এক বাইটের অর্ধেক অর্থাৎ ৪ বিটকে নিবল (Nibble) বলা হয়।"
+},
+
+{
+  q: `মিনিট এবং ঘন্টার হিসাব, কোণের পরিমাপ ইত্যাদি কোন সংখ্যা পদ্ধতির উদাহরণ? [Sylhet . 2025]`,
+  options: ["মায়ান", "চীন", "ভারতীয়", "সুমেরিয়ান-ব্যাবিলিয়ন"],
+  answer: 3,
+  explain: "সুমেরিয়ান-ব্যাবিলিয়ন সংখ্যা পদ্ধতি ৬০ ভিত্তিক। সময় ও কোণ পরিমাপে এই পদ্ধতির প্রভাব রয়েছে।"
+},
+
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: 
+  <br>
+  আইসিটি শিক্ষক ক্লাসে দুইটি সংখ্যা লিখলেন যা নিম্নরূপ:
+  <br>
+  (1101.01)₂ এবং (111.11)₂
+  <br><br>
+  সংখ্যা দুইটির মধ্যে পার্থক্য হল-[Sylhet . 2025]
+  <br>
+  i. (5.5)₁₀
+  <br>
+  ii. (5.4)₈
+  <br>
+  iii. (15.4)₁₆
+  <br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "(1101.01)₂ - (111.11)₂ = (101.10)₂। এর দশমিক মান (5.5)₁₀ এবং অক্টাল মান (5.4)₈। তাই i ও ii সঠিক।"
+},
+{
+  q: `নিচের সত্যক সারণিটি লক্ষ কর এবং প্রশ্নের উত্তর দাও:
+  <br><br>
+  <table style="width:100%; max-width:370px; margin:auto; border-collapse:collapse; background:#fff; color:#000; text-align:center; font-size:16px;">
+    <tr>
+      <th colspan="2" style="border:1.5px solid #000; padding:4px;">Input</th>
+      <th style="border:1.5px solid #000; padding:4px;">Output</th>
+    </tr>
+    <tr>
+      <th style="border:1.5px solid #000; padding:4px;">A</th>
+      <th style="border:1.5px solid #000; padding:4px;">B</th>
+      <th style="border:1.5px solid #000; padding:4px;">X</th>
+    </tr>
+    <tr><td style="border:1.5px solid #000; padding:4px;">0</td><td style="border:1.5px solid #000; padding:4px;">0</td><td style="border:1.5px solid #000; padding:4px;">1</td></tr>
+    <tr><td style="border:1.5px solid #000; padding:4px;">0</td><td style="border:1.5px solid #000; padding:4px;">1</td><td style="border:1.5px solid #000; padding:4px;">0</td></tr>
+    <tr><td style="border:1.5px solid #000; padding:4px;">1</td><td style="border:1.5px solid #000; padding:4px;">0</td><td style="border:1.5px solid #000; padding:4px;">0</td></tr>
+    <tr><td style="border:1.5px solid #000; padding:4px;">1</td><td style="border:1.5px solid #000; padding:4px;">1</td><td style="border:1.5px solid #000; padding:4px;">1</td></tr>
+  </table>
+  <br>
+  প্রশ্ন: সত্যক সারণিটি কোন গেইটকে নির্দেশ করে? [Sylhet . 2025]`,
+  options: ["OR", "NOR", "X-OR", "X-NOR"],
+  answer: 3,
+  explain: "সত্যক সারণিতে ইনপুট দুটি একই হলে আউটপুট ১ এবং ভিন্ন হলে ০। তাই এটি X-NOR গেইট।"
+},
+{
+  q: `নিচের সত্যক সারণিটি লক্ষ্য কর এবং প্রশ্নের উত্তর দাও:
+  <br><br>
+  <table style="width:100%; max-width:370px; margin:auto; border-collapse:collapse; background:#fff; color:#000; text-align:center; font-size:16px;">
+    <tr>
+      <th colspan="2" style="border:1.5px solid #000; padding:4px;">Input</th>
+      <th style="border:1.5px solid #000; padding:4px;">Output</th>
+    </tr>
+    <tr>
+      <th style="border:1.5px solid #000; padding:4px;">A</th>
+      <th style="border:1.5px solid #000; padding:4px;">B</th>
+      <th style="border:1.5px solid #000; padding:4px;">X</th>
+    </tr>
+    <tr><td style="border:1.5px solid #000; padding:4px;">0</td><td style="border:1.5px solid #000; padding:4px;">0</td><td style="border:1.5px solid #000; padding:4px;">1</td></tr>
+    <tr><td style="border:1.5px solid #000; padding:4px;">0</td><td style="border:1.5px solid #000; padding:4px;">1</td><td style="border:1.5px solid #000; padding:4px;">0</td></tr>
+    <tr><td style="border:1.5px solid #000; padding:4px;">1</td><td style="border:1.5px solid #000; padding:4px;">0</td><td style="border:1.5px solid #000; padding:4px;">0</td></tr>
+    <tr><td style="border:1.5px solid #000; padding:4px;">1</td><td style="border:1.5px solid #000; padding:4px;">1</td><td style="border:1.5px solid #000; padding:4px;">1</td></tr>
+  </table>
+  <br>
+  Q. উদ্দীপকে উল্লেখিত সত্যক সারণি থেকে প্রাপ্ত সমীকরণ হল-
+  <br><br>
+  i. X = <span style="display:inline-block;border-top:2px solid currentColor;">A</span>B + A<span style="display:inline-block;border-top:2px solid currentColor;">B</span>
+  <br><br>
+  ii. X = AB + <span style="display:inline-block;border-top:2px solid currentColor;padding-top:2px;">AB</span>
+  <br><br>
+  iii. X = <span style="display:inline-block;border-top:2px solid currentColor;padding-top:2px;"><span style="display:inline-block;border-top:2px solid currentColor;">A</span>B + A<span style="display:inline-block;border-top:2px solid currentColor;">B</span></span>
+  <br><br>
+  নিচের কোনটি সঠিক? [Sylhet . 2025]`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "শুধু iii"],
+answer: 3,
+explain: "সত্যক সারণি অনুযায়ী X = AB + A̅B̅। তাই শুধু iii সঠিক।"
+},
+{
+  q: `নিচের উদ্দীপকটি লক্ষ কর এবং প্রশ্নের উত্তর দাও:
+  <br><br>
+  <svg viewBox="0 0 1200 720"
+     xmlns="http://www.w3.org/2000/svg"
+     style="width:100%;height:auto;background:#fff;display:block;">
+
+  <g fill="none"
+     stroke="#000"
+     stroke-width="5"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <!-- Input A, B, C -->
+    <path d="M80 135 V700"/>
+    <path d="M230 135 V700"/>
+    <path d="M310 135 V700"/>
+
+    <!-- A to NOT gate -->
+    <path d="M80 190 H160 V215"/>
+
+    <!-- NOT gate -->
+    <path d="M135 215 L185 215 L160 260 Z"/>
+    <circle cx="160" cy="280" r="10" fill="#fff"/>
+
+    <!-- NOT output -->
+    <path d="M160 290 V330"/>
+    <path d="M160 330 V700"/>
+
+    <!-- A inverted output to NAND -->
+    <path d="M160 330 H430"/>
+
+    <!-- B to NAND -->
+    <path d="M230 380 H430"/>
+
+    <!-- NAND gate -->
+    <path d="M430 295 H475
+             C515 295 535 325 535 355
+             C535 385 515 415 475 415
+             H430 Z"/>
+
+    <circle cx="555" cy="355" r="10" fill="#fff"/>
+
+    <!-- NAND output connection -->
+    <path d="M565 355 H730 V455 H840"/>
+
+    <!-- A to OR gate -->
+    <path d="M80 580 H410"/>
+
+    <!-- C to OR gate -->
+    <path d="M310 620 H410"/>
+
+    <!-- OR gate -->
+    <path d="M410 535
+             Q455 605 410 675
+             Q485 675 530 605
+             Q485 535 410 535 Z"/>
+
+    <!-- OR output connection -->
+    <path d="M530 605 H730 V510 H840"/>
+
+    <!-- NOR gate -->
+    <path d="M840 400
+             Q950 400 1010 480
+             Q950 560 840 560
+             Q900 480 840 400 Z"/>
+
+    <!-- NOR output bubble -->
+    <circle cx="1025" cy="480" r="10" fill="#fff"/>
+
+    <!-- Final output -->
+    <path d="M1035 480 H1150"/>
+
+  </g>
+
+  <!-- Connection dots -->
+  <g fill="#000">
+    <circle cx="160" cy="330" r="9"/>
+    <circle cx="230" cy="380" r="9"/>
+    <circle cx="80" cy="580" r="9"/>
+    <circle cx="310" cy="620" r="9"/>
+  </g>
+
+  <!-- Input and output labels -->
+  <g fill="#000"
+     font-family="serif"
+     font-size="58"
+     font-weight="bold"
+     text-anchor="middle">
+
+    <text x="80" y="105">A</text>
+    <text x="230" y="105">B</text>
+    <text x="310" y="105">C</text>
+    <text x="1050" y="390">P</text>
+
+  </g>
+
+</svg>
+  <br>
+  Q. এখানে, P = ? [Sylhet . 2025]`,
+  options: ["ABC", "A+B+C", "A̅BC̅", "A̅+B̅+C̅"],
+  answer: 2,
+  explain: "সার্কিট অনুযায়ী P = A̅BC̅।"
+},
+
+{
+  q: `নিচের উদ্দীপকটি লক্ষ কর এবং প্রশ্নের উত্তর দাও:
+  <br><br>
+  <svg viewBox="0 0 1200 720"
+     xmlns="http://www.w3.org/2000/svg"
+     style="width:100%;height:auto;background:#fff;display:block;">
+
+  <g fill="none"
+     stroke="#000"
+     stroke-width="5"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <!-- Input A, B, C -->
+    <path d="M80 135 V700"/>
+    <path d="M230 135 V700"/>
+    <path d="M310 135 V700"/>
+
+    <!-- A to NOT gate -->
+    <path d="M80 190 H160 V215"/>
+
+    <!-- NOT gate -->
+    <path d="M135 215 L185 215 L160 260 Z"/>
+    <circle cx="160" cy="280" r="10" fill="#fff"/>
+
+    <!-- NOT output -->
+    <path d="M160 290 V330"/>
+    <path d="M160 330 V700"/>
+
+    <!-- A inverted output to NAND -->
+    <path d="M160 330 H430"/>
+
+    <!-- B to NAND -->
+    <path d="M230 380 H430"/>
+
+    <!-- NAND gate -->
+    <path d="M430 295 H475
+             C515 295 535 325 535 355
+             C535 385 515 415 475 415
+             H430 Z"/>
+
+    <circle cx="555" cy="355" r="10" fill="#fff"/>
+
+    <!-- NAND output connection -->
+    <path d="M565 355 H730 V455 H840"/>
+
+    <!-- A to OR gate -->
+    <path d="M80 580 H410"/>
+
+    <!-- C to OR gate -->
+    <path d="M310 620 H410"/>
+
+    <!-- OR gate -->
+    <path d="M410 535
+             Q455 605 410 675
+             Q485 675 530 605
+             Q485 535 410 535 Z"/>
+
+    <!-- OR output connection -->
+    <path d="M530 605 H730 V510 H840"/>
+
+    <!-- NOR gate -->
+    <path d="M840 400
+             Q950 400 1010 480
+             Q950 560 840 560
+             Q900 480 840 400 Z"/>
+
+    <!-- NOR output bubble -->
+    <circle cx="1025" cy="480" r="10" fill="#fff"/>
+
+    <!-- Final output -->
+    <path d="M1035 480 H1150"/>
+
+  </g>
+
+  <!-- Connection dots -->
+  <g fill="#000">
+    <circle cx="160" cy="330" r="9"/>
+    <circle cx="230" cy="380" r="9"/>
+    <circle cx="80" cy="580" r="9"/>
+    <circle cx="310" cy="620" r="9"/>
+  </g>
+
+  <!-- Input and output labels -->
+  <g fill="#000"
+     font-family="serif"
+     font-size="58"
+     font-weight="bold"
+     text-anchor="middle">
+
+    <text x="80" y="105">A</text>
+    <text x="230" y="105">B</text>
+    <text x="310" y="105">C</text>
+    <text x="1050" y="390">P</text>
+
+  </g>
+
+</svg>
+  <br>
+  Q. P = 1 হবে, যখন- [Sylhet . 2025]`,
+  options: [
+    "A = 0, B = 1, C = 1",
+    "A = 1, B = 0, C = 1",
+    "A = 1, B = 1, C = 1",
+    "A = 0, B = 1, C = 0"
+  ],
+  answer: 3,
+  explain: "P = A̅BC̅। তাই A = 0, B = 1 এবং C = 0 হলে P = 1 হবে।"
+},
+{
+  q: `কোন সভ্যতার সংখ্যা পদ্ধতি ষাটভিত্তিক ছিল? [Mymensingh . 2025]`,
+  options: ["সুমেরিয়ান-ব্যাবিলিয়ন", "মিশরীয়", "মায়ান", "চীন"],
+  answer: 0,
+  explain: "সুমেরিয়ান-ব্যাবিলিয়ন সভ্যতার সংখ্যা পদ্ধতি ষাটভিত্তিক ছিল।"
+},
+{
+  q: `দুই ইনপুটের কোন গেইটে ইনপুট দুটি ভিন্ন হলে আউটপুট 1 হয়? [Mymensingh . 2025]`,
+  options: ["AND", "NOR", "XOR", "XNOR"],
+  answer: 2,
+  explain: "XOR গেইটে দুটি ইনপুট ভিন্ন হলে আউটপুট 1 এবং একই হলে 0 হয়।"
+},
+{
+  q: `নিচের চিত্রটি লক্ষ্য কর এবং প্রশ্নের উত্তর দাও:
+  <br><br>
+  <svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 900 280"
+     style="width:100%;height:auto;background:#fff;display:block;">
+
+  <g fill="none"
+     stroke="#111"
+     stroke-width="5"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <!-- A input direct line -->
+    <path d="M105 80 H625"/>
+
+    <!-- A branch to NOR gate -->
+    <path d="M170 80 V145 H270"/>
+
+    <!-- B input -->
+    <path d="M105 190 H270"/>
+
+    <!-- NOR gate -->
+    <path d="M270 125
+             Q310 125 350 167
+             Q310 210 270 210
+             Q295 167 270 125 Z"/>
+
+    <!-- NOR output bubble -->
+    <circle cx="366" cy="167" r="8" fill="#fff"/>
+
+    <!-- NOR output to XOR -->
+    <path d="M374 167 H625"/>
+
+    <!-- XOR gate outer curved shape -->
+    <path d="M625 45
+             C690 55 735 95 780 145
+             C735 195 690 235 625 245
+             C655 180 655 110 625 45 Z"/>
+
+    <!-- XOR extra curved line -->
+    <path d="M605 45
+             C635 110 635 180 605 245"/>
+
+    <!-- XOR output -->
+    <path d="M780 145 H850"/>
+
+  </g>
+
+  <!-- Labels -->
+  <g fill="#111"
+     font-family="serif"
+     font-size="42"
+     font-weight="bold">
+
+    <text x="65" y="68">A</text>
+    <text x="65" y="205">B</text>
+    <text x="775" y="120">F</text>
+
+  </g>
+
+</svg>
+  <br>
+  Q. উদ্দীপকে আউটপুট F এর সরলীকৃত মান হবে—[Mymensingh . 2025]`,
+  options: [
+    "A + B",
+    "A̅ + B",
+    "A + B̅",
+    "A̅ + B̅"
+  ],
+  answer: 2,
+  explain: "NOR গেটের আউটপুট = (A+B)̅। XOR গেটের সঙ্গে সরলীকরণ করলে F = A + B̅।"
+},
+
+{
+  q: `নিচের চিত্রটি লক্ষ্য কর এবং প্রশ্নের উত্তর দাও:
+  <br><br>
+  <svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 900 280"
+     style="width:100%;height:auto;background:#fff;display:block;">
+
+  <g fill="none"
+     stroke="#111"
+     stroke-width="5"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <!-- A input direct line -->
+    <path d="M105 80 H625"/>
+
+    <!-- A branch to NOR gate -->
+    <path d="M170 80 V145 H270"/>
+
+    <!-- B input -->
+    <path d="M105 190 H270"/>
+
+    <!-- NOR gate -->
+    <path d="M270 125
+             Q310 125 350 167
+             Q310 210 270 210
+             Q295 167 270 125 Z"/>
+
+    <!-- NOR output bubble -->
+    <circle cx="366" cy="167" r="8" fill="#fff"/>
+
+    <!-- NOR output to XOR -->
+    <path d="M374 167 H625"/>
+
+    <!-- XOR gate outer curved shape -->
+    <path d="M625 45
+             C690 55 735 95 780 145
+             C735 195 690 235 625 245
+             C655 180 655 110 625 45 Z"/>
+
+    <!-- XOR extra curved line -->
+    <path d="M605 45
+             C635 110 635 180 605 245"/>
+
+    <!-- XOR output -->
+    <path d="M780 145 H850"/>
+
+  </g>
+
+  <!-- Labels -->
+  <g fill="#111"
+     font-family="serif"
+     font-size="42"
+     font-weight="bold">
+
+    <text x="65" y="68">A</text>
+    <text x="65" y="205">B</text>
+    <text x="775" y="120">F</text>
+
+  </g>
+
+</svg>
+  <br>
+  Q. XOR গেইটের স্থলে কোন গেইট বসালে আউটপুট 1 হবে? [Mymensingh . 2025]`,
+  options: ["AND", "OR", "NAND", "NOR"],
+  answer: 2,
+  explain: "A এবং NOR গেটের আউটপুট একসঙ্গে কখনো 1 হয় না। তাই XOR-এর স্থলে NAND গেট বসালে আউটপুট সবসময় 1 হবে।"
+},
+{
+  q: `(101101.01)₂ এর সমকক্ষ মান কোনটি? [Mymensingh . 2025]`,
+  options: ["(55.2)₈", "(55.4)₈", "(2D.1)₁₆", "(2D.2)₁₆"],
+  answer: 0,
+  explain: "(101101.01)₂ = (55.2)₈। তাই সঠিক উত্তর ক।"
+},
+{ 
+  q: `নিচের সারণিটি দেখ এবং প্রশ্নের উত্তর দাও:
+  <br><br>
+  <svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 900 650"
+     style="width:100%;height:auto;background:#fff;display:block;">
+
+    <rect x="2" y="2" width="696" height="626"
+          fill="#fff" stroke="#111" stroke-width="3"/>
+
+    <g fill="none" stroke="#111" stroke-width="3">
+      <path d="M20 110 H680 M20 225 H680 M20 273 H680 M20 321 H680 M20 369 H680 M20 417 H680 M20 465 H680 M20 513 H680 M20 561 H680 M20 609 H680"/>
+      <path d="M20 110 V609 M175 110 V609 M330 110 V609 M485 2 V609 M680 2 V609"/>
+    </g>
+
+    <g fill="#111" font-family="Arial,sans-serif" text-anchor="middle">
+      <text x="252" y="78" font-size="43" font-weight="bold">Input</text>
+      <text x="582" y="78" font-size="43" font-weight="bold">Output</text>
+      <text x="98" y="190" font-size="36">X</text>
+      <text x="252" y="190" font-size="36">Y</text>
+      <text x="407" y="190" font-size="36">Z</text>
+      <text x="98" y="260" font-size="35">0</text>
+      <text x="252" y="260" font-size="35">0</text>
+      <text x="407" y="260" font-size="35">0</text>
+      <text x="582" y="260" font-size="35">0</text>
+      <text x="98" y="308" font-size="35">0</text>
+      <text x="252" y="308" font-size="35">0</text>
+      <text x="407" y="308" font-size="35">1</text>
+      <text x="582" y="308" font-size="35">A</text>
+      <text x="98" y="356" font-size="35">0</text>
+      <text x="252" y="356" font-size="35">1</text>
+      <text x="407" y="356" font-size="35">0</text>
+      <text x="582" y="356" font-size="35">1</text>
+      <text x="98" y="404" font-size="35">0</text>
+      <text x="252" y="404" font-size="35">1</text>
+      <text x="407" y="404" font-size="35">1</text>
+      <text x="582" y="404" font-size="35">B</text>
+      <text x="98" y="452" font-size="35">1</text>
+      <text x="252" y="452" font-size="35">0</text>
+      <text x="407" y="452" font-size="35">0</text>
+      <text x="582" y="452" font-size="35">1</text>
+      <text x="98" y="500" font-size="35">1</text>
+      <text x="252" y="500" font-size="35">0</text>
+      <text x="407" y="500" font-size="35">1</text>
+      <text x="582" y="500" font-size="35">0</text>
+      <text x="98" y="548" font-size="35">1</text>
+      <text x="252" y="548" font-size="35">1</text>
+      <text x="407" y="548" font-size="35">0</text>
+      <text x="582" y="548" font-size="35">0</text>
+      <text x="98" y="596" font-size="35">1</text>
+      <text x="252" y="596" font-size="35">1</text>
+      <text x="407" y="596" font-size="35">1</text>
+      <text x="582" y="596" font-size="35">C</text>
+    </g>
+
+    <g fill="none" stroke="#111" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M525 125 Q560 125 608 175 Q560 225 525 225 Q548 175 525 125 Z"/>
+      <path d="M514 125 Q537 175 514 225"/>
+      <circle cx="618" cy="175" r="9" fill="#fff"/>
+      <path d="M627 175 H660"/>
+    </g>
+
+    <g stroke="#111" stroke-width="3.5" fill="none">
+      <path d="M495 145 H528 M495 175 H528 M495 205 H528"/>
+    </g>
+    <g fill="#111">
+      <path d="M528 139 L540 145 L528 151 Z"/>
+      <path d="M528 169 L540 175 L528 181 Z"/>
+      <path d="M528 199 L540 205 L528 211 Z"/>
+      <path d="M654 168 L666 175 L654 182 Z"/>
+    </g>
+  </svg>
+  <br>
+  Q. A, B, C এর মান কোনটি? [Chittagong Board 2025]`,
+  options: ["১, ১, ০", "০, ০, ১", "০, ১, ০", "১, ০, ১"],
+  answer: 3,
+  explain: "সত্যক সারণি অনুযায়ী A = ১, B = ০ এবং C = ১। অতএব, সঠিক উত্তর ঘ) ১, ০, ১।"
+},
+{
+  q: `নিচের সারণিটি দেখ এবং প্রশ্নের উত্তর দাও:
+  <br><br>
+  <svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 900 650"
+     style="width:100%;height:auto;background:#fff;display:block;">
+
+    <rect x="2" y="2" width="696" height="626"
+          fill="#fff" stroke="#111" stroke-width="3"/>
+
+    <g fill="none" stroke="#111" stroke-width="3">
+      <path d="M20 110 H680 M20 225 H680 M20 273 H680 M20 321 H680 M20 369 H680 M20 417 H680 M20 465 H680 M20 513 H680 M20 561 H680 M20 609 H680"/>
+      <path d="M20 110 V609 M175 110 V609 M330 110 V609 M485 2 V609 M680 2 V609"/>
+    </g>
+
+    <g fill="#111" font-family="Arial,sans-serif" text-anchor="middle">
+      <text x="252" y="78" font-size="43" font-weight="bold">Input</text>
+      <text x="582" y="78" font-size="43" font-weight="bold">Output</text>
+      <text x="98" y="190" font-size="36">X</text>
+      <text x="252" y="190" font-size="36">Y</text>
+      <text x="407" y="190" font-size="36">Z</text>
+      <text x="98" y="260" font-size="35">0</text>
+      <text x="252" y="260" font-size="35">0</text>
+      <text x="407" y="260" font-size="35">0</text>
+      <text x="582" y="260" font-size="35">0</text>
+      <text x="98" y="308" font-size="35">0</text>
+      <text x="252" y="308" font-size="35">0</text>
+      <text x="407" y="308" font-size="35">1</text>
+      <text x="582" y="308" font-size="35">A</text>
+      <text x="98" y="356" font-size="35">0</text>
+      <text x="252" y="356" font-size="35">1</text>
+      <text x="407" y="356" font-size="35">0</text>
+      <text x="582" y="356" font-size="35">1</text>
+      <text x="98" y="404" font-size="35">0</text>
+      <text x="252" y="404" font-size="35">1</text>
+      <text x="407" y="404" font-size="35">1</text>
+      <text x="582" y="404" font-size="35">B</text>
+      <text x="98" y="452" font-size="35">1</text>
+      <text x="252" y="452" font-size="35">0</text>
+      <text x="407" y="452" font-size="35">0</text>
+      <text x="582" y="452" font-size="35">1</text>
+      <text x="98" y="500" font-size="35">1</text>
+      <text x="252" y="500" font-size="35">0</text>
+      <text x="407" y="500" font-size="35">1</text>
+      <text x="582" y="500" font-size="35">0</text>
+      <text x="98" y="548" font-size="35">1</text>
+      <text x="252" y="548" font-size="35">1</text>
+      <text x="407" y="548" font-size="35">0</text>
+      <text x="582" y="548" font-size="35">0</text>
+      <text x="98" y="596" font-size="35">1</text>
+      <text x="252" y="596" font-size="35">1</text>
+      <text x="407" y="596" font-size="35">1</text>
+      <text x="582" y="596" font-size="35">C</text>
+    </g>
+
+    <g fill="none" stroke="#111" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M525 125 Q560 125 608 175 Q560 225 525 225 Q548 175 525 125 Z"/>
+      <path d="M514 125 Q537 175 514 225"/>
+      <circle cx="618" cy="175" r="9" fill="#fff"/>
+      <path d="M627 175 H660"/>
+    </g>
+
+    <g stroke="#111" stroke-width="3.5" fill="none">
+      <path d="M495 145 H528 M495 175 H528 M495 205 H528"/>
+    </g>
+    <g fill="#111">
+      <path d="M528 139 L540 145 L528 151 Z"/>
+      <path d="M528 169 L540 175 L528 181 Z"/>
+      <path d="M528 199 L540 205 L528 211 Z"/>
+      <path d="M654 168 L666 175 L654 182 Z"/>
+    </g>
+  </svg>
+  <br>
+  Q. উদ্দীপকে উল্লিখিত চিত্রটি বাস্তবায়নের জন্য গেট হলো- [Chittagong Board 2025]
+  <br>
+  i. NOR
+  <br>
+  ii. NAND
+  <br>
+  iii. AND
+  <br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "NOR ও NAND গেট ব্যবহার করে লজিক সার্কিট বাস্তবায়ন করা যায়। AND গেটও প্রয়োজনীয় লজিক অপারেশন বাস্তবায়নে ব্যবহৃত হতে পারে। তাই i, ii ও iii সঠিক।"
+},
+{
+  q: `কোন সংখ্যা পদ্ধতিতে স্থানীয় মান নাই? [Chittagong . 2025]`,
+  options: ["রোমান", "বাইনারি", "ডেসিমেল", "অক্টাল"],
+  answer: 0,
+  explain: "রোমান সংখ্যা পদ্ধতিতে স্থানীয় মান নেই। তাই সঠিক উত্তর ক) রোমান।"
+},
+
+{
+  q: `বাইনারি যোগকে বুলিয়ান যোগের সাথে সমন্বয় করার জন্য কোন গেট ব্যবহার করা হয়? [Chittagong . 2025]`,
+  options: ["XNOR", "OR", "NOR", "XOR"],
+  answer: 3,
+  explain: "XOR গেটের আউটপুট বাইনারি যোগের Sum নির্ণয়ে ব্যবহৃত হয়। তাই সঠিক উত্তর ঘ) XOR।"
+}
+
+],
+
+  "তথ্য ও যোগাযোগ প্রযুক্তি|ওয়েব ডিজাইন পরিচিতি এবং HTML": [
+  
+{
+  q: `HTML ফাইল এডিট করার জন্য টেক্সট এডিটর কোনটি? (Combined . 2026)
+  <br>
+  i. নোটপ্যাড
+  <br>
+  ii. নোটপ্যাড++
+  <br>
+  iii. সাবলাইম টেক্সট
+  <br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "নোটপ্যাড, নোটপ্যাড++ এবং সাবলাইম টেক্সট—তিনটিই HTML ফাইল এডিট করার জন্য ব্যবহৃত হয়।"
+},
+{
+  q: `নিচের কোনটি html ডকুমেন্ট টাইপ ডিক্লারেশনে ব্যবহৃত হয়? (Combined . 2026)`,
+  options: ["< | DOCTYPE html >", "< DOCTYPE html! >", "< !DOCTYPE html >", "< DOCTYPE html; >"],
+  answer: 2,
+  explain: "HTML ডকুমেন্টের DOCTYPE ঘোষণা করার সঠিক রূপ হলো <!DOCTYPE html>।"
+},
+{
+  q: `Link Tag কোনটি? (Barisal . 2025)`,
+  options: ["< 01 >... < /01 >", "< li >---< /li >", "< b >---< /b >", "< a >---< /a >"],
+  answer: 3,
+  explain: "HTML-এ হাইপারলিংক তৈরি করতে <a> ট্যাগ ব্যবহৃত হয়।"
+},
+{
+  q: `HTML-এ টেক্সটের ফন্টের ধরন বা ফন্টের স্টাইল পরিবর্তন করতে কোন অ্যাট্রিবিউট ব্যবহৃত হয়? (Barisal . 2025)`,
+  options: ["size", "style", "name", "face"],
+  answer: 3,
+  explain: "পুরোনো HTML-এর <font> ট্যাগে face অ্যাট্রিবিউট দিয়ে ফন্টের ধরন নির্ধারণ করা হতো।"
+},
+{
+  q: `কোনটির ক্ষেত্রে ডোমেইন নেম ব্যবহার করা হয়? (Barisal . 2025)`,
+  options: ["ওয়েবসাইট", "সার্ভার", "ওয়েব ফাইল", "ফোল্ডার"],
+  answer: 0,
+  explain: "ওয়েবসাইটকে ইন্টারনেটে শনাক্ত ও访问 করার জন্য ডোমেইন নেম ব্যবহার করা হয়।"
+},
+{
+  q: `নিচের কোনটি সার্চ ইঞ্জিন? (Barisal . 2025)`,
+  options: ["Twitter", "YouTube", "Pipilika", "Wikipedia"],
+  answer: 2,
+  explain: "পিপীলিকা একটি সার্চ ইঞ্জিন।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Dhaka . 2025)
+  <br>
+  কামাল একজন ওয়েব ডেভেলপার। সে ক্লাইন্টের জন্য allnews.com ওয়েব সাইট তৈরি করেন। ওয়েব সাইটটি ব্যবহার করে দেশ-বিদেশের খবর জানা যায়।
+  <br><br>
+  উদ্দীপকে তৈরিকৃত ওয়েব সাইটটি কোন প্রকৃতির প্রতিষ্ঠান?`,
+  options: ["শিক্ষা", "বাণিজ্যিক", "সরকারি", "আন্তর্জাতিক"],
+  answer: 3,
+  explain: "উদ্দীপকে দেশ-বিদেশের খবর জানার ওয়েবসাইটের কথা বলা হয়েছে। প্রদত্ত বিকল্প অনুযায়ী উত্তর আন্তর্জাতিক।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Dhaka . 2025)
+  <br>
+  কামাল একজন ওয়েব ডেভেলপার। সে ক্লাইন্টের জন্য allnews.com ওয়েব সাইট তৈরি করেন। ওয়েব সাইটটি ব্যবহার করে দেশ-বিদেশের খবর জানা যায়।
+  <br><br>
+  উদ্দীপকে কামালের তৈরিকৃত ওয়েব সাইটটি ভিজিটের জন্য কোন ধরনের প্রটোকল ব্যবহৃত হয়?`,
+  options: ["SMTP", "VOIP", "FTP", "HTTP"],
+  answer: 3,
+  explain: "ওয়েবসাইট ভিজিট করার জন্য HTTP প্রটোকল ব্যবহৃত হয়।"
+},
+{
+  q: `"#FFFFFF" কোন রং নির্দেশ করে? (Dhaka . 2025)`,
+  options: ["সাদা", "নীল", "সায়ান", "লাল"],
+  answer: 0,
+  explain: "#FFFFFF হলো সাদা রঙের হেক্সাডেসিমাল কোড।"
+},
+{
+  q: `হাইপারমিডিয়ার উপাদান হলো- (Comilla . 2025)
+  <br>
+  i. টেক্সট
+  <br>
+  ii. অডিও
+  <br>
+  iii. ভিডিও
+  <br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "হাইপারমিডিয়ার উপাদানের মধ্যে টেক্সট, অডিও ও ভিডিও অন্তর্ভুক্ত।"
+},
+{
+  q: `<a> ট্যাগের অ্যাট্রিবিউট হলো- (Comilla . 2025)`,
+  options: ["face", "type", "target", "align"],
+  answer: 2,
+  explain: "<a> ট্যাগের target অ্যাট্রিবিউট লিংকটি কোথায় খুলবে তা নির্ধারণ করে।"
+},
+{
+  q: `<img> ট্যাগের আবশ্যিক অ্যাট্রিবিউট কোনটি? (Comilla . 2025)`,
+  options: ["src", "href", "title", "border"],
+  answer: 0,
+  explain: "img ট্যাগে ছবির উৎস বা ঠিকানা নির্ধারণ করতে src অ্যাট্রিবিউট ব্যবহৃত হয়।"
+  },
+  {
+  q: `উদ্দীপকের আলোকে প্রশ্নের উত্তর দাও: (Comilla . 2025)
+  <br>
+  <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 540 245">
+    <rect x="10" y="10" width="520" height="220" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <path d="M10 70 H530 M150 70 V230 M276 70 V230 M403 70 V230 M150 123 H530 M150 176 H530" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <g fill="currentColor" font-family="serif" font-size="27" text-anchor="middle" dominant-baseline="middle">
+      <text x="270" y="41">X</text>
+      <text x="80" y="150">Y</text>
+      <text x="213" y="98">A</text>
+      <text x="339" y="98">B</text>
+      <text x="466" y="98">C</text>
+      <text x="213" y="150">D</text>
+      <text x="339" y="150">E</text>
+      <text x="466" y="150">F</text>
+      <text x="213" y="203">G</text>
+      <text x="339" y="203">H</text>
+      <text x="466" y="203">I</text>
+    </g>
+  </svg>
+  <br>
+  প্রশ্ন: উদ্দীপকের টেবিলটি তৈরি করতে HTML কোডে colspan ও rowspan এর মান হবে যথাক্রমে-`,
+  options: ["2, 3", "3, 2", "4, 3", "3, 4"],
+  answer: 2,
+  explain: "X সেলটি মোট ৪টি কলাম জুড়ে বিস্তৃত, তাই colspan = 4। Y সেলটি ৩টি সারি জুড়ে বিস্তৃত, তাই rowspan = 3। সঠিক উত্তর গ।"
+},
+{
+  q: `HTML এ ইমেজ ফরমেট সাপোর্ট করে- (Dinajpur . 2025)
+  <br>
+  i. gif
+  <br>
+  ii. png
+  <br>
+  iii. jpg
+  <br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "HTML-এ GIF, PNG এবং JPG—তিনটি ইমেজ ফরমেটই সাপোর্ট করে।"
+},
+{
+  q: `src অ্যাট্রিবিউট কোন ট্যাগে ব্যবহৃত হয়? (Sylhet . 2025)`,
+  options: ["< div >", "< a >", "< img >", "< span >"],
+  answer: 2,
+  explain: "HTML-এর <img> ট্যাগে ছবির উৎস বা ঠিকানা নির্ধারণ করতে src অ্যাট্রিবিউট ব্যবহৃত হয়।"
+},
+{
+  q: `নিচের কোনটি ওয়েব ব্রাউজার? (Sylhet . 2025)`,
+  options: ["Imo", "Opera", "Viber", "Google"],
+  answer: 1,
+  explain: "Opera একটি ওয়েব ব্রাউজার।"
+},
+{
+  q: `হাইপারলিংক হচ্ছে- (Sylhet . 2025)
+  <br>
+  i. একাধিক ফাইলের সংযোগ
+  <br>
+  ii. একাধিক ওয়েবপেইজের সংযোগ
+  <br>
+  iii. একাধিক ফিল্ডের সংযোগ
+  <br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "হাইপারলিংকের মাধ্যমে একাধিক ফাইল ও ওয়েবপেইজের মধ্যে সংযোগ স্থাপন করা যায়।"
+},
+{
+  q: `টেবিলের সেলগুলোতে অবস্থিত লেখার মধ্যে দূরত্ব নিয়ন্ত্রণের জন্য ব্যবহৃত অ্যাট্রিবিউট কোনটি? (Sylhet . 2025)`,
+  options: ["rowspan", "colspan", "cellpadding", "cellspacing"],
+  answer: 2,
+  explain: "cellpadding অ্যাট্রিবিউটের মাধ্যমে টেবিলের সেলের ভেতরের লেখা ও সেলের সীমানার মধ্যবর্তী ফাঁকা জায়গা নিয়ন্ত্রণ করা হয়।"
+},
+{
+  q: `<ol type = "A" start = "3"> এর আউটপুট কেমন হবে? (Sylhet . 2025)`,
+  options: ["1. 2.", "3. 4.", "A. B.", "C. D."],
+  answer: 3,
+  explain: "type = A হলে বড় হাতের অক্ষরে তালিকা তৈরি হয় এবং start = 3 হলে C থেকে শুরু হয়। তাই আউটপুট C. D.।"
+},
+{
+  q: `HTML-এ কোন এলিমেন্টের মাধ্যমে অন্য এলিমেন্টের অংশ নির্ধারণ করা যায়? (Mymensingh . 2025)`,
+  options: ["< div >", "< span >", "< style >", "< font >"],
+  answer: 1,
+  explain: "<span> এলিমেন্টের মাধ্যমে কোনো টেক্সট বা ইনলাইন কনটেন্টের নির্দিষ্ট অংশ আলাদা করে নির্ধারণ করা যায়।"
+},
+{
+  q: `টেবিল বর্ডার থেকে ডেটার দূরত্ব নির্ধারণের অ্যাট্রিবিউট হলো- (Mymensingh . 2025)`,
+  options: ["cellspacing", "rowspan", "colepan", "cellpadding"],
+  answer: 3,
+  explain: "cellpadding অ্যাট্রিবিউটের মাধ্যমে টেবিলের বর্ডার ও ডেটার মধ্যবর্তী দূরত্ব নির্ধারণ করা হয়।"
+},
+{
+  q: `উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Mymensingh . 2025)
+  <br>
+  সুব্রত HTML কোড দিয়ে HSC.jpg নামের একটি ফাইলযুক্ত করে ওয়েবপেজ তৈরি করে। পরবর্তীতে ওয়েবপেজটি সবাইকে প্রদর্শনের জন্য প্রয়োজনীয় পদক্ষেপ গ্রহণ করে।
+  <br><br>
+  উদ্দীপকের ফাইলটির জন্য আবশ্যকীয় অ্যাট্রিবিউট কোনটি?`,
+  options: ["href", "img", "src", "alt"],
+  answer: 2,
+  explain: "ছবি সংযুক্ত করার জন্য <img> ট্যাগে src অ্যাট্রিবিউট ব্যবহার করা হয়।"
+},
+{
+  q: `উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Mymensingh . 2025)
+  <br>
+  সুব্রত HTML কোড দিয়ে HSC.jpg নামের একটি ফাইলযুক্ত করে ওয়েবপেজ তৈরি করে। পরবর্তীতে ওয়েবপেজটি সবাইকে প্রদর্শনের জন্য প্রয়োজনীয় পদক্ষেপ গ্রহণ করে।
+  <br><br>
+  সুব্রতের গৃহীত পদক্ষেপসমূহ হচ্ছে-
+  <br>
+  i. পাবলিক আইপির ব্যবহার
+  <br>
+  ii. ওয়েবপেজ হোস্টিং
+  <br>
+  iii. ডোমেইন নেম রেজিস্ট্রেশন
+  <br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "ওয়েবসাইট সবার জন্য উন্মুক্ত করতে পাবলিক IP, ওয়েব হোস্টিং ও ডোমেইন নেম প্রয়োজন।"
+},
+{
+  q: `ইন্টারনেট সংযোগের ক্ষেত্রে সবচেয়ে গুরুত্বপূর্ণ হলো- (Chittagong . 2025)`,
+  options: ["IP Address", "Domain Name", "Browser", "Search Engine"],
+  answer: 0,
+  explain: "নেটওয়ার্কে ডিভাইস শনাক্ত ও যোগাযোগের জন্য IP Address গুরুত্বপূর্ণ।"
+},
+{
+  q: `ওয়েবসাইট নিয়ে প্রথম কে চিন্তাভাবনা করেন? (Chittagong . 2025)`,
+  options: ["মার্শাল ম্যাকলুহান", "তি মরগ্যান", "টিম বার্নাস লি", "লেডি অ্যাডা"],
+  answer: 2,
+  explain: "টিম বার্নার্স-লি World Wide Web-এর ধারণা দেন।"
+},
+{
+  q: `HTML ফাইল এডিট করার জন্য ব্যবহৃত টেক্সট এডিটর হলো-
+  (Rajshahi . 2025)
+  <br>
+  i. নোটপ্যাড++
+  <br>
+  ii. সাবলাইম টেক্সট
+  <br>
+  iii. নোটপ্যাড
+  <br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "নোটপ্যাড++, সাবলাইম টেক্সট ও নোটপ্যাড—সবগুলোই HTML ফাইল এডিট করার টেক্সট এডিটর।"
+},
+{
+  q: `<img> ট্যাগের সাথে মিল রয়েছে কোন ট্যাগের? (Rajshahi . 2025)`,
+  options: ["< hr >", "< tr >", "< a >", "< div >"],
+  answer: 0,
+  explain: "<img> ও <hr> উভয়ই Empty বা Void Element।"
+},
+{
+  q: `ক্রমযুক্ত তালিকা প্রকাশের জন্য ব্যবহৃত ট্যাগ কোনটি? (Jessore . 2025)`,
+  options: ["< ul >", "< ol >", "< br >", "< del >"],
+  answer: 1,
+  explain: "HTML-এ ক্রমযুক্ত তালিকা তৈরি করতে <ol> ট্যাগ ব্যবহৃত হয়।"
+},
+{
+  q: `দৈর্ঘ্য 120Px প্রস্থ 150Px আকারের Flag.jpg নামক ছবি সংযুক্তির জন্য নিচের সঠিক HTML কোড কোনটি? (Jessore . 2025)`,
+  options: [
+    '< imgsrc ="Flag"height = "120Px" width="150Px">',
+    '< imgsrc = "Flag.jpg"height = 120Px width="150Px">',
+    '< imgsrc = "Flag.jpg"height ="120Px" width="150Px">',
+    '< imgsrc ="Flag.jpg"h = "120Px",w="150Px">'
+  ],
+  answer: 2,
+  explain: "ছবি সংযুক্ত করতে src এবং ছবির দৈর্ঘ্য ও প্রস্থ নির্ধারণ করতে height ও width অ্যাট্রিবিউট ব্যবহৃত হয়।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Jessore . 2025)
+  <br>
+  লিপি HTML ব্যবহার করে ওয়েবপেইজ তৈরি করে এবং এক পেইজ থেকে অন্য পেইজ সংযুক্তির জন্য কাজ করে।
+  <br><br>
+  উদ্দীপকের কাজ করতে নিচের কোন Tag ব্যবহৃত হচ্ছে?`,
+  options: ["< Style >", "< Link >", "< a >", "< span >"],
+  answer: 2,
+  explain: "এক ওয়েবপেইজ থেকে অন্য ওয়েবপেইজে সংযোগ তৈরি করতে <a> ট্যাগ ব্যবহৃত হয়।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Jessore . 2025)
+  <br>
+  লিপি HTML ব্যবহার করে ওয়েবপেইজ তৈরি করে এবং এক পেইজ থেকে অন্য পেইজ সংযুক্তির জন্য কাজ করে।
+  <br><br>
+  নতুন ট্যাবে ওয়েব পেইজ খুলতে উক্ত ট্যাগের এট্রিবিউট কোনটি?`,
+  options: ['target="_self"', 'target="_blank"', 'target="_Parent"', 'target = "Label"'],
+  answer: 1,
+  explain: 'target="_blank" ব্যবহার করলে লিংকটি নতুন ট্যাবে খোলে।'
+},
+{
+  q: `Table এর element Tag বলা হতে পারে- (Jessore . 2025)
+  <br>
+  i. tr
+  <br>
+  ii. td
+  <br>
+  iii. tbody
+  <br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "tr, td এবং tbody—তিনটিই HTML Table-এর Element Tag।"
+},
+{
+  q: `হাইপারলিংকে ক্লিক করলে স্বয়ংক্রিয়ভাবে নতুন ট্যাবে খুলতে নিচের কোন অ্যাট্রিবিউট ব্যবহৃত হয়? (কুমিল্লা ভিক্টোরিয়া সরকারি কলেজ, কুমিল্লা . ভিক্টোরিয়া . 2024)`,
+  options: ["_top", "_blank", "_self", "_target"],
+  answer: 1,
+  explain: "_blank ব্যবহার করলে হাইপারলিংক নতুন ট্যাবে খোলে।"
+},
+{
+  q: `<br> ট্যাগে থাকে না (কুমিল্লা ভিক্টোরিয়া সরকারি কলেজ, কুমিল্লা . ভিক্টোরিয়া . 2024)
+  <br>
+  i. টেক্সট ফিল্ড
+  <br>
+  ii. ওপেনিং ট্যাগ
+  <br>
+  iii. ক্লোজিং ট্যাগ
+  <br>
+  উপরের কোনটি সঠিক?`,
+  options: ["i ও iii", "iii", "ii", "i, ii ও iii"],
+  answer: 0,
+  explain: "<br> একটি Empty Element। এতে টেক্সট ফিল্ড ও ক্লোজিং ট্যাগ থাকে না।"
+},
+{
+  q: `https এর পূর্ণরূপ- (কুমিল্লা ভিক্টোরিয়া সরকারি কলেজ, কুমিল্লা . ভিক্টোরিয়া . 2024)`,
+  options: [
+    "hypertext transfer protocol system",
+    "hypertext transfer protocol service",
+    "hypertext transfer protocol security",
+    "hypertext transfer protocol secure"
+  ],
+  answer: 3,
+  explain: "HTTPS-এর পূর্ণরূপ Hypertext Transfer Protocol Secure।"
+},
+{
+  q: `নিচের এইচটিএমএল কোড অংশ লক্ষ্য কর এবং প্রশ্নের উত্তর দাও (কুমিল্লা ভিক্টোরিয়া সরকারি কলেজ, কুমিল্লা . ভিক্টোরিয়া . 2024)
+  <br>
+  H <sub>2</sub>SO<sup>4</sup><br>
+  <li> ACID </li></ol>
+  <br><br>
+  প্রথম লাইনের আউটপুট কোনটি?`,
+  options: ["H₂SO₄", "H₂SO⁴", "H2SO4", "H₂SO⁸"],
+  answer: 1,
+  explain: "<sub> ট্যাগের 2 নিচে এবং <sup> ট্যাগের 4 উপরে প্রদর্শিত হয়। তাই আউটপুট H₂SO⁴।"
+},
+{
+  q: `নিচের এইচটিএমএল কোড অংশ লক্ষ্য কর এবং প্রশ্নের উত্তর দাও (কুমিল্লা ভিক্টোরিয়া সরকারি কলেজ, কুমিল্লা . ভিক্টোরিয়া . 2024)
+  <br>
+  H <sub>2</sub>SO<sup>4</sup><br><li> ACID </li></ol>
+  <br><br>
+  ২য় লাইনটিতে কি পরিবর্তন করলে আউটপুট X. ACID হবে?`,
+  options: [
+    '< ol type="1" start="x">< li >ACID',
+    '< ol type="1" start="10" >< li > ACID',
+    '< oltype="A"start="24" > < li>ACID',
+    '< ol type="A" start="X" >< li >ACID'
+  ],
+  answer: 2,
+  explain: 'type="A" দিয়ে বড় হাতের বর্ণের তালিকা তৈরি হয় এবং start="24" দিলে X থেকে শুরু হয়।'
+},
+{
+  q: `HTML এ ডায়নামিক ওয়েব পেইজ তৈরির জন্য ফাইলের এক্সটেনশন কোনটি? (নটরডেম কলেজ, . 2024)
+  <br>
+  i. .htm
+  <br>
+  ii. .jsp
+  <br>
+  iii. .asp
+  <br>
+  কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 2,
+  explain: ".jsp এবং .asp এক্সটেনশন ডায়নামিক ওয়েব পেইজ তৈরিতে ব্যবহৃত হয়।"
+},
+{
+  q: `&lt;hr&gt; ট্যাগের সাথে মিল আছে এই রকম ট্যাগ কোনটি? [নটরডেম কলেজ . 2024]
+  <br><br>
+  i. &lt;del&gt;
+  <br>
+  ii. &lt;image&gt;
+  <br>
+  iii. &lt;frame&gt;
+  <br><br>
+  কোনটি সঠিক?`,
+  options: ["i", "ii", "iii", "i, ii ও iii"],
+  answer: 2,
+  explain: "&lt;hr&gt; এবং &lt;frame&gt; উভয়ই Empty Tag।"
+},
+
+{
+  q: `IPV6 অ্যাড্রেস কত বাইটের হয়? [নটরডেম কলেজ . 2024]`,
+  options: ["১৬", "১৭", "১৮", "১৯"],
+  answer: 0,
+  explain: "IPv6 অ্যাড্রেস ১২৮ বিট বা ১৬ বাইটের হয়।"
+},
+
+{
+  q: `ফন্ট ট্যাগে ব্যবহৃত অ্যাট্রিবিউটসমূহ [নটরডেম কলেজ . 2024]
+  <br><br>
+  i. border
+  <br>
+  ii. size
+  <br>
+  iii. face
+  <br><br>
+  কোনটি সঠিক?`,
+  options: ["i", "ii", "ii ও iii", "i, ii ও iii"],
+  answer: 2,
+  explain: "Font ট্যাগে size ও face অ্যাট্রিবিউট ব্যবহৃত হয়।"
+},
+
+{
+  q: `কনটেইনার ট্যাগ হচ্ছে- [নটরডেম কলেজ . 2024]
+  <br><br>
+  i. &lt;s&gt;
+  <br>
+  ii. &lt;hr&gt;
+  <br>
+  iii. &lt;ins&gt;
+  <br><br>
+  কোনটি সঠিক?`,
+  options: ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+  answer: 2,
+  explain: "&lt;s&gt; এবং &lt;ins&gt; কনটেইনার ট্যাগ। &lt;hr&gt; একটি Empty Tag।"
+},
+
+{
+  q: `HTML প্রোগ্রাম লিখতে কী ব্যবহার বাধ্যতামূলক? [ঢাকা রেসিডেনসিয়াল মডেল কলেজ . 2024]`,
+  options: ["HTML Tag", "HTML Text", "Only attribute", "Extension Name"],
+  answer: 0,
+  explain: "HTML প্রোগ্রাম লেখার জন্য HTML Tag ব্যবহার করা হয়।"
+},
+
+{
+  q: `অ্যাট্রিবিউট ছাড়া করা যায় না-
+  <br><br>
+  i. হাইপারলিঙ্ক
+  <br>
+  ii. ছবি
+  <br>
+  iii. এংকার
+  <br><br>
+  নিচের কোনটি সঠিক? [ঢাকা রেসিডেনসিয়াল মডেল কলেজ . 2024]`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "হাইপারলিঙ্ক, ছবি এবং এংকারের নির্দিষ্ট কাজ সম্পাদনে প্রয়োজনীয় অ্যাট্রিবিউট ব্যবহৃত হয়।"
+},
+
+{
+  q: `ডোমেইন নেম (Domain name) কী? [আদমজী ক্যান্টনমেন্ট কলেজ . 2024]`,
+  options: ["ওয়েব ফাইলের নাম", "সার্ভারের নাম", "ওয়েবসাইটের একটি স্বতন্ত্র নাম", "ফোল্ডারের নাম"],
+  answer: 2,
+  explain: "ডোমেইন নেম হলো একটি ওয়েবসাইটের স্বতন্ত্র নাম বা ঠিকানা।"
+},
+{
+  q: `টেবিল তৈরি করতে প্রয়োজনীয় ট্যাগ- [ঢাকা কলেজ . 2024]
+  <br><br>
+  i. &lt;th&gt;...&lt;/th&gt;
+  <br>
+  ii. &lt;tr&gt;...&lt;/tr&gt;
+  <br>
+  iii. &lt;td&gt;...&lt;/td&gt;
+  <br><br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "HTML টেবিল তৈরিতে th, tr ও td—তিনটি ট্যাগই ব্যবহৃত হয়।"
+},
+
+{
+  q: `সাইট ডেভেলপমেন্টের সাথে সাথে কোনটি করা হয়? [ঢাকা কলেজ . 2024]`,
+  options: ["ডিবাগিং", "ফিচার ইমপ্লিমেন্টেশন", "ডেটাবেজ সংযোগ স্থাপন", "ওয়্যারফ্রেম তৈরি"],
+  answer: 0,
+  explain: "সাইট ডেভেলপমেন্টের সময় ত্রুটি শনাক্ত ও সংশোধনের জন্য ডিবাগিং করা হয়।"
+},
+
+{
+  q: `border অ্যাট্রিবিউটে কোন ভ্যালু লিখলে বর্ডার প্রদর্শিত হবে না? [ঢাকা কলেজ . 2024]`,
+  options: ["border='4'", "border='alt'", "border='0'", "border='null'"],
+  answer: 2,
+  explain: "border='0' দিলে বর্ডার প্রদর্শিত হয় না।"
+},
+
+{
+  q: `ওয়েবপেজগুলোকে পরস্পরের সাথে লিংক করার জন্য কোন ট্যাগ ব্যবহৃত হয়? [ঢাকা কমার্স কলেজ . 2024]`,
+  options: ["&lt;a&gt;", "&lt;i&gt;", "&lt;href&gt;", "&lt;link&gt;"],
+  answer: 0,
+  explain: "HTML-এ ওয়েবপেজের মধ্যে হাইপারলিঙ্ক তৈরিতে &lt;a&gt; ট্যাগ ব্যবহৃত হয়।"
+},
+
+{
+  q: `নিচের কোনটি Empty Tag? [ঢাকা কমার্স কলেজ . 2024]`,
+  options: ["&lt;u&gt;", "&lt;h1&gt;", "&lt;a&gt;", "&lt;img&gt;"],
+  answer: 3,
+  explain: "&lt;img&gt; একটি Empty Tag।"
+},
+
+{
+  q: `HTML ভাষার কতটি হেডিং ট্যাগ আছে? [ঢাকা কমার্স কলেজ . 2024]`,
+  options: ["2", "4", "6", "8"],
+  answer: 2,
+  explain: "HTML-এ h1 থেকে h6 পর্যন্ত মোট ৬টি Heading Tag রয়েছে।"
+},
+
+{
+  q: `কোনটি বেসিক ট্যাগ? [ভিকারুননিসা নূন স্কুল এন্ড কলেজ . 2024]`,
+  options: ["&lt;b&gt;", "&lt;h1&gt;", "&lt;img&gt;", "&lt;body&gt;"],
+  answer: 3,
+  explain: "&lt;body&gt; HTML-এর একটি Basic Tag।"
+},
+
+{
+  q: `ইন্টারনেট ব্যবহার করে পাঠানো লিখিত তথ্যের নাম হলো- [ভিকারুননিসা নূন স্কুল এন্ড কলেজ . 2024]`,
+  options: ["Hypertext", "Hypermedia", "Hyperlink", "Hyper reference"],
+  answer: 0,
+  explain: "ইন্টারনেটে সংযুক্ত লিংকযুক্ত লিখিত তথ্যকে Hypertext বলা হয়।"
+},
+
+{
+  q: `নিচের কোনটি কন্টেইনার ট্যাগ? [ভিকারুননিসা নূন স্কুল এন্ড কলেজ . 2024]`,
+  options: ["&lt;ul&gt;", "&lt;br&gt;", "&lt;hr&gt;", "&lt;img&gt;"],
+  answer: 0,
+  explain: "&lt;ul&gt; একটি Container Tag।"
+},
+
+{
+  q: `হাইপারলিঙ্কের মাধ্যমে ওয়েবসাইটকে-
+  <br><br>
+  i. তথ্যবহুল করা যায়
+  <br>
+  ii. সমৃদ্ধ করা যায়
+  <br>
+  iii. আকর্ষণীয় করা যায়
+  <br><br>
+  নিচের কোনটি সঠিক? [ভিকারুননিসা নূন স্কুল এন্ড কলেজ . 2024]`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "হাইপারলিঙ্কের মাধ্যমে ওয়েবসাইটকে তথ্যবহুল, সমৃদ্ধ ও আকর্ষণীয় করা যায়।"
+},
+
+{
+  q: `কোন Heading Tag এর Size সবচেয়ে ছোট? [আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল . 2024]`,
+  options: ["h1", "h3", "h5", "h6"],
+  answer: 3,
+  explain: "HTML-এ h6 Heading Tag-এর আকার সবচেয়ে ছোট।"
+},
+
+{
+  q: `ওয়েবসাইট পাবলিশিং এর প্রথম দুইটি ধাপগুলো-
+  <br><br>
+  i. domain registration
+  <br>
+  ii. Hosting
+  <br>
+  iii. Search Engine Optimization
+  <br><br>
+  নিচের কোনটি সঠিক? [আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল . 2024]`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "ওয়েবসাইট পাবলিশিংয়ের প্রথম দুটি ধাপ হলো Domain Registration ও Hosting।"
+},
+
+{
+  q: `নিচের উদ্দীপকের আলোকে নিম্নোক্ত প্রশ্নের উত্তর দাও:
+  <br><br>
+  <span style="display:block;text-align:center;">&lt;p align="center"&gt; Bangladesh &lt;/p&gt;</span>
+  <br>
+  Q. উদ্দীপকের element Content কোনটি? [আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল . 2024]`,
+  options: ["align", "Center", "Bangladesh", "p"],
+  answer: 2,
+  explain: "উদ্দীপকে Bangladesh হলো Element Content।"
+},
+
+{
+  q: `নিচের উদ্দীপকের আলোকে নিম্নোক্ত প্রশ্নের উত্তর দাও:
+  <br><br>
+  <span style="display:block;text-align:center;">&lt;p align="center"&gt; Bangladesh &lt;/p&gt;</span>
+  <br>
+  Q. উদ্দীপকে কোনটি attribute value? [আইডিয়াল স্কুল অ্যান্ড কলেজ, মতিঝিল . 2024]`,
+  options: ["align", "Center", "Bangladesh", "P"],
+  answer: 1,
+  explain: "উদ্দীপকে center হলো align অ্যাট্রিবিউটের Value।"
+},
+
+{
+  q: `ওয়েবসাইটের ঠিকানা বলা হয় কোনটিকে? [রাজউক উত্তরা মডেল কলেজ, ঢাকা . 2024]`,
+  options: ["ডোমেইন টাইপ", "https", "ব্রাউজার", "ডোমেইন নাম"],
+  answer: 3,
+  explain: "ওয়েবসাইটের ঠিকানাকে Domain Name বলা হয়।"
+},
+{
+  q: `হোস্ট কম্পিউটারের অপর নাম কী? (রাজউক উত্তরা মডেল কলেজ, ঢাকা . রাজউক উত্তরা . 2024)`,
+  options: ["সার্ভার", "ক্লায়েন্ট", "রিসোর্স", "মাধ্যম"],
+  answer: 0,
+  explain: "হোস্ট কম্পিউটার নেটওয়ার্কে সার্ভার হিসেবে কাজ করে।"
+},
+{
+  q: `কোনটি HTTP এর কাজ নয়? (রাজউক উত্তরা মডেল কলেজ, ঢাকা . রাজউক উত্তরা . 2024)`,
+  options: ["ব্রাউজার এবং সার্ভারের মধ্যে সংযোগ স্থাপন করা", "ক্লায়েন্টের অনুরোধ সার্ভারে প্রেরণ করা", "ক্লায়েন্টের কাছে পৌঁছানোর সময় ডেটা বিভিন্ন এবং পরিবর্তন করা", "ট্রান্সমিশন সম্পূর্ণ হলে ট্রান্সমিশন বন্ধ করা"],
+  answer: 2,
+  explain: "HTTP ডেটা আদান-প্রদানের নিয়ম নির্ধারণ করে; ডেটা পরিবর্তন করা এর কাজ নয়।"
+},
+{
+  q: `অর্ডার লিস্টের সাথে কোন এট্রিবিউটটি ব্যবহার হতে পারে? (রাজউক উত্তরা মডেল কলেজ, ঢাকা . রাজউক উত্তরা . 2024)`,
+  options: ["start", "face", "caption", "align"],
+  answer: 0,
+  explain: "Ordered List-এর ক্রমিক সংখ্যা নির্দিষ্ট করতে start অ্যাট্রিবিউট ব্যবহার করা যায়।"
+},
+{
+  q: `কোনটি align এট্রিবিউটের মান হিসাবে ব্যবহার হতে পারে? (রাজউক উত্তরা মডেল কলেজ, ঢাকা . রাজউক উত্তরা . 2024)`,
+  options: ["top", "down", "center", "up"],
+  answer: 2,
+  explain: "center হলো align অ্যাট্রিবিউটের একটি প্রচলিত মান।"
+},
+{
+  q: `www হলো- (হলিক্রস কলেজ . 2024)`,
+  options: ["4G", "2G", "3G", "5G"],
+  answer: 0,
+  explain: "প্রদত্ত বিকল্পগুলোর কোনোটিই WWW-এর সঠিক পরিচয় নয়। WWW-এর পূর্ণরূপ World Wide Web।"
+},
+{
+  q: `a² + 5a³ HTML ভাষায় কী হবে? (হলিক্রস কলেজ . 2024)`,
+  options: ["&lt;sup&gt;a2&lt;/sup&gt; + &lt;sup&gt;5a3&lt;/sup&gt;", "a &lt;sup&gt; a2 &lt;/sup&gt; + &lt;sup&gt;5a3", "&lt;sup&gt;a2&lt;/sup&gt; + &lt;sub&gt;5a3&lt;/sub&gt;", "a&lt;sup&gt;2&lt;/sup&gt; + 5a&lt;sup&gt;3&lt;/sup&gt;"],
+  answer: 3,
+  explain: "উর্ধ্বলিখিত সংখ্যা দেখাতে sup ট্যাগ ব্যবহার করা হয়।"
+},
+{
+  q: `&lt;a href ='gnmc.edu.bd" &gt;&lt;img src ="Image .jpg" width=" 50% " height=" 60%" &gt; উদ্দীপকে কয়টি এট্রিবিউট ব্যবহৃত হয়েছে? (হলিক্রস কলেজ . 2024)`,
+  options: ["২টি", "৩টি", "৪টি", "৬টি"],
+  answer: 3,
+  explain: "এখানে href, src, width ও height—মোট ৪টি অ্যাট্রিবিউট রয়েছে।"
+},
+{
+  q: `Order List এর ক্রমিক নাম্বার কয় ধরনের হতে পারে? (হলিক্রস কলেজ . 2024)`,
+  options: ["২", "৩", "৪", "৫"],
+  answer: 2,
+  explain: "Ordered List-এর ক্রমিক সংখ্যা ৫ ধরনের হতে পারে: 1, A, a, I ও i।"
+},
+{
+  q: `HTML এ কালো রঙের কালার কোড কী? (হলিক্রস কলেজ . 2024)`,
+  options: ["#FFFFFF", "#000000", "#OFFFO", "#FFOOFF"],
+  answer: 1,
+  explain: "কালো রঙের হেক্সাডেসিমেল কালার কোড হলো #000000।"
+},
+{
+  q: `ফন্টের নামের পরিবর্তনে কোন অ্যাট্রিবিউট ব্যবহার করা হয়? (হলিক্রস কলেজ . 2024)`,
+  options: ["Size", "font", "face", "Name"],
+  answer: 2,
+  explain: "font ট্যাগের face অ্যাট্রিবিউট দিয়ে ফন্টের নাম নির্ধারণ করা হয়।"
+},
+{
+  q: `border অ্যাট্রিবিউটে কোন ভ্যালু লিখলে বর্ডার প্রদর্শিত হবে না? (ঢাকা সিটি কলেজ . ঢাকা সিটি . 2024)`,
+  options: [`border="1"`, `border="alt"`, `border="0"`, `border="null"`],
+  answer: 2,
+  explain: "border=\"0\" দিলে বর্ডার প্রদর্শিত হয় না।"
+},
+{
+  q: `নতুন উইন্ডোতে ওয়েবপেইজ ওপেন করতে ব্যবহৃত অ্যাট্রিবিউট কোনটি? (ঢাকা সিটি কলেজ . ঢাকা সিটি . 2024)`,
+  options: ["href", "target", "src", "title"],
+  answer: 1,
+  explain: "target=\"_blank\" ব্যবহার করলে লিংকটি নতুন উইন্ডো বা ট্যাবে খোলে।"
+},
+{
+  q: `নিচের উদ্দীপকের আলোকে নিম্নোক্ত প্রশ্নের উত্তর দাও (ঢাকা সিটি কলেজ . ঢাকা সিটি . 2024)
+তুলি ওয়েবপেইজ ডিজাইনার হওয়ার জন্য HTML শিখছে। বর্তমানে সে ওয়েবপেইজে হাইপারলিংক কীভাবে ব্যবহার করে তা শিখছে।
+Q. তুলি কোন ট্যাগ ব্যবহার করে হাইপারলিংক করবে?`,
+  options: ["&lt;caption&gt;", "&lt;a&gt;", "&lt;head&gt;", "&lt;hr&gt;"],
+  answer: 1,
+  explain: "HTML-এ হাইপারলিংক তৈরির জন্য a ট্যাগ ব্যবহার করা হয়।"
+},
+{
+  q: `নিচের উদ্দীপকের আলোকে নিম্নোক্ত প্রশ্নের উত্তর দাও (ঢাকা সিটি কলেজ . ঢাকা সিটি . 2024)
+তুলি ওয়েবপেইজ ডিজাইনার হওয়ার জন্য HTML শিখছে। বর্তমানে সে ওয়েবপেইজে হাইপারলিংক কীভাবে ব্যবহার করে তা শিখছে।
+Q. তুলি হাইপারলিংক ব্যবহার করে ওয়েবপেজ-
+<br>
+i. সমৃদ্ধ করতে পারবে
+<br>
+ii. শ্রম সাশ্রয়ী করতে পারবে
+<br>
+iii. আকর্ষণীয় করতে পারবে
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "হাইপারলিংক ওয়েবপেজকে সমৃদ্ধ, শ্রম সাশ্রয়ী ও আকর্ষণীয় করতে পারে।"
+},
+{
+  q: `টিম বার্নাস লী-র সাথে সম্পর্কযুক্ত- (ঢাকা সিটি কলেজ . ঢাকা সিটি . 2024)
+<br>
+i. www ও MIT-এর অধ্যাপক
+<br>
+ii. Google এর জনক ও তড়িৎ প্রকৌশলী
+<br>
+iii. HTML ও জেনেভার CERN
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "টিম বার্নার্স-লি WWW-এর উদ্ভাবক এবং CERN-এ HTML ও ওয়েবের উন্নয়নের সঙ্গে যুক্ত ছিলেন।"
+},
+{
+  q: `নিচের কোনটি ফাঁকা ট্যাগ? (ঢাকা সিটি কলেজ . ঢাকা সিটি . 2024)`,
+  options: ["&lt;th&gt;", "&lt;td&gt;", "&lt;br&gt;", "&lt;em&gt;"],
+  answer: 2,
+  explain: "br একটি ফাঁকা বা Empty Tag।"
+},
+{
+  q: `কোন HTML ট্যাগটি ড্রপ ডাউন বক্স তৈরিতে ব্যবহৃত হয়? (চট্টগ্রাম কলেজ . 2024)`,
+  options: ["&lt;option&gt;", "&lt;frame&gt;", "&lt;select&gt;", "&lt;input&gt;"],
+  answer: 2,
+  explain: "select ট্যাগ ব্যবহার করে ড্রপ ডাউন তালিকা তৈরি করা হয়।"
+},
+{
+  q: `HTML এ বাংলা ফন্ট ব্যবহারের জন্য কোন এট্রিবিউট প্রয়োজন? (চট্টগ্রাম কলেজ . 2024)`,
+  options: ["font", "href", "face", "Sre"],
+  answer: 2,
+  explain: "font ট্যাগের face অ্যাট্রিবিউট দিয়ে বাংলা ফন্টের নাম নির্ধারণ করা যায়।"
+},
+{
+  q: `HTML হচ্ছে— (চট্টগ্রাম কলেজ . 2024)
+<br>
+i. শেখা সহজ
+<br>
+ii. কেস সেনসিটিভ
+<br>
+iii. রক্ষণাবেক্ষণ সহজ
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "HTML শেখা ও রক্ষণাবেক্ষণ সহজ; HTML কেস সেনসিটিভ নয়।"
+},
+{
+  q: `কোনটি এলিমেন্টের মাধ্যমে এলিমেন্টের নির্দিষ্ট অংশ বাছাই করা যায়? (চট্টগ্রাম কলেজ . 2024)`,
+  options: ["div", "mark", "ins", "span"],
+  answer: 3,
+  explain: "span একটি ইনলাইন কন্টেইনার, যা কোনো এলিমেন্টের নির্দিষ্ট অংশ নির্বাচন ও স্টাইল করতে ব্যবহৃত হয়।"
+},
+{
+  q: `একটি ওয়েবসাইটে প্রথমে যে পৃষ্ঠা থাকে, তাকে বলা হয়- (সরকারি হাজী মুহাম্মদ মহসিন কলেজ, চট্টগ্রাম . সরকারি হাজী . 2024)`,
+  options: ["মূলধারার পেইজ", "হোম পেইজ", "শাখা উপধারা পেইজ", "শাখা প্রশাখা পেইজ"],
+  answer: 1,
+  explain: "ওয়েবসাইটের প্রথম বা প্রধান পৃষ্ঠাকে হোম পেইজ বলা হয়।"
+},
+{
+  q: `নতুন Browser Window তে page খোলার জন্য কোন Command টি প্রযোজ্য? (সরকারি হাজী মুহাম্মদ মহসিন কলেজ, চট্টগ্রাম . সরকারি হাজী . 2024)`,
+  options: [`target="_self"`, `target="_blank"`, `target="_parent"`, `target="_top"`],
+  answer: 1,
+  explain: "target=\"_blank\" ব্যবহার করলে লিংকটি নতুন ব্রাউজার উইন্ডো বা ট্যাবে খোলে।"
+},
+{
+  q: `HTML এ একটি লাইনের পর পরবর্তী লাইন লিখার জন্য যে ট্যাগ প্রয়োজন— (সরকারি হাজী মুহাম্মদ মহসিন কলেজ, চট্টগ্রাম . সরকারি হাজী . 2024)`,
+  options: ["&lt;hr&gt;", "&lt;br&gt;", "&lt;new line&gt;", "&lt;html&gt;"],
+  answer: 1,
+  explain: "br ট্যাগ ব্যবহার করে নতুন লাইন শুরু করা হয়।"
+},
+{
+  q: `নিচের উদ্দীপকের আলোকে প্রশ্নের উত্তর দাও (সরকারি হাজী মুহাম্মদ মহসিন কলেজ, চট্টগ্রাম . সরকারি হাজী . 2024)
+Q. উদ্দীপকে ব্যবহৃত অ্যাট্রিবিউট হলো—
+<br>
+i. table
+<br>
+ii. width
+<br>
+iii. bgcolor
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 2,
+  explain: "width ও bgcolor হলো HTML অ্যাট্রিবিউট; table হলো একটি ট্যাগ।"
+},
+{
+  q: `নিচের উদ্দীপকের আলোকে প্রশ্নের উত্তর দাও (সরকারি হাজী মুহাম্মদ মহসিন কলেজ, চট্টগ্রাম . সরকারি হাজী . 2024)
+Q. টেবিলের রং হলুদ করার জন্য কোন কোডটি লিখতে হয়?`,
+  options: [`&lt;table bgcolor="FFFF00"&gt;`, `&lt;table bgcolor="00FF00"&gt;`, `&lt;table bgcolor="FFFFFF"&gt;`, `&lt;table bgcolor="00FFFF"&gt;`],
+  answer: 0,
+  explain: "FFFF00 হলো হলুদ রঙের হেক্সাডেসিমেল কালার কোড।"
+},
+{
+  q: `সার্চ ইঞ্জিন হলো- (বাংলাদেশ নৌ বাহিনী কলেজ, চট্টগ্রাম . বাংলাদেশ নৌ . 2024)
+<br>
+i. Yahoo
+<br>
+ii. Google
+<br>
+iii. Google Chrome
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "Yahoo ও Google সার্চ ইঞ্জিন; Google Chrome একটি ওয়েব ব্রাউজার।"
+},
+{
+  q: `&lt;font&gt; ট্যাগের কাজ হলো—
+(বাংলাদেশ নৌ বাহিনী কলেজ, চট্টগ্রাম . বাংলাদেশ নৌ . 2024)
+<br>
+i. টেক্সটের রং ঠিক করা
+<br>
+ii. টেক্সটের সাইজ ঠিক করা
+<br>
+iii. টেক্সটের অ্যালাইনমেন্ট ঠিক করা
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "font ট্যাগের মাধ্যমে টেক্সটের রং ও সাইজ নির্ধারণ করা যায়; অ্যালাইনমেন্ট নির্ধারণ করা এর কাজ নয়।"
+},
+{
+  q: `লাল রঙের সমতুল্য কালার কোড কোনটি? (বাংলাদেশ নৌ বাহিনী কলেজ, চট্টগ্রাম . বাংলাদেশ নৌ . 2024)`,
+  options: ["#FF0000", "#00FFFF", "#00FF00", "#0000FF"],
+  answer: 0,
+  explain: "#FF0000 হলো লাল রঙের হেক্সাডেসিমেল কালার কোড।"
+},
+{
+  q: `নিচের কোনটি ফাঁকা ট্যাগ? (রংপুর ক্যান্টনমেন্ট পাবলিক স্কুল অ্যান্ড কলেজ . রংপুর ক্যান্টনমেন্ট . 2024)`,
+  options: ["&lt;table&gt;", "&lt;br&gt;", "&lt;li&gt;", "&lt;dd&gt;"],
+  answer: 1,
+  explain: "br একটি ফাঁকা বা Empty Tag; এর আলাদা closing tag প্রয়োজন হয় না।"
+},
+{
+  q: `নিচের কোনটি ওয়েব ব্রাউজার? (রংপুর ক্যান্টনমেন্ট পাবলিক স্কুল অ্যান্ড কলেজ . রংপুর ক্যান্টনমেন্ট . 2024)`,
+  options: ["Yahoo", "Viber", "Mozilla", "Google"],
+  answer: 2,
+  explain: "Mozilla একটি ওয়েব ব্রাউজার নির্মাতা প্রতিষ্ঠান; Mozilla Firefox তাদের পরিচিত ব্রাউজার।"
+},
+{
+  q: `নিচের উদ্দীপকের আলোকে নিম্নোক্ত প্রশ্নের উত্তর দাও:
+  <br><br>
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 560 180"
+       style="width:100%;height:auto;background:#fff;display:block;">
+
+    <g fill="none" stroke="#111" stroke-width="4"
+       stroke-linecap="round" stroke-linejoin="round">
+
+      <!-- A input -->
+      <path d="M65 53 H185"/>
+
+      <!-- A NOT gate -->
+      <path d="M185 28 L185 78 L230 53 Z"/>
+      <circle cx="239" cy="53" r="8" fill="#fff"/>
+
+      <!-- A output wire -->
+      <path d="M247 53 H300"/>
+
+      <!-- B input -->
+      <path d="M65 127 H185"/>
+
+      <!-- B NOT gate -->
+      <path d="M185 102 L185 152 L230 127 Z"/>
+      <circle cx="239" cy="127" r="8" fill="#fff"/>
+
+      <!-- B output wire -->
+      <path d="M247 127 H300"/>
+
+      <!-- NOR gate -->
+      <path d="M300 28
+               C340 28 375 48 390 90
+               C375 132 340 152 300 152
+               C320 125 320 55 300 28 Z"/>
+
+      <!-- NOR output bubble -->
+      <circle cx="400" cy="90" r="8" fill="#fff"/>
+
+      <!-- Output wire -->
+      <path d="M408 90 H505"/>
+    </g>
+
+    <!-- Labels -->
+    <g fill="#111" font-family="Arial, sans-serif"
+       font-size="34" font-weight="bold">
+      <text x="25" y="64">A</text>
+      <text x="25" y="138">B</text>
+      <text x="518" y="101">Q</text>
+    </g>
+  </svg>
+  <br>
+  Q. &lt;ol&gt; ট্যাগের অ্যাট্রিবিউট হলো—
+  <br><br>
+  i. type
+  <br><br>
+  ii. href
+  <br><br>
+  iii. start
+  <br><br>
+  নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "<ol> ট্যাগের type ও start অ্যাট্রিবিউট; href হলো <a> ট্যাগের অ্যাট্রিবিউট।"
+},
+{
+  q: `HTML এর সাধারণ গঠনের পর্যায় হলো— (রংপুর ক্যান্টনমেন্ট পাবলিক স্কুল অ্যান্ড কলেজ . রংপুর ক্যান্টনমেন্ট . 2024)`,
+  options: ["html, head, body, title", "html, body, head, title", "html, body, title, head", "html, head, title, body"],
+  answer: 3,
+  explain: "HTML ডকুমেন্টের সাধারণ কাঠামোতে html-এর ভেতরে head ও body থাকে এবং title থাকে head-এর মধ্যে।"
+},
+{
+  q: `হোম পেজের অধীনে থাকা পেজগুলোকে কী বলা হয়? (রংপুর ক্যান্টনমেন্ট পাবলিক স্কুল অ্যান্ড কলেজ . রংপুর ক্যান্টনমেন্ট . 2024)`,
+  options: ["উপ-ধারার পেজ", "সেকেন্ডারি পেজ", "প্রাইমারি পেজ", "মূল ধারার পেজ"],
+  answer: 1,
+  explain: "হোম পেজের অধীনে থাকা পেজগুলোকে সেকেন্ডারি পেজ বলা হয়।"
+},
+{
+  q: `স্ট্যাটিক ওয়েব পেজ তৈরিতে প্রয়োজন- (Comilla . 2024)
+<br>
+i. HTML
+<br>
+ii. PHP
+<br>
+iii. CSS
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "স্ট্যাটিক ওয়েব পেজ তৈরিতে HTML ও CSS ব্যবহার করা হয়; PHP সাধারণত সার্ভার-সাইড প্রোগ্রামিংয়ে ব্যবহৃত হয়।"
+},
+{
+  q: `এক লাইন নিচে নামানোর জন্য ব্যবহৃত ট্যাগ কোনটি? (Comilla . 2024)`,
+  options: ["&lt;td /&gt;", "&lt;tr&gt;", "&lt;br&gt;", "&lt;th&gt;"],
+  answer: 2,
+  explain: "br ট্যাগ ব্যবহার করে লেখাকে পরবর্তী লাইনে নেওয়া হয়।"
+},
+{
+  q: `দুইটি HTML ডকুমেন্টের সংযোগকে কী বলে? (Comilla . 2024)`,
+  options: ["হাইপারলিঙ্ক", "অ্যাট্রিবিউট", "কানেকশন", "ইমেজিং"],
+  answer: 0,
+  explain: "হাইপারলিঙ্কের মাধ্যমে দুটি HTML ডকুমেন্টের মধ্যে সংযোগ স্থাপন করা যায়।"
+},
+{
+  q: `HTML এর সম্পূর্ণ কনটেন্ট কোন ট্যাগে থাকে? (Comilla . 2024)`,
+  options: ["&lt;title&gt; ........... &lt;/title&gt;", "&lt;html&gt; ............ &lt;/html&gt;", "&lt;body&gt; ............ &lt;/body&gt;", "&lt;head&gt; ............ &lt;/head&gt;"],
+  answer: 1,
+  explain: "html ট্যাগের মধ্যে সম্পূর্ণ HTML ডকুমেন্টের সব উপাদান থাকে।"
+},
+{
+  q: `ওয়েব সাইটকে নির্দিষ্ট কোনো সার্ভারে স্থাপন করাকে কী বলে? (Comilla . 2024)`,
+  options: ["ওয়েব ডকুমেন্ট", "ওয়েব ডিজাইন", "ডোমেইন নেইম রেজিস্ট্রেশন", "ওয়েব হোস্টিং"],
+  answer: 3,
+  explain: "ওয়েবসাইটকে সার্ভারে সংরক্ষণ ও প্রকাশ করার প্রক্রিয়াকে ওয়েব হোস্টিং বলে।"
+},
+{
+  q: `উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও:
+  <br><br>
+  &lt;p&gt; &lt;u&gt;&lt;del&gt; HSC Exam &lt;/del&gt;&lt;/u&gt; &lt;/p&gt;
+  <br><br>
+  Q. উদ্দীপকের আউটপুট কোনটি?`,
+  options: [
+    "HSC Exam",
+    "<del>HSC Exam</del>",
+    "<u><del>HSC Exam</del></u>",
+    "HSC <small>Exam</small>"
+  ],
+  answer: 2,
+  explain: "&lt;del&gt; ট্যাগ লেখার মাঝখানে কাটা দাগ এবং &lt;u&gt; ট্যাগ লেখার নিচে দাগ তৈরি করে।"
+},
+{
+  q: `উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Jessore . 2024)
+&lt;u&gt; &lt;del&gt; HSC Exam &lt;/del&gt; &lt;/u&gt; &lt;/p&gt;
+<br>
+Q. কোডটিতে HSC Exam এর স্থলে Pen.Jpg ছবিকে Link Text আকারে উপস্থাপন করতে নিচের কোন কোডটি ব্যবহৃত হবে?`,
+  options: ["Pen.Jpg", `img src="Pen.Jpg"`, `&lt;a href="www.Pen.Com"&gt;&lt;img src="Pen.Jpg"&gt;`, `&lt;a href="www.Pen.Com"&gt; img src="Pen.Jpg" &gt;`],
+  answer: 2,
+  explain: "a ট্যাগের ভেতরে img ট্যাগ ব্যবহার করলে ছবিটি লিংক হিসেবে কাজ করে।"
+},
+{
+  q: `নিচের কোনটি Empty tag? (Jessore . 2024)`,
+  options: ["&lt;b&gt;", "&lt;del&gt;", "&lt;hr&gt;", "&lt;sup&gt;"],
+  answer: 2,
+  explain: "hr একটি Empty Tag; এর আলাদা closing tag প্রয়োজন হয় না।"
+},
+{
+  q: `নতুন ট্যাবে ওয়েবপেইজ খুলতে ব্যবহৃত অ্যাট্রিবিউট কোনটি? (Jessore . 2024)`,
+  options: ["Blank", "Href", "Target", "Title"],
+  answer: 2,
+  explain: "target অ্যাট্রিবিউটের মান _blank দিলে ওয়েবপেইজটি নতুন ট্যাবে খোলে।"
+},
+{
+  q: `টেবিল Cell এর বর্ডার থেকে টেবিলের ডেটা 50Px দূরত্বে রাখার জন্য নিচের সঠিক HTML কোড কোনটি? (Jessore . 2024)`,
+  options: [
+    `&lt;table border="1" cellpadding="50"&gt;`,
+    `&lt;table border="1" cellspacing="50"&gt;`,
+    `&lt;table border="0" cellspacing="50"&gt;`,
+    `&lt;table border=1 cellpadding=50&gt;`
+  ],
+  answer: 0,
+  explain: "cellpadding টেবিল সেলের বর্ডার ও ভেতরের ডেটার মধ্যবর্তী দূরত্ব নির্ধারণ করে।"
+},
+{
+  q: `উদ্দীপকটি লক্ষ কর এবং নিম্নোক্ত প্রশ্নের উত্তর দাও: (Mymensingh . 2024)
+  <br><br>
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 560 650"
+       style="width:100%;height:auto;background:#fff;display:block;">
+
+    <rect x="45" y="25" width="470" height="590"
+          fill="#fff" stroke="#111" stroke-width="7"/>
+
+    <path d="M45 145 H515"
+          stroke="#111" stroke-width="7" fill="none"/>
+
+    <g fill="#111" font-family="Georgia,serif">
+      <text x="75" y="105" font-size="48" font-weight="bold">Index/</text>
+
+      <text x="75" y="235" font-size="76">1.</text>
+      <text x="190" y="235" font-size="76">HSC</text>
+
+      <text x="75" y="355" font-size="66">2.</text>
+      <text x="190" y="355" font-size="66">HSC</text>
+
+      <text x="75" y="465" font-size="56">3.</text>
+      <text x="190" y="465" font-size="56">HSC</text>
+
+      <text x="75" y="570" font-size="46">4.</text>
+      <text x="190" y="570" font-size="46">HSC</text>
+    </g>
+  </svg>
+  <br>
+  Q. উদ্দীপকের ৩ নং লাইনের লেখাটির জন্য সিনট্যাক্স কোনটি?`,
+  options: [
+    "&lt;h4&gt; HSC &lt;/h4&gt;",
+    "&lt;h2&gt; HSC &lt;/h2&gt;",
+    "&lt;h3&gt; HSC &lt;/h3&gt;",
+    "&lt;h1&gt; HSC &lt;/h1&gt;"
+  ],
+  answer: 2,
+  explain: "HTML-এ h1 থেকে h6 পর্যন্ত হেডিং ট্যাগ রয়েছে। ৩ নম্বর লাইনের লেখার জন্য h3 ট্যাগ ব্যবহৃত হয়।"
+},
+{
+  q: `ওয়েবসাইটকে দৃষ্টিনন্দন করার জন্য নিচের কোনটি ব্যবহার করা হয়? (Mymensingh . 2024)`,
+  options: ["HTML", "CSS", "PHP", "JAVA"],
+  answer: 1,
+  explain: "CSS ব্যবহার করে ওয়েবসাইটের ডিজাইন ও সৌন্দর্য বৃদ্ধি করা হয়।"
+},
+{
+  q: `কোনটি এম্পটি ট্যাগ? (Mymensingh . 2024)`,
+  options: ["&lt;hr&gt;", "&lt;h1&gt;", "&lt;tr&gt;", "&lt;td&gt;"],
+  answer: 0,
+  explain: "hr একটি Empty Tag; এর closing tag প্রয়োজন হয় না।"
+},
+{
+  q: `উদ্দীপকটি পড় এবং নিম্নোক্ত প্রশ্নের উত্তর দাও: (Mymensingh . 2024)
+হাসি HTML ভাষা শিখছে। বর্তমানে সে ওয়েব পেজে ছবি যুক্ত করা শিখছে।
+<br>
+Q. হাসি এখন ওয়েব পেইজে কোন ট্যাগের ব্যবহার শিখছে?`,
+  options: [`&lt;img src="img.png"&gt;`, `&lt;a href="img.png"&gt;`, `&lt;img border="img.png"&gt;`, `&lt;img="img.png"&gt;`],
+  answer: 0,
+  explain: "ওয়েবপেজে ছবি যুক্ত করতে img ট্যাগ ব্যবহার করা হয়।"
+},
+{
+  q: `উদ্দীপকটি পড় এবং নিম্নোক্ত প্রশ্নের উত্তর দাও: (Mymensingh . 2024)
+হাসি HTML ভাষা শিখছে। বর্তমানে সে ওয়েব পেজে ছবি যুক্ত করা শিখছে।
+<br>
+Q. হাসি ওয়েবপেজে ছবি যুক্ত করলে-
+<br>
+i. টেক্সটের পরিমাণ কমিয়ে আনা যাবে
+<br>
+ii. ব্যবহারকারীর নিকট পেজটি দৃষ্টিনন্দন হবে
+<br>
+iii. ছবি দ্রুত ডাউনলোড হবে
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "ছবি ব্যবহার করলে টেক্সটের প্রয়োজন কমতে পারে এবং ওয়েবপেজ দৃষ্টিনন্দন হয়; তবে এতে ছবি দ্রুত ডাউনলোড হয় না।"
+},
+{
+  q: `নিচের কোনটি টেক্সট এডিটর? (Dhaka . 2024)`,
+  options: ["নোটপ্যাড", "জাভা", "পাইথন", "ওরাকল"],
+  answer: 0,
+  explain: "নোটপ্যাড একটি টেক্সট এডিটর।"
+},
+{
+  q: `সবচেয়ে বড় হেডিং ট্যাগ কোনটি? (Dhaka . 2024)`,
+  options: ["&lt;h1&gt;", "&lt;h2&gt;", "&lt;h3&gt;", "&lt;h6&gt;"],
+  answer: 0,
+  explain: "HTML-এ h1 হলো সবচেয়ে বড় হেডিং ট্যাগ।"
+},
+{
+  q: `তালিকা তৈরির জন্য ব্যবহৃত আবশ্যক ট্যাগ হচ্ছে— (Dhaka . 2024)
+<br>
+i. &lt;ol&gt;
+<br>
+ii. &lt;ul&gt;
+<br>
+iii. &lt;li&gt;
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "Ordered ও Unordered List তৈরিতে ol, ul এবং তালিকার প্রতিটি আইটেমের জন্য li ট্যাগ ব্যবহৃত হয়।"
+},
+{
+  q: `HTML কোড (Dhaka . 2024)
+a &lt;sup&gt;2&lt;/sup&gt; b &lt;sub&gt;2&lt;/sub&gt;
+<br>
+এর ফলাফল কোনটি?`,
+  options: ["a²b²", "a²b₂", "a₂b²", "a₂b₂"],
+  answer: 1,
+  explain: "sup দিয়ে 2-কে উপরে এবং sub দিয়ে 2-কে নিচে দেখানো হয়।"
+},
+{
+  q: `&lt;a&gt; ট্যাগের সাথে ব্যবহৃত অ্যাট্রিবিউট- (Dhaka . 2024)
+<br>
+i. href
+<br>
+ii. target
+<br>
+iii. blank
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "a ট্যাগে href ও target অ্যাট্রিবিউট ব্যবহার করা হয়; blank হলো target-এর একটি মান।"
+},
+{
+  q: `একটি ওয়েবসাইটের কয়টি অংশ থাকে? (Rajshahi . 2024)`,
+  options: ["২", "৩", "৪", "৫"],
+  answer: 1,
+  explain: "ওয়েবসাইটের প্রধান তিনটি অংশ হলো ওয়েব সার্ভার, ওয়েব ক্লায়েন্ট ও ওয়েব ডকুমেন্ট।"
+},
+{
+  q: `HTML এর ওয়েবপেইজ তৈরির জন্য ফাইলের এক্সটেনশন হলো- (Rajshahi . 2024)
+<br>
+i. .html
+<br>
+ii. .txt
+<br>
+iii. .htm
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "HTML ফাইলের প্রচলিত এক্সটেনশন হলো .html ও .htm।"
+},
+{
+  q: `টেবিলের বডিতে সারি তৈরি করতে ব্যবহার করা হয় (Rajshahi . 2024)`,
+  options: ["th", "tt", "tr", "td"],
+  answer: 2,
+  explain: "টেবিলে সারি তৈরি করতে tr ট্যাগ ব্যবহার করা হয়।"
+},
+{
+  q: `HTML ফাইল এডিট করার জন্য ব্যবহৃত টেক্সট এডিটর হলো- (Rajshahi . 2024)
+<br>
+i. নোটপ্যাড
+<br>
+ii. নোটপ্যাড++
+<br>
+iii. সাবলাইম টেক্সট
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "নোটপ্যাড, নোটপ্যাড++ ও সাবলাইম টেক্সট—তিনটিই HTML ফাইল সম্পাদনার কাজে ব্যবহার করা যায়।"
+},
+{
+  q: `ওয়েব ক্লায়েন্ট ব্যবহারকারীর কাছ থেকে ইনপুট নিয়ে ওয়েব সার্ভারে পাঠানোকে বলে- (Chittagong . 2024)`,
+  options: ["আপলোড", "রিকোয়েস্ট", "ব্রাউজ", "রেসপন্স"],
+  answer: 1,
+  explain: "ওয়েব ক্লায়েন্টের পাঠানো অনুরোধকে Request বলা হয়।"
+},
+{
+  q: `উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Chittagong . 2024)
+রফিক ICT ল্যাব, ক্লাসে একটি টেবিল তৈরির HTML কোড লিখে ওয়েবসাইট তৈরি করে। ব্রাউজার প্রদর্শন করে দেখলো টেবিলের লাইন দেখাচ্ছে না। রফিক, তার ওয়েবপেইজটিকে পাবলিশ করার চিন্তা করলো।
+<br>
+Q. উদ্দীপকে লাইন প্রদর্শন না করার কারণ কী?`,
+  options: [`align="0"`, `border="0"`, `border="No"`, `caption="0"`],
+  answer: 1,
+  explain: "border=\"0\" দিলে টেবিলের বর্ডার বা লাইন প্রদর্শিত হয় না।"
+},
+{
+  q: `উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Chittagong . 2024)
+রফিক ICT ল্যাব, ক্লাসে একটি টেবিল তৈরির HTML কোড লিখে ওয়েবসাইট তৈরি করে। ব্রাউজার প্রদর্শন করে দেখলো টেবিলের লাইন দেখাচ্ছে না। রফিক, তার ওয়েবপেইজটিকে পাবলিশ করার চিন্তা করলো।
+<br>
+Q. উদ্দীপকের ওয়েবসাইট পাবলিশ করার জন্য কী করতে হবে?
+<br>
+i. ওয়েব হোস্টিং
+<br>
+ii. ডোমেইন রেজিস্ট্রেশন
+<br>
+iii. হাইপারলিংক
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "ওয়েবসাইট প্রকাশের জন্য ওয়েব হোস্টিং ও ডোমেইন রেজিস্ট্রেশন প্রয়োজন; হাইপারলিংক প্রকাশের শর্ত নয়।"
+},
+{
+  q: `ওয়েবপেইজের এক পেইজ থেকে অন্য পেইজে যাওয়ার জন্য কোন ট্যাগ ব্যবহার করা হয়? (Chittagong . 2024)`,
+  options: ["&lt;a&gt; ... &lt;/a&gt;", "&lt;b&gt; ... &lt;/b&gt;", "&lt;li&gt; ... &lt;/li&gt;", "&lt;ol&gt; ... &lt;/ol&gt;"],
+  answer: 0,
+  explain: "এক পৃষ্ঠা থেকে অন্য পৃষ্ঠায় যাওয়ার লিংক তৈরি করতে a ট্যাগ ব্যবহার করা হয়।"
+},
+{
+  q: `সঠিক HTML Syntax কোনটি? (Dinajpur . 2024)`,
+  options: ["&lt;em&gt;emphasize&lt;em/&gt;", "&lt;b&gt;Bold text&lt;b&gt;", "&lt;i&gt;Italic&lt;/i&gt;", "&lt;u&gt;Underline&lt;\\u&gt;"],
+  answer: 2,
+  explain: "সঠিক HTML Syntax-এ opening ও closing tag সঠিকভাবে লিখতে হয়।"
+},
+{
+  q: `HTML এ একাধিক রোকে মার্জ করতে কোন অ্যাট্রিবিউট ব্যবহৃত হয়? (Dinajpur . 2024)`,
+  options: ["colspan", "cellpadding", "rowspan", "cellspacing"],
+  answer: 2,
+  explain: "একাধিক সারি একত্র করতে rowspan অ্যাট্রিবিউট ব্যবহার করা হয়।"
+},
+{
+  q: `একটি ওয়েবসাইটের অংশ হল - (Dinajpur . 2024)
+<br>
+i. সার্ভার
+<br>
+ii. ক্লায়েন্ট
+<br>
+iii. ডকুমেন্ট
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "ওয়েবসাইট ব্যবস্থার অংশ হিসেবে সার্ভার, ক্লায়েন্ট ও ডকুমেন্ট—তিনটিই রয়েছে।"
+},
+{
+  q: `একটি ওয়েবসাইট পাবলিশ করার জন্য ওয়েব সার্ভারে ওয়েবসাইটটি আপলোড করার পদ্ধতিকে কী বলা হয়? (Dinajpur . 2024)`,
+  options: ["ডোমেইন", "হোস্টিং", "আইপি এড্রেস", "প্রোটোকল"],
+  answer: 1,
+  explain: "ওয়েবসাইটের ফাইল ওয়েব সার্ভারে সংরক্ষণ করে অনলাইনে প্রকাশ করার প্রক্রিয়াকে ওয়েব হোস্টিং বলে।"
+},
+{
+  q: `উদ্দীপকটি পড় এবং নিম্নোক্ত প্রশ্নের উত্তর দাও: (Dinajpur . 2024)
+&lt;ul type="circle"&gt;
+&lt;li&gt;ict&lt;/li&gt;
+&lt;/ul&gt;
+<br>
+Q. উদ্দীপকটির আউটপুট হবে—`,
+  options: ["● ict", "□ ict", "■ ict", "○ ict"],
+  answer: 3,
+  explain: "ul ট্যাগে type=\"circle\" ব্যবহার করলে ফাঁপা বৃত্তাকার বুলেট প্রদর্শিত হয়।"
+},
+{
+  q: `&lt;ol type="a" start="4"&gt; এর আউটপুট কেমন হবে? (Barisal . 2024)`,
+  options: ["1. 2. 3.", "4. 5. 6.", "a. b. c.", "d. e. f."],
+  answer: 3,
+  explain: "type=\"a\" দিয়ে ছোট হাতের অক্ষর এবং start=\"4\" দিয়ে চতুর্থ অক্ষর d থেকে তালিকা শুরু হয়।"
+},
+{
+  q: `কোনটি টেক্সট ফরমেটিং এলিমেন্ট? (Barisal . 2024)`,
+  options: ["&lt;b&gt;", "&lt;br&gt;", "&lt;ol&gt;", "&lt;a&gt;"],
+  answer: 0,
+  explain: "b ট্যাগ দিয়ে লেখাকে Bold বা গাঢ় করা হয়।"
+},
+{
+  q: `নিচের উদ্দীপক হতে প্রশ্নের উত্তর দাও: (Barisal . 2024)
+রাসেল HTML ব্যবহারিক ক্লাসে লিখল &lt;p&gt; &lt;img src="Picture.jpg" width="300" height="200"&gt; &lt;/p&gt; কিন্তু আউটপুটে তার ফলাফল আসেনি।
+<br>
+Q. উদ্দীপকের Attribute কোনটি?`,
+  options: ["p", "img", "width", "picture"],
+  answer: 2,
+  explain: "width হলো img ট্যাগের একটি অ্যাট্রিবিউট।"
+},
+{
+  q: `নিচের উদ্দীপক হতে প্রশ্নের উত্তর দাও: (Barisal . 2024)
+রাসেল HTML ব্যবহারিক ক্লাসে লিখল &lt;p&gt; &lt;img src="Picture.jpg" width="300" height="200"&gt; &lt;/p&gt; কিন্তু আউটপুটে তার ফলাফল আসেনি।
+<br>
+Q. রাসেল সঠিক ফলাফল না পাওয়ার কারণ-
+<br>
+i. ফাইলের নাম লিখতে ভুল
+<br>
+ii. ব্রাউজারে সাপোর্ট না করা
+<br>
+iii. সঠিক লোকেশন ব্যবহার না করা।
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+  answer: 2,
+  explain: "ছবির ফাইলের নাম বা লোকেশন ভুল হলে ছবি প্রদর্শিত হবে না। সাধারণ ব্রাউজার img ট্যাগ সমর্থন করে।"
+},
+{
+  q: `Google.com কী? (Sylhet . 2024)`,
+  options: ["Browser", "Search engine", "Protocol", "E-mail address"],
+  answer: 1,
+  explain: "Google.com একটি সার্চ ইঞ্জিনের ওয়েবসাইট।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Sylhet . 2024)
+দৃশ্যকল্প-১: রুমি কলেজে ভর্তির আবেদনের জন্য একটি সাইবার ক্যাফেতে গিয়ে একটি ইলেকট্রনিক ফরম পূরণ করে। সেখানে বসেই সে তার মোবাইলে পূরণকৃত ফরমের আলোকে নির্দেশনামূলক একটি মেসেজ পায়।
+দৃশ্যকল্প-২:
+&lt;html&gt;
+&lt;body&gt;
+cricket board
+&lt;/body&gt;
+&lt;/html&gt;
+<br>
+Q. দৃশ্যকল্প-১ এ তথ্য প্রক্রিয়াকরণে কোন সেবাটি গ্রহণ করা হয়েছে?`,
+  options: ["ওয়েব হোস্টিং", "ওয়েব সাইট", "ই-কমার্স", "ইলেকট্রনিক মেইলিং"],
+  answer: 3,
+  explain: "মোবাইলে নির্দেশনামূলক বার্তা পাঠানোর ক্ষেত্রে ইলেকট্রনিক মেইলিং সেবা ব্যবহৃত হতে পারে।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Sylhet . 2024)
+দৃশ্যকল্প-১: রুমি কলেজে ভর্তির আবেদনের জন্য একটি সাইবার ক্যাফেতে গিয়ে একটি ইলেকট্রনিক ফরম পূরণ করে। সেখানে বসেই সে তার মোবাইলে পূরণকৃত ফরমের আলোকে নির্দেশনামূলক একটি মেসেজ পায়।
+দৃশ্যকল্প-২:
+&lt;html&gt;
+&lt;body&gt;
+cricket board
+&lt;/body&gt;
+&lt;/html&gt;
+<br>
+Q. দৃশ্যকল্প-২ এর জন্য ব্যবহৃত হতে পারে-
+<br>
+i. HTML সিনট্যাক্স
+<br>
+ii. টেক্সট এডিটর
+<br>
+iii. ব্রাউজার সফটওয়্যার
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "HTML কোড লেখার জন্য সিনট্যাক্স ও টেক্সট এডিটর এবং ফলাফল দেখার জন্য ব্রাউজার প্রয়োজন।"
+},
+{
+  q: `CSS এর পূর্ণরূপ কী? (Sylhet . 2024)`,
+  options: ["Cascading Style Sheet", "Cascading Style Shit", "Case Style Sheet", "Cascading Styling Sheet"],
+  answer: 0,
+  explain: "CSS-এর পূর্ণরূপ Cascading Style Sheets।"
+},
+{
+  q: `HTML ট্যাগের চিহ্ন কোনটি? (Sylhet . 2024)`,
+  options: ["{}", "&lt;&gt;", "()", "[]"],
+  answer: 1,
+  explain: "HTML ট্যাগ angle bracket বা &lt; &gt; চিহ্নের মধ্যে লেখা হয়।"
+},
+{
+  q: `উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Sylhet . 2024)
+&lt;ul type="circle"&gt;
+&lt;li&gt;ict&lt;/li&gt;
+&lt;/ul&gt;
+<br>
+Q. উদ্দীপকটির আউটপুট হবে-`,
+  options: ["● ict", "□ ict", "■ ict", "○ ict"],
+  answer: 3,
+  explain: "ul ট্যাগে type=\"circle\" ব্যবহার করলে ফাঁপা বৃত্তাকার বুলেট প্রদর্শিত হয়।"
+},
+{
+  q: `ফ্লোটিং ডেটার ফরমেট স্পেসিফায়ার কোনটি? (Sylhet . 2024)`,
+  options: ["%f", "%d", "%c", "%s"],
+  answer: 0,
+  explain: "C ভাষায় floating-point ডেটা প্রদর্শনের জন্য %f ব্যবহার করা হয়।"
+},
+{
+  q: `HTML এ ইমেজ ফরমেট হলো- (Dhaka . 2023)
+<br>
+i. .gif
+<br>
+ii. .png
+<br>
+iii. .psd
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "GIF ও PNG ওয়েবপেজে বহুল ব্যবহৃত ইমেজ ফরম্যাট; PSD মূলত Photoshop-এর প্রকল্প ফাইল।"
+},
+{
+  q: `HTML এ বড় হেডিং এলিমেন্ট কোনটি? (Dhaka . 2023)`,
+  options: ["&lt;h1&gt;", "&lt;h2&gt;", "&lt;h5&gt;", "&lt;h6&gt;"],
+  answer: 0,
+  explain: "h1 হলো HTML-এর সবচেয়ে বড় হেডিং এলিমেন্ট।"
+},
+{
+  q: `নিচের কোন ট্যাগে অ্যাট্রিবিউট থাকে? (Dhaka . 2023)`,
+  options: ["শুরুর ট্যাগে", "শেষ ট্যাগে", "দুই ট্যাগের মাঝে", "উভয় ট্যাগে"],
+  answer: 0,
+  explain: "HTML অ্যাট্রিবিউট সাধারণত শুরুর ট্যাগে লেখা হয়।"
+},
+{
+  q: `ফাঁকা ট্যাগ কোনটি? (Rajshahi . 2023)`,
+  options: ["&lt;b&gt;", "&lt;li&gt;", "&lt;br&gt;", "&lt;del&gt;"],
+  answer: 2,
+  explain: "br একটি Empty Tag।"
+},
+{
+  q: `নিচের উদ্দীপক দেখ এবং প্রশ্নের উত্তর দাও: (Rajshahi . 2023)
+&lt;font size="7"&gt;Bangladesh&lt;/font&gt;
+<br>
+Q. উদ্দীপকের অ্যাট্রিবিউট কোনটি?`,
+  options: ["font", "size", "7", "Bangladesh"],
+  answer: 1,
+  explain: "size হলো font ট্যাগের অ্যাট্রিবিউট এবং 7 হলো তার মান।"
+},
+{
+  q: `কোনটি ফরমেটিং ট্যাগ- (Rajshahi . 2023)`,
+  options: ["&lt;ol&gt;....&lt;/ol&gt;", "&lt;h1&gt;....&lt;/h1&gt;", "&lt;big&gt;....&lt;/big&gt;", "&lt;a&gt;....&lt;/a&gt;"],
+  answer: 2,
+  explain: "big ট্যাগ দিয়ে লেখার আকার তুলনামূলক বড় করা হয়।"
+},
+{
+  q: `লিস্ট তৈরিতে ব্যবহৃত হয় কোনটি - (Rajshahi . 2023)`,
+  options: ["&lt;ul&gt;", "&lt;tr&gt;", "&lt;td&gt;", "&lt;hr&gt;"],
+  answer: 0,
+  explain: "ul ট্যাগ দিয়ে Unordered List তৈরি করা হয়।"
+},
+{
+  q: `স্টাইল অ্যাট্রিবিউটের ক্ষেত্রে নিচের কোনটি সঠিক? (Rajshahi . 2023)`,
+  options: [`&lt;div style=""&gt;`, `&lt;div style="float:left;"&gt;`, `&lt;div style="" float:left;&gt;`, `&lt;div style="" "float: left;"&gt;`],
+  answer: 1,
+  explain: "style অ্যাট্রিবিউটের মধ্যে CSS property ও value লিখতে হয়।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Jessore . 2023)
+আফরা HTML ব্যবহারিক ক্লাসে nature.jpg নামে ৭০০ × ৫০০ সাইজের একটি ছবি যুক্ত করে।
+<br>
+Q. আফরার HTML কোড হবে-`,
+  options: [
+    `&lt;img src="nature.jpg, width=700, height=500"&gt;`,
+    `&lt;img src="nature.jpg" width="700" height="500"&gt;`,
+    `&lt;img&gt; nature.jpg, width=700, height=500 &gt;`,
+    `&lt;img src="nature.jpg" "width=700", "height=500"&gt;`
+  ],
+  answer: 1,
+  explain: "img ট্যাগে src, width ও height আলাদা অ্যাট্রিবিউট হিসেবে লিখতে হয়।"
+},
+{
+  q: `কোনটি সঠিক HTML কোড? (Jessore . 2023)`,
+  options: [
+    `&lt;width=200, height=100&gt;`,
+    `&lt;p size="5"&gt;My document&lt;/p&gt;`,
+    `&lt;p&gt;&lt;a href="document1.html"&gt;document&lt;/a&gt;&lt;/p&gt;`,
+    `&lt;table rowspan=2"&gt;Abc`
+  ],
+  answer: 2,
+  explain: "তৃতীয় কোডে p ও a ট্যাগ সঠিকভাবে খোলা ও বন্ধ করা হয়েছে এবং href অ্যাট্রিবিউট সঠিকভাবে লেখা হয়েছে।"
+},
+{
+  q: `কম্পিউটার নেটওয়ার্কে ডেটা গ্রহণ ও প্রদানের নিয়মকে কী বলে? (Jessore . 2023)`,
+  options: ["URL", "IP address", "Browser", "Protocol"],
+  answer: 3,
+  explain: "নেটওয়ার্কে ডেটা আদান-প্রদানের নিয়মাবলিকে Protocol বলে।"
+},
+{
+  q: `abc.com এড্রেসটিতে ব্যবহৃত বিভিন্ন অংশ- (Jessore . 2023)
+<br>
+i. protocol
+<br>
+ii. domain name
+<br>
+iii. directory path
+<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 2,
+  explain: "abc.com একটি ডোমেইন নাম; এতে protocol বা directory path উল্লেখ নেই।"
+},
+{
+  q: `ডোমেইন নাম (Domain name) হলো— (Comilla . 2023)`,
+  options: ["ওয়েব ফাইলের নাম", "সার্ভারের নাম", "ওয়েবসাইটের একটি স্বতন্ত্র নাম", "ফোল্ডারের নাম"],
+  answer: 2,
+  explain: "ডোমেইন নাম হলো ইন্টারনেটে একটি ওয়েবসাইটের স্বতন্ত্র পরিচিতিমূলক নাম।"
+},
+{
+  q: `ওয়েবসাইটের একক ঠিকানা— (Comilla . 2023)`,
+  options: ["IP Address", "HTTP", "URL", "HTML"],
+  answer: 2,
+  explain: "URL (Uniform Resource Locator) হলো ওয়েবসাইট বা ওয়েবপেজের নির্দিষ্ট ঠিকানা।"
+},
+{
+  q: `একটি HTML ফাইলে- (Comilla . 2023)<br>
+i. শুরু ট্যাগ হিসেবে &lt;html&gt; থাকে<br>
+ii. প্রতি জোড়া শুরু ও শেষ ট্যাগ থাকে<br>
+iii. অ্যাট্রিবিউট শুরু ট্যাগে থাকে<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+  answer: 2,
+  explain: "HTML ফাইলে &lt;html&gt; শুরু ট্যাগ থাকে এবং অ্যাট্রিবিউট শুরু ট্যাগে লেখা হয়। তবে সব HTML এলিমেন্টের জোড়া শুরু ও শেষ ট্যাগ থাকে না।"
+},
+{
+  q: `দিপু তার ওয়েবসাইটে লেখার সাথে ছবির যুক্ত করেছে। এতে করে তার সাইটটি সুন্দর ও আকর্ষণীয় হয়েছে। উদ্দীপকের দিপু কোন ট্যাগটি ব্যবহার করে ছবিটি যুক্ত করেছে? (Comilla . 2023)`,
+  options: ["&lt;caption&gt;", "&lt;img&gt;", "&lt;head&gt;", "&lt;html&gt;"],
+  answer: 1,
+  explain: "HTML-এ ওয়েবপেজে ছবি যুক্ত করার জন্য &lt;img&gt; ট্যাগ ব্যবহার করা হয়।"
+},
+{
+  q: `&lt;body&gt;<br>
+&lt;p&gt;&lt;i&gt; My page &lt;/i&gt;&lt;/p&gt;<br>
+&lt;a href="pic.html"&gt; picture&lt;/a&gt;<br>
+&lt;/body&gt;<br>
+(Chittagong . 2023)<br>
+Q. কোডটিতে ব্যবহৃত ট্যাগের ধরন হলো—<br>
+i. টেবিল<br>
+ii. হাইপার লিংক<br>
+iii. ফরমেটিং<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "a ট্যাগ হাইপারলিংক এবং i ট্যাগ লেখাকে Italic বা বাঁকা করে দেখায়।"
+},
+{
+  q: `নিচের উদ্দীপকটি দেখ এবং প্রশ্নের উত্তর দাও: (Chittagong . 2023)<br>
+&lt;ul type="disc"&gt;<br>
+&lt;li&gt; Book &lt;/li&gt;<br>
+&lt;/ul&gt;<br>
+Q. উদ্দীপকটির আউটপুট হবে—`,
+  options: ["■ Book", "□ Book", "● Book", "🔵 Book"],
+  answer: 2,
+  explain: "ul ট্যাগে type=\"disc\" ব্যবহার করলে পূর্ণ বৃত্তাকার বুলেট (●) প্রদর্শিত হয়।"
+},
+{
+  q: `কোনটি Italic tag? (Chittagong . 2023)<br>
+i. &lt;i&gt;<br>
+ii. &lt;em&gt;<br>
+iii. &lt;Italic&gt;<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i", "i ও ii", "i ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "&lt;i&gt; এবং &lt;em&gt; ট্যাগ দিয়ে সাধারণত লেখাকে Italic বা বাঁকা করে দেখানো যায়।"
+},
+{
+  q: `কোনটি এম্পটি এলিমেন্ট? (Chittagong . 2023)`,
+  options: ["&lt;p&gt;", "&lt;a href&gt;", "&lt;ol&gt;", "&lt;img&gt;"],
+  answer: 3,
+  explain: "&lt;img&gt; একটি Empty Element; এর কোনো শেষ ট্যাগ প্রয়োজন হয় না।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Sylhet . 2023)<br>
+&lt;span style="color:red"&gt;Text&lt;/span&gt;<br>
+Q. উদ্দীপকে এলিমেন্ট কন্টেন্ট কোনটি?`,
+  options: ["Style", "Color : red", "Span", "Text"],
+  answer: 3,
+  explain: "শুরু ও শেষ ট্যাগের মাঝখানে থাকা Text হলো Element Content।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Sylhet . 2023)<br>
+&lt;span style="color:red"&gt;Text&lt;/span&gt;<br>
+Q. উদ্দীপকে অ্যাট্রিবিউট কোনটি?`,
+  options: ["Style", "Color : red", "Span", "Text"],
+  answer: 0,
+  explain: "style হলো Attribute এবং color:red হলো ওই Attribute-এর Value।"
+},
+{
+  q: `ব্রাউজার যদি কোনো কারণে ইমেজ লোড করতে ব্যর্থ হয়, তখন ইমেজের পরিবর্তে কোনো টেক্সট প্রদর্শনের জন্য ব্যবহৃত অ্যাট্রিবিউট কোনটি? (Sylhet . 2023)`,
+  options: ["Src", "Title", "Alt", "Align"],
+  answer: 2,
+  explain: "img ট্যাগের alt অ্যাট্রিবিউটে দেওয়া বিকল্প টেক্সট ছবি লোড না হলে প্রদর্শিত হতে পারে।"
+},
+{
+  q: `&lt;font&gt; ট্যাগের কাজ হলো ওয়েবসাইটের- (Sylhet . 2023)<br>
+i. টেক্সটের ফন্ট ঠিক করা<br>
+ii. টেক্সটকে লিস্ট আকারে সাজানো<br>
+iii. টেক্সটের রং ঠিক করা<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "&lt;font&gt; ট্যাগ দিয়ে টেক্সটের ফন্ট ও রং নির্ধারণ করা যায়।"
+},
+{
+  q: `ছবি প্রদর্শনের ট্যাগ কোনটি? (Barisal . 2023)`,
+  options: ["&lt;ul&gt;", "&lt;ol&gt;", "&lt;img&gt;", "&lt;li&gt;"],
+  answer: 2,
+  explain: "HTML-এ ছবি প্রদর্শনের জন্য &lt;img&gt; ট্যাগ ব্যবহার করা হয়।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Barisal . 2023)<br>
+কেয়া ও দিয়া প্রায়ই পরস্পরের ওয়েবসাইটে ঢুকে প্রয়োজনীয় তথ্য সংগ্রহ করে। বিষয়টি তাদের কাছে বেশ সময় সাপেক্ষ বলে মনে হয়। তারা সমস্যাটির কথা তাদের ICT শিক্ষককে জানালে তিনি তাদেরকে এক বিশেষ ধরণের ট্যাগ ব্যবহারের পরামর্শ দেন।<br>
+Q. উদ্দীপকে ICT শিক্ষকের নির্দেশিত ট্যাগ কোনটি?`,
+  options: ["&lt;p&gt;", "&lt;img&gt;", "&lt;a&gt;", "&lt;sup&gt;"],
+  answer: 2,
+  explain: "&lt;a&gt; ট্যাগ ব্যবহার করে এক ওয়েবপেজ থেকে অন্য ওয়েবপেজে যাওয়ার লিংক তৈরি করা যায়।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Barisal . 2023)<br>
+কেয়া ও দিয়া প্রায়ই পরস্পরের ওয়েবসাইটে ঢুকে প্রয়োজনীয় তথ্য সংগ্রহ করে। বিষয়টি তাদের কাছে বেশ সময় সাপেক্ষ বলে মনে হয়। তারা সমস্যাটির কথা তাদের ICT শিক্ষককে জানালে তিনি তাদেরকে এক বিশেষ ধরণের ট্যাগ ব্যবহারের পরামর্শ দেন।<br>
+Q. উদ্দীপকে ICT শিক্ষকের নির্দেশিত ট্যাগ ব্যবহার করলে-<br>
+i. ভিন্ন অবস্থানের ভিন্ন কোনো পেইজে যাওয়া যায়<br>
+ii. সম্পর্কিত তথ্য দ্রুত প্রদর্শিত হয়<br>
+iii. ব্রাউজকারীর সময় কম লাগে<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "হাইপারলিংক ব্যবহার করে দ্রুত অন্য পেজে যাওয়া যায়, ফলে প্রয়োজনীয় তথ্য পেতে সময় কম লাগে।"
+},
+{
+  q: `ওয়েবসাইট পাবলিশ করার জন্য একটি সার্ভার কম্পিউটার রাখতে হয় যা— (Dinajpur . 2023)<br>
+i. সর্বক্ষণ সচল থাকতে হয়<br>
+ii. সার্বক্ষণিক ইন্টারনেটের সাথে যুক্ত থাকতে হয়<br>
+iii. পাবলিক আইপি অ্যাড্রেস থাকতে হয়<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "ওয়েবসাইট প্রকাশের জন্য সার্ভার সচল, ইন্টারনেট-সংযুক্ত এবং সাধারণত পাবলিক আইপি ঠিকানায় প্রবেশযোগ্য হতে হয়।"
+},
+{
+  q: `HTML এর লিংক ট্যাগ নিচের কোনটি? (Dinajpur . 2023)`,
+  options: ["&lt;li&gt;&lt;/li&gt;", "&lt;a&gt;&lt;/a&gt;", "&lt;p&gt;&lt;/p&gt;", "&lt;u&gt;&lt;/u&gt;"],
+  answer: 1,
+  explain: "HTML-এ হাইপারলিংক তৈরির জন্য &lt;a&gt; ট্যাগ ব্যবহার করা হয়।"
+},
+{
+  q: `HTML কোড &lt;p align="center"&gt; ICT&lt;/p&gt; এ অ্যাট্রিবিউট ভ্যালু কোনটি? (Dinajpur . 2023)`,
+  options: ["P", "align", "center", "ICT"],
+  answer: 2,
+  explain: "align হলো Attribute এবং center হলো Attribute Value।"
+},
+{
+  q: `&lt;table&gt; ট্যাগের ব্যবহৃত অ্যাট্রিবিউট হলো- (Dinajpur . 2023)`,
+  options: ["src", "face", "alt", "border"],
+  answer: 3,
+  explain: "border অ্যাট্রিবিউট দিয়ে টেবিলের সীমানা নির্ধারণ করা যায়।"
+},
+{
+  q: `একটি ওয়েবসাইটে কয়টি অংশ থাকে? (Dinajpur . 2023)`,
+  options: ["২", "৩", "৪", "৫"],
+  answer: 0,
+  explain: "সাধারণভাবে একটি ওয়েবসাইটকে প্রধানত দুটি অংশে ভাগ করা হয়—ফ্রন্টএন্ড ও ব্যাকএন্ড।"
+},
+{
+  q: `কোনটি সঠিক ট্যাগ? (Dinajpur . 2023)`,
+  options: [
+    "&lt;Image src=\"image.jpg\"&gt;",
+    "&lt;img&gt; sre = img.jpg",
+    "&lt;sre img.jpg&gt;",
+    "&lt;img src=\"image.jpg\"&gt;"
+  ],
+  answer: 3,
+  explain: "ছবি যুক্ত করার সঠিক HTML ট্যাগ হলো &lt;img src=\"image.jpg\"&gt;।"
+},
+{
+  q: `লিস্টে আইটেম যুক্ত করার ট্যাগ কোনটি? (Mymensingh . 2023)`,
+  options: ["&lt;ol&gt;", "&lt;li&gt;", "&lt;ul&gt;", "&lt;dl&gt;"],
+  answer: 1,
+  explain: "&lt;li&gt; ট্যাগ দিয়ে লিস্টে প্রতিটি আইটেম যুক্ত করা হয়।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Mymensingh . 2023)<br>
+&lt;span style="color:red"&gt;Text&lt;/span&gt;<br>
+Q. উদ্দীপকে এলিমেন্ট কন্টেন্ট কোনটি?`,
+  options: ["Style", "Color : red", "Span", "Text"],
+  answer: 3,
+  explain: "শুরু ও শেষ ট্যাগের মাঝখানে থাকা Text হলো Element Content।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Mymensingh . 2023)<br>
+&lt;span style="color:red"&gt;Text&lt;/span&gt;<br>
+Q. উদ্দীপকে অ্যাট্রিবিউট কোনটি?`,
+  options: ["Style", "Color : red", "Span", "Text"],
+  answer: 0,
+  explain: "style হলো Attribute এবং color:red হলো ওই Attribute-এর Value।"
+},
+{
+  q: `সার্চ ইঞ্জিন হলো— (Mymensingh . 2023)<br>
+i. google<br>
+ii. mozilla<br>
+iii. yahoo<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "Google ও Yahoo সার্চ ইঞ্জিন; Mozilla একটি সফটওয়্যার প্রতিষ্ঠান এবং Firefox ব্রাউজারের জন্য পরিচিত।"
+},
+{
+  q: `HTML ফাইলের এক্সটেনশন হলো— (Mymensingh . 2023)`,
+  options: [".html", ".c", ".tex", ".doc"],
+  answer: 0,
+  explain: "HTML ফাইলের প্রচলিত এক্সটেনশন হলো .html।"
+},
+{
+  q: `ওয়েবসাইট হোস্টিং করে কোথায় রাখা হয়? (Mymensingh . 2023)`,
+  options: ["র‍্যামে", "হোমপেজে", "হার্ডডিস্কে", "সার্ভারে"],
+  answer: 3,
+  explain: "ওয়েবসাইটের ফাইল সার্ভারে সংরক্ষণ করে ইন্টারনেটে প্রকাশ করা হয়।"
+},
+{
+  q: `ওয়েব সাইটের একক ঠিকানা- (Dhaka . 2019)`,
+  options: ["IP Address", "URL", "HTTP", "HTML"],
+  answer: 1,
+  explain: "URL (Uniform Resource Locator) হলো ওয়েবসাইট বা ওয়েবপেজের ঠিকানা।"
+},
+{
+  q: `উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও (Dhaka . 2019)<br>
+তমালের তৈরিকৃত ওয়েবপেজটি লোডিং করার পরও ডেটার মান পরিবর্তন করতে পারছে না। এ সমস্যা সমাধানের জন্য তার শিক্ষক তাকে কয়েকটি ভাষা ব্যবহার পরামর্শ দিলেন।<br>
+Q. তমালের তৈরিকৃত ওয়েবপেজটি কোন ধরণের?`,
+  options: ["ডায়নামিক ওয়েবপেজ", "স্ট্যাটিক ওয়েবপেজ", "লোকাল ওয়েবপেজ", "রিমোট ওয়েবপেজ"],
+  answer: 1,
+  explain: "স্ট্যাটিক ওয়েবপেজের তথ্য সাধারণত ব্যবহারকারীর অনুরোধে নিজে থেকে পরিবর্তিত হয় না।"
+},
+{
+  q: `উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও (Dhaka . 2019)<br>
+তমালের তৈরিকৃত ওয়েবপেজটি লোডিং করার পরও ডেটার মান পরিবর্তন করতে পারছে না। এ সমস্যা সমাধানের জন্য তার শিক্ষক তাকে কয়েকটি ভাষা ব্যবহার পরামর্শ দিলেন।<br>
+Q. ওয়েবপেজের সমস্যা সমাধানের উপযোগী ভাষা হলো-<br>
+i. ASP<br>
+ii. PHP<br>
+iii. JSP<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii এবং iii"],
+  answer: 3,
+  explain: "ASP, PHP ও JSP—তিনটিই ডায়নামিক ওয়েবপেজ তৈরির সার্ভার-সাইড প্রযুক্তি।"
+},
+{
+  q: `উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও : (Jessore . 2019)<br>
+&lt;p align="center"&gt; Bangladesh &lt;/p&gt;<br>
+Q. উদ্দীপকে অ্যাট্রিবিউট ভ্যালু কোনটি?`,
+  options: ["align", "Bangladesh", "center", "p"],
+  answer: 2,
+  explain: "align হলো Attribute এবং center হলো Attribute Value।"
+},
+{
+  q: `ওয়েবসাইট পাবলিশিং-এ গৃহীত পদক্ষেপসমূহ হচ্ছে- (Jessore . 2019)<br>
+i. ডোমেন নেইম রেজিস্ট্রেশন করা<br>
+ii. ওয়েব পেজ ডিজাইন করা<br>
+iii. ওয়েবসাইট হোস্টিং করা<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "ওয়েবসাইট পাবলিশিংয়ের জন্য ওয়েবপেজ ডিজাইন, ডোমেইন নিবন্ধন ও হোস্টিং—সবগুলো ধাপ প্রয়োজন।"
+},
+{
+  q: `ব্রাউজার যদি কোনো কারণে ইমেজ লোড করতে ব্যর্থ হয় তখন ইমেজের পরিবর্তে কোনো টেক্সট প্রদর্শনের জন্য ব্যবহৃত অ্যাট্রিবিউট কোনটি? (Chittagong . 2019)`,
+  options: ["src", "alt", "align", "title"],
+  answer: 1,
+  explain: "img ট্যাগের alt অ্যাট্রিবিউটে বিকল্প টেক্সট দেওয়া হয়, যা ছবি লোড না হলে প্রদর্শিত হতে পারে।"
+},
+{
+  q: `আইপি এড্রেস (IPv4) কত বিটের? (Chittagong . 2019)`,
+  options: ["৮", "৩২", "৬৪", "১২৮"],
+  answer: 1,
+  explain: "IPv4 অ্যাড্রেস ৩২ বিটের হয়।"
+},
+{
+  q: `&lt;td&gt; ট্যাগের সাথে ব্যবহৃত অ্যাট্রিবিউট- (Chittagong . 2019)<br>
+i. align<br>
+ii. face<br>
+iii. colspan<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "td ট্যাগে align ও colspan অ্যাট্রিবিউট ব্যবহার করা যায়; face অ্যাট্রিবিউটটি td ট্যাগের নয়।"
+},
+{
+  q: `RGB (255, 255, 255) দ্বারা কোন রং নির্দেশ করে? (Chittagong . 2019)`,
+  options: ["লাল", "সাদা", "নীল", "সবুজ"],
+  answer: 1,
+  explain: "RGB-তে লাল, সবুজ ও নীলের মান ২৫৫ হলে সাদা রং তৈরি হয়।"
+},
+{
+  q: `উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও : (Sylhet . 2019)<br>
+&lt;html&gt;<br>
+&lt;body&gt;<br>
+&lt;font color="red"&gt; HSC Exam&lt;/font&gt;<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;<br>
+Q. উদ্দীপকে ব্যবহৃত রঙের সমতুল্য হেক্সাডেসিমেল কোড হচ্ছে-`,
+  options: ["#FF0000", "#00FF00", "#0000FF", "#FFF000"],
+  answer: 0,
+  explain: "Red বা লাল রঙের হেক্সাডেসিমেল কোড হলো #FF0000।"
+},
+{
+  q: `উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও : (Sylhet . 2019)<br>
+&lt;html&gt;<br>
+&lt;body&gt;<br>
+&lt;font color="red"&gt; HSC Exam&lt;/font&gt;<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;<br>
+Q. উদ্দীপকের HSC Exam শব্দের জন্য ব্যবহৃত ট্যাগের অ্যাট্রিবিউট হতে পারে-<br>
+i. href<br>
+ii. face<br>
+iii. size<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 2,
+  explain: "font ট্যাগে face ও size অ্যাট্রিবিউট ব্যবহার করে ফন্টের ধরন ও আকার নির্ধারণ করা যায়।"
+},
+{
+  q: `একটি IPv4 অ্যাড্রেসকে প্রকাশের জন্য মোট কতটি বিটের প্রয়োজন? (Sylhet . 2019)`,
+  options: ["২", "৪", "৮", "৩২"],
+  answer: 3,
+  explain: "IPv4 অ্যাড্রেস প্রকাশের জন্য মোট ৩২ বিট প্রয়োজন।"
+},
+{
+  q: `সারা বিশ্বের সকল আইপি এড্রেস ও ডোমেইন নেম নিয়ন্ত্রণ করে কোন প্রতিষ্ঠান? (Rajshahi . 2019)`,
+  options: ["MICROSOFT", "ICANN", "GOOGLE", "YAHOO"],
+  answer: 1,
+  explain: "ICANN বিশ্বব্যাপী ডোমেইন নেম ব্যবস্থা ও IP অ্যাড্রেস বরাদ্দের সমন্বয় করে।"
+},
+{
+  q: `কোন ওয়েবসাইট কাঠামোতে যে কোনো পেইজ থেকে সরাসরি হোম পেইজে যাওয়া যায়? (Rajshahi . 2019)`,
+  options: ["Hierarchical", "Network", "Combination", "Linear"],
+  answer: 0,
+  explain: "Hierarchical কাঠামোতে সাধারণত প্রতিটি পেজ থেকে হোমপেজে ফেরার নেভিগেশন থাকে।"
+},
+{
+  q: `উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও (Rajshahi . 2019)<br>
+মি. কামাল তার ওয়েব পেজে ইমেজ সংযোজন করলেন। কিন্তু কোনভাবেই ব্রাউজারে তার সংযোজিত ইমেজটি প্রদর্শিত হচ্ছে না।<br>
+Q. মি. কামাল এর সঠিক ফলাফল না পাওয়ার কারণগুলো হলো—<br>
+i. ফাইলের নাম লিখতে ভুল করা<br>
+ii. ব্রাউজারে সাপোর্ট না করা<br>
+iii. সঠিক লোকেশন ব্যবহার না করা<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "ছবির ফাইলের নাম বা লোকেশন ভুল হলে ব্রাউজার ছবিটি খুঁজে পায় না। সাধারণ ব্রাউজার প্রচলিত image format সমর্থন করে।"
+},
+{
+  q: `টিম বার্নার্স-লির সাথে সম্পর্কযুক্ত- (Comilla . 2019)<br>
+i. WWW ও MIT-এর অধ্যাপক<br>
+ii. Google-এর জনক ও তড়িৎ প্রকৌশল<br>
+iii. HTML ও জেনেভার CERN<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "টিম বার্নার্স-লি WWW ও HTML-এর উদ্ভাবক এবং তিনি CERN-এ কাজ করেছিলেন।"
+},
+{
+  q: `ওয়েবসাইটের ঠিকানাকে কী বলে? (Comilla . 2019)`,
+  options: ["HTTP", "URL", "Domain", "WWW"],
+  answer: 1,
+  explain: "URL (Uniform Resource Locator) হলো ওয়েবসাইট বা ওয়েবপেজের ঠিকানা।"
+},
+{
+  q: `স্ট্যাটিক ওয়েবসাইটের বৈশিষ্ট্য কোনটি? (Barisal . 2019)`,
+  options: [
+    "ওয়েব পেজগুলোতে কন্টেন্ট অনির্দিষ্ট থাকে",
+    "ব্রাউজারে দ্রুত লোড হয়",
+    "ডেটাবেজ ব্যবহার করা যায়",
+    "ইনপুট দেওয়ার ব্যবস্থা থাকে"
+  ],
+  answer: 1,
+  explain: "স্ট্যাটিক ওয়েবসাইটে সাধারণত নির্দিষ্ট কন্টেন্ট থাকে এবং পেজ দ্রুত লোড হয়।"
+},
+{
+  q: `শিক্ষা প্রতিষ্ঠানে ব্যবহৃত টপ লেভেল ডোমেইনের নাম কী? (Barisal . 2019)`,
+  options: [".gov", ".com", ".edu", ".org"],
+  answer: 2,
+  explain: ".edu ডোমেইন শিক্ষা প্রতিষ্ঠানের জন্য ব্যবহৃত হয়।"
+},
+{
+  q: `Table তৈরি করতে প্রয়োজনীয় Tag- (Barisal . 2019)<br>
+i. &lt;th&gt;....&lt;/th&gt;<br>
+ii. &lt;tr&gt;....&lt;/tr&gt;<br>
+iii. &lt;td&gt;....&lt;/td&gt;<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "HTML টেবিল তৈরিতে th, tr ও td—তিনটি ট্যাগই ব্যবহৃত হয়।"
+},
+{
+  q: `নিচের কোনটি এম্পটি ট্যাগ? (Barisal . 2019)`,
+  options: ["&lt;td&gt;", "&lt;hr&gt;", "&lt;ol&gt;", "&lt;em&gt;"],
+  answer: 1,
+  explain: "&lt;hr&gt; একটি Empty Element; এর কোনো ক্লোজিং ট্যাগ লাগে না।"
+},
+{
+  q: `&lt;br&gt; এর HTML tag-এ থাকে না- (Dinajpur . 2019)<br>
+i. ওপেনিং ট্যাগ<br>
+ii. ক্লোজিং ট্যাগ<br>
+iii. টেক্সট ফিল্ড<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i", "ii", "i ও iii", "ii ও iii"],
+  answer: 3,
+  explain: "&lt;br&gt; একটি Empty Element; এতে ক্লোজিং ট্যাগ ও টেক্সট কনটেন্ট থাকে না।"
+},
+{
+  q: `URL হলো ওয়েবপেজের- (Dinajpur . 2019)`,
+  options: ["লিংক", "হোম পেজ", "এড্রেস", "সার্ভার"],
+  answer: 2,
+  explain: "URL হলো ওয়েবপেজের নির্দিষ্ট ঠিকানা।"
+},
+{
+  q: `টেবিল সেলের ব্যাকগ্রাউন্ড কালার সবুজ হবে কোন ট্যাগে? (Dinajpur . 2019)`,
+  options: [
+    "&lt;table bgcolor=\"green\"&gt;",
+    "&lt;tr bgcolor=\"green\"&gt;",
+    "&lt;td bgcolor=\"green\"&gt;",
+    "&lt;tr td bgcolor=\"green\"&gt;"
+  ],
+  answer: 2,
+  explain: "td ট্যাগে bgcolor=\"green\" ব্যবহার করলে নির্দিষ্ট টেবিল সেলের ব্যাকগ্রাউন্ড সবুজ হয়।"
+},
+{
+  q: `নিচের কোনটি HTML এর Link tag? (Dinajpur . 2019)`,
+  options: [
+    "&lt;li&gt;......&lt;/li&gt;",
+    "&lt;ol&gt;....&lt;/ol&gt;",
+    "&lt;a&gt;.......&lt;/a&gt;",
+    "&lt;link&gt;.....&lt;/link&gt;"
+  ],
+  answer: 2,
+  explain: "HTML-এ ওয়েবপেজে Hyperlink তৈরির জন্য &lt;a&gt; ট্যাগ ব্যবহার করা হয়।"
+},
+{
+  q: `moedu.gov - এখানে টপ ডোমেইন কোনটি? (Dinajpur . 2019)`,
+  options: ["www.moedu.gov", "www.", "www.moedu", "gov"],
+  answer: 3,
+  explain: "ডোমেইন নামের শেষের অংশ gov হলো Top-Level Domain (TLD)।"
+},
+{
+  q: `নিচের কোন ট্যাগের এলিমেন্ট কন্টেন্ট থাকে না? (Combined . 2018)<br>
+i. &lt;br&gt;<br>
+ii. &lt;img&gt;<br>
+iii. &lt;u&gt;<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "&lt;br&gt; ও &lt;img&gt; হলো Empty Element; এদের মধ্যে কোনো Element Content থাকে না।"
+},
+{
+  q: `ওয়েব পেইজের মধ্যে লিংক করার ট্যাগ কোনটি? (Combined . 2018)`,
+  options: ["&lt;a&gt;", "&lt;href&gt;", "&lt;li&gt;", "&lt;i&gt;"],
+  answer: 0,
+  explain: "&lt;a&gt; ট্যাগ ব্যবহার করে একটি ওয়েবপেজের সাথে অন্য ওয়েবপেজের লিংক তৈরি করা হয়।"
+},
+{
+  q: `উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও : (Combined . 2018)<br>
+দিদার ও তার বন্ধুরা মিলে একটি ওয়েবসাইট তৈরি করল, যেখানে ওয়েব পেইজসমূহ বহুস্তরে বিন্যস্ত। পরবর্তীতে ওয়েবসাইটটিকে ইন্টারনেটে প্রদর্শনের জন্য প্রয়োজনীয় পদক্ষেপ গ্রহণ করল।<br>
+Q. ওয়েবসাইটটির স্ট্রাকচার কোনটি?`,
+  options: ["নেটওয়ার্ক", "হায়ারার্কিক্যাল", "হাইব্রিড", "লিনিয়ার"],
+  answer: 1,
+  explain: "বহুস্তরে সাজানো ওয়েবপেজের কাঠামোকে Hierarchical Structure বলা হয়।"
+},
+{
+  q: `উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও : (Combined . 2018)<br>
+দিদার ও তার বন্ধুরা মিলে একটি ওয়েবসাইট তৈরি করল, যেখানে ওয়েব পেইজসমূহ বহুস্তরে বিন্যস্ত। পরবর্তীতে ওয়েবসাইটটিকে ইন্টারনেটে প্রদর্শনের জন্য প্রয়োজনীয় পদক্ষেপ গ্রহণ করল।<br>
+Q. গৃহীত পদক্ষেপসমূহ হচ্ছে-<br>
+i. ডোমেইন নেইম রেজিস্ট্রেশন করা<br>
+ii. ওয়েবপেইজসমূহ সমান করা<br>
+iii. ওয়েবসাইট হোস্টিং করা<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "ওয়েবসাইট প্রকাশের জন্য ডোমেইন নিবন্ধন ও হোস্টিং করা প্রয়োজন। ওয়েবপেজ সমান করা কোনো প্রকাশনা-পদক্ষেপ নয়।"
+},
+{
+  q: `&lt;table&gt; &lt;tr&gt; &lt;td&gt;A&lt;/td&gt; &lt;td&gt;B&lt;/td&gt; &lt;/tr&gt; &lt;tr&gt; &lt;td&gt;C&lt;/td&gt; &lt;td&gt;D&lt;/td&gt; &lt;/tr&gt; &lt;/table&gt; (Rajshahi . 2017)<br>
+Q. উদ্দীপকের HTML কোডের আউটপুট কোনটি?`,
+  options: [
+    "A  B<br>C  D (২×২ টেবিল)",
+    "A  C<br>B  D (২×২ টেবিল)",
+    "A  B  C  D (এক সারিতে)",
+    "A  B / C  D (২×২ টেবিল)"
+  ],
+  answer: 0,
+  explain: "প্রথম tr-তে A ও B এবং দ্বিতীয় tr-তে C ও D থাকায় ২ সারি ও ২ কলামের টেবিল তৈরি হবে।"
+},
+{
+  q: `Link ট্যাগ কোনটি? (Rajshahi . 2017)`,
+  options: [
+    "&lt;li&gt;..&lt;/li&gt;",
+    "&lt;a&gt;..&lt;/a&gt;",
+    "&lt;p&gt;..&lt;/p&gt;",
+    "&lt;u&gt;..&lt;/u&gt;"
+  ],
+  answer: 1,
+  explain: "&lt;a&gt; ট্যাগ দিয়ে HTML-এ Hyperlink তৈরি করা হয়।"
+},
+{
+  q: `URL এর অংশগুলো হলো- (Rajshahi . 2017)<br>
+i. প্রোটকল নেম<br>
+ii. হোস্ট নেম<br>
+iii. ডাইরেক্টরি নেম<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "একটি পূর্ণ URL-এ Protocol, Host এবং Path বা Directory অংশ থাকতে পারে।"
+},
+{
+  q: `HTML এর উদ্ভাবক হলেন- (Jessore . 2017)`,
+  options: ["টিম বার্নার্স-লি", "স্টিভ জবস", "মার্ক জুকারবার্গ", "বিল গেটস"],
+  answer: 0,
+  explain: "টিম বার্নার্স-লি HTML-এর উদ্ভাবক।"
+},
+{
+  q: `ডোমেইন নাম হলো - (Jessore . 2017)`,
+  options: [
+    "ওয়েবসাইটের একটি স্বতন্ত্র নাম",
+    "সার্ভারের নাম",
+    "ওয়েব ফাইলের নাম",
+    "ফোল্ডারের নাম"
+  ],
+  answer: 0,
+  explain: "ডোমেইন নাম হলো ইন্টারনেটে কোনো ওয়েবসাইটের স্বতন্ত্র ও সহজে মনে রাখার উপযোগী নাম।"
+},
+{
+  q: `ওয়েবপেজের এড্রেসকে কী বলে? (Dinajpur . 2017)`,
+  options: ["URL", "HTTP", "HTML", "WWW"],
+  answer: 0,
+  explain: "ওয়েবপেজের ঠিকানাকে URL (Uniform Resource Locator) বলা হয়।"
+},
+{
+  q: `DNS এর পূর্ণরূপ কোনটি? (Dinajpur . 2017)`,
+  options: [
+    "Domain Name Server",
+    "Domain Name System",
+    "Domain Number System",
+    "Domain Number of Server"
+  ],
+  answer: 1,
+  explain: "DNS-এর পূর্ণরূপ Domain Name System।"
+},
+{
+  q: `একটি পেইজের সাথে অন্য পেইজের সংযোগকে HTML ভাষায় কী বলে? (Dinajpur . 2017)`,
+  options: ["Connection", "Hyperlink", "Link", "Addition"],
+  answer: 1,
+  explain: "একটি ওয়েবপেজের সাথে অন্য ওয়েবপেজের সংযোগকে Hyperlink বলা হয়।"
+},
+{
+  q: `এইচটিএমএল কোড &lt;p&gt;H&lt;sup&gt;2&lt;/sup&gt;0&lt;/p&gt; এর ফলাফল কোনটি? (Dhaka . 2017)`,
+  options: ["H20", "H₂0", "H²0", "HO²"],
+  answer: 2,
+  explain: "sup ট্যাগের কারণে 2 উপরে ছোট আকারে প্রদর্শিত হবে: H²0।"
+},
+{
+  q: `এইচটিএমএল ট্যাগের চিহ্ন কোনটি? (Dhaka . 2017)`,
+  options: ["&lt;&gt;", "{}", "()", "[]"],
+  answer: 0,
+  explain: "HTML ট্যাগ Angle Brackets (&lt; &gt;) এর মধ্যে লেখা হয়।"
+},
+{
+  q: `নিচের কোনটি ফাঁকা ট্যাগ? (Dhaka . 2017)`,
+  options: ["&lt;th&gt;", "&lt;br&gt;", "&lt;td&gt;", "&lt;em&gt;"],
+  answer: 1,
+  explain: "&lt;br&gt; একটি Empty Tag; এর কোনো ক্লোজিং ট্যাগ লাগে না।"
+},
+{
+  q: `HTML ওয়েবপেজ তৈরির জন্য ফাইলের এক্সটেনশন হচ্ছে- (Comilla . 2017)<br>
+i. .html<br>
+ii. .htm<br>
+iii. .doc<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "HTML ফাইলের প্রচলিত এক্সটেনশন .html ও .htm।"
+},
+{
+  q: `ওয়েব ব্রাউজার হলো (Comilla . 2017)<br>
+i. গুগল ক্রোম<br>
+ii. সাফারি<br>
+iii. ইউটিউব<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "Google Chrome ও Safari ওয়েব ব্রাউজার; YouTube একটি ভিডিও শেয়ারিং প্ল্যাটফর্ম।"
+},
+{
+  q: `কনটেইনার ট্যাগ হলো- (Comilla . 2017)<br>
+i. &lt;br&gt;<br>
+ii. &lt;ol&gt;<br>
+iii. &lt;img&gt;<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i", "ii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "&lt;ol&gt; একটি Container Tag; এর শুরু ও শেষ ট্যাগ থাকে। &lt;br&gt; ও &lt;img&gt; Empty Tag।"
+},
+{
+  q: `সবচেয়ে বড় হেডিং ট্যাগ কোনটি? (Comilla . 2017)`,
+  options: ["&lt;h6&gt;", "&lt;h3&gt;", "&lt;h2&gt;", "&lt;h1&gt;"],
+  answer: 3,
+  explain: "HTML-এ &lt;h1&gt; হলো সবচেয়ে বড় এবং &lt;h6&gt; হলো সবচেয়ে ছোট হেডিং ট্যাগ।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও : (Chittagong . 2017)<br>
+নিরব নতুন ওয়েব ডেভেলপার। সে HTML ব্যবহার করে ওয়েবপেজ তৈরি করে এবং হাইপারলিংকের কাজ করে।<br>
+Q. নিরব উদ্দীপকের কাজ করতে নিচের কোন ট্যাগ ব্যবহার করে?`,
+  options: ["&lt;caption&gt;", "&lt;href&gt;", "&lt;a&gt;", "&lt;link&gt;"],
+  answer: 2,
+  explain: "HTML-এ হাইপারলিংক তৈরি করতে &lt;a&gt; ট্যাগ ব্যবহার করা হয়।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও : (Chittagong . 2017)<br>
+নিরব নতুন ওয়েব ডেভেলপার। সে HTML ব্যবহার করে ওয়েবপেজ তৈরি করে এবং হাইপারলিংকের কাজ করে।<br>
+Q. নিরব যে পদ্ধতিতে কাজ করছে তার সুবিধা—<br>
+i. ওয়েবসাইটের একটা পেজের এক অংশের সাথে একই পেজের অন্য অংশের লিংক করা যায়<br>
+ii. ওয়েবসাইটের এক পেজ থেকে অন্য পেজে যাওয়া যায়<br>
+iii. এক ওয়েবসাইটের সাথে অন্য ওয়েবসাইট লিংক করা যায়<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "হাইপারলিংকের মাধ্যমে একই পেজের বিভিন্ন অংশ, একই ওয়েবসাইটের পেজ এবং ভিন্ন ওয়েবসাইটের মধ্যে সংযোগ করা যায়।"
+},
+{
+  q: `ফন্টের নাম পরিবর্তন করতে কোন অ্যাট্রিবিউট ব্যবহৃত হয়? (Chittagong . 2017)`,
+  options: ["size", "font", "face", "name"],
+  answer: 2,
+  explain: "font ট্যাগের face অ্যাট্রিবিউট দিয়ে ফন্টের নাম বা ধরন নির্ধারণ করা হয়।"
+},
+{
+  q: `নিচের কোন হেডিং ট্যাগের সাইজ সবচেয়ে ছোট? (Chittagong . 2017)`,
+  options: ["h3", "h5", "h1", "h6"],
+  answer: 3,
+  explain: "HTML-এ &lt;h6&gt; হলো সবচেয়ে ছোট হেডিং ট্যাগ।"
+},
+{
+  q: `টেবিলের সেলের ব্যাকগ্রাউন্ড কালার হলুদ হবে কোন ট্যাগে? (Sylhet . 2017)`,
+  options: [
+    "&lt;table bgcolor=\"Yellow\"&gt;",
+    "&lt;tr bgcolor=\"Yellow\"&gt;",
+    "&lt;td bgcolor=\"Yellow\"&gt;",
+    "&lt;tr td bgcolor=\"Yellow\"&gt;"
+  ],
+  answer: 2,
+  explain: "td ট্যাগে bgcolor=\"Yellow\" ব্যবহার করলে নির্দিষ্ট সেলের ব্যাকগ্রাউন্ড হলুদ হয়।"
+},
+{
+  q: `ফন্টের নাম পরিবর্তন করতে কোন অ্যাট্রিবিউট ব্যবহৃত হয়? (Sylhet . 2017)`,
+  options: ["Size", "Name", "Face", "Color"],
+  answer: 2,
+  explain: "font ট্যাগের face অ্যাট্রিবিউট দিয়ে ফন্টের নাম বা ধরন পরিবর্তন করা যায়।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও : (Sylhet . 2017)<br>
+নিরব নতুন ওয়েব ডেভেলপার। সে HTML ব্যবহার করে ওয়েবপেজ তৈরি করে এবং হাইপারলিংকের কাজ করে।<br>
+Q. নিরব উদ্দীপকের কাজ করতে কোন ট্যাগ ব্যবহার করে?`,
+  options: ["&lt;caption&gt;", "&lt;a&gt;", "&lt;head&gt;", "&lt;body&gt;"],
+  answer: 1,
+  explain: "হাইপারলিংক তৈরির জন্য &lt;a&gt; ট্যাগ ব্যবহার করা হয়।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও : (Sylhet . 2017)<br>
+নিরব নতুন ওয়েব ডেভেলপার। সে HTML ব্যবহার করে ওয়েবপেজ তৈরি করে এবং হাইপারলিংকের কাজ করে।<br>
+Q. নিরব সম্প্রতি যে পদ্ধতিতে কাজ করছে তার সুবিধা-<br>
+i. এক পেজ থেকে অন্য পেজে যাওয়া<br>
+ii. একটা পেজের এক অংশের সাথে অন্য অংশে লিংক করা<br>
+iii. ভিন্ন সার্ভারের সাথে লিংক না হওয়া<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "হাইপারলিংকের মাধ্যমে এক পেজ থেকে অন্য পেজে এবং একই পেজের এক অংশ থেকে অন্য অংশে যাওয়া যায়।"
+},
+{
+  q: `.edu দ্বারা কোন ধরনের ডোমেনকে বোঝায়? (Barisal . 2017)`,
+  options: ["সামরিক", "সাংগঠনিক", "শিক্ষামূলক", "ব্যবসায়িক"],
+  answer: 2,
+  explain: ".edu ডোমেইন শিক্ষাপ্রতিষ্ঠান বা শিক্ষা-সংশ্লিষ্ট প্রতিষ্ঠানের জন্য ব্যবহৃত হয়।"
+},
+{
+  q: `ওয়েবসাইটে ছবি সংযুক্ত করার উপযুক্ত ফরমেট হলো - (Barisal . 2017)<br>
+i. .jpg<br>
+ii. .img<br>
+iii. .png<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: ".jpg ও .png ওয়েবসাইটে ছবি ব্যবহারের প্রচলিত ফরমেট। .img সাধারণ image format extension নয়।"
+},
+{
+  q: `নিচের উদ্দীপকের অনুসারে প্রশ্নের উত্তর দাও : (Barisal . 2017)<br>
+একটি ওয়েবসাইটের ৪ নম্বর পেইজে 300 x 300 সাইজের Pic.jpg নামের একটি ছবি সংযুক্ত রয়েছে। তবে সমস্যা হলো সাইটটির এক পেইজ হতে অন্য পেইজে যাওয়া যাচ্ছে না।<br>
+Q. সাইটটির সমস্যা সমাধানে প্রয়োজনীয় ট্যাগ -`,
+  options: [
+    "&lt;a&gt;.......&lt;/a&gt;",
+    "&lt;b&gt;.......&lt;/b&gt;",
+    "&lt;i&gt;.......&lt;/i&gt;",
+    "&lt;li&gt;.......&lt;/li&gt;"
+  ],
+  answer: 0,
+  explain: "এক পেজ থেকে অন্য পেজে যাওয়ার লিংক তৈরির জন্য &lt;a&gt; ট্যাগ ব্যবহার করা হয়।"
+},
+{
+  q: `নিচের উদ্দীপকের অনুসারে প্রশ্নের উত্তর দাও : (Barisal . 2017)<br>
+একটি ওয়েবসাইটের ৪ নম্বর পেইজে 300 x 300 সাইজের Pic.jpg নামের একটি ছবি সংযুক্ত রয়েছে। তবে সমস্যা হলো সাইটটির এক পেইজ হতে অন্য পেইজে যাওয়া যাচ্ছে না।<br>
+Q. ৪ নম্বর পেইজের জন্য প্রযোজ্য HTML কোডটি হলো-`,
+  options: [
+    "&lt;img src \"pic.jpg\" height = 300 width = 300&gt;",
+    "&lt;img src=\"pic.jpg\", height=\"300\" width=\"300\"&gt;",
+    "&lt;img src=\"pic.jpg\" height=\"300\" width=\"300\"&gt;",
+    "&lt;img src =\"pic.jpg\" height=300 width =300&gt;"
+  ],
+  answer: 2,
+  explain: "img ট্যাগে src, height ও width অ্যাট্রিবিউট সঠিকভাবে লিখে ছবির ফাইল ও আকার নির্ধারণ করা হয়।"
+},
+{
+  q: `ওয়েবসাইটের প্রথম পেজকে কী বলে?`,
+  options: ["ওয়েব পেজ", "হোম পেজ", "সাব পেজ", "ল্যান্ডিং পেজ"],
+  answer: 1,
+  explain: "ওয়েবসাইটের প্রধান বা প্রথম পেজকে সাধারণত Home Page বলা হয়।"
+},
+{
+  q: `ইন্টারনেটে কোনো ওয়েবসাইটের অনন্য ঠিকানাকে কী বলে?`,
+  options: ["URL", "ISP", "HTML", "HTTP"],
+  answer: 0,
+  explain: "URL হলো ইন্টারনেটে কোনো ওয়েবসাইট বা ওয়েবপেজের ঠিকানা।"
+},
+{
+  q: `URL এর পূর্ণরূপ কোনটি?`,
+  options: [
+    "Uniform Reference Locator",
+    "Uniform Resource Locator",
+    "Universal Resource Link",
+    "Unique Resource Locator"
+  ],
+  answer: 1,
+  explain: "URL-এর পূর্ণরূপ Uniform Resource Locator।"
+},
+{
+  q: `ওয়েব পেজ দেখার জন্য ব্যবহৃত সফটওয়্যারকে কী বলে?`,
+  options: ["ওয়েব ব্রাউজার", "ওয়েব সার্ভার", "কম্পাইলার", "সার্চ ইঞ্জিন"],
+  answer: 0,
+  explain: "ওয়েব ব্রাউজার ব্যবহার করে ওয়েবপেজ দেখা ও ব্যবহার করা যায়।"
+},
+{
+  q: `নিচের কোনটি ওয়েব ব্রাউজার?`,
+  options: ["Windows", "Facebook", "Google", "Google Chrome"],
+  answer: 3,
+  explain: "Google Chrome একটি ওয়েব ব্রাউজার।"
+},
+{
+  q: `যে ওয়েবসাইটের তথ্য ব্যবহারকারীর চাহিদা অনুযায়ী পরিবর্তিত হয় তাকে কী বলে?`,
+  options: ["পার্সোনাল ওয়েবসাইট", "ডায়নামিক ওয়েবসাইট", "লিনিয়ার ওয়েবসাইট", "স্ট্যাটিক ওয়েবসাইট"],
+  answer: 1,
+  explain: "ডায়নামিক ওয়েবসাইটে ব্যবহারকারীর ইনপুট বা অন্যান্য শর্ত অনুযায়ী কনটেন্ট পরিবর্তিত হতে পারে।"
+},
+{
+  q: `যে ওয়েবসাইটের বিষয়বস্তু সবার জন্য একই থাকে এবং সহজে পরিবর্তন হয় না তাকে কী বলে?`,
+  options: ["সোশ্যাল সাইট", "ই-কমার্স সাইট", "ডায়নামিক ওয়েবসাইট", "স্ট্যাটিক ওয়েবসাইট"],
+  answer: 3,
+  explain: "স্ট্যাটিক ওয়েবসাইটের কনটেন্ট সাধারণত নির্দিষ্ট থাকে এবং পরিবর্তনের জন্য সরাসরি ওয়েবপেজ সম্পাদনা করতে হয়।"
+},
+{
+  q: `ডায়নামিক ওয়েবসাইটের বৈশিষ্ট্য—<br>
+i. ডেটাবেজ ব্যবহৃত হয়<br>
+ii. ব্যবহারকারীর ইনপুট অনুযায়ী তথ্য প্রদান করে<br>
+iii. তৈরি করা স্ট্যাটিকের চেয়ে সহজ<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "ডায়নামিক ওয়েবসাইটে ডেটাবেজ ব্যবহৃত হয় এবং ব্যবহারকারীর ইনপুট অনুযায়ী তথ্য পরিবর্তন বা প্রদর্শন করা যায়।"
+},
+{
+  q: `ডোমেইন নেমের '.edu' অংশটি কোন ধরনের প্রতিষ্ঠান নির্দেশ করে?`,
+  options: ["শিক্ষা প্রতিষ্ঠান", "সরকারি", "সংগঠন", "বাণিজ্যিক"],
+  answer: 0,
+  explain: ".edu ডোমেইন শিক্ষা প্রতিষ্ঠান নির্দেশ করে।"
+},
+{
+  q: `বাংলাদেশের দেশভিত্তিক ডোমেইন কোনটি?`,
+  options: [".bg", ".bd", ".ban", ".bn"],
+  answer: 1,
+  explain: "বাংলাদেশের কান্ট্রি কোড টপ-লেভেল ডোমেইন হলো .bd।"
+},
+{
+  q: `ওয়েবসাইটের ফাইলগুলো ইন্টারনেটে সংরক্ষণের জন্য সার্ভারে জায়গা ভাড়া নেওয়াকে কী বলে?`,
+  options: ["ডাউনলোডিং", "ব্রাউজিং", "ওয়েব হোস্টিং", "ডোমেইন রেজিস্ট্রেশন"],
+  answer: 2,
+  explain: "সার্ভারে ওয়েবসাইটের ফাইল সংরক্ষণের জন্য জায়গা ভাড়া নেওয়াকে ওয়েব হোস্টিং বলে।"
+},
+{
+  q: `ওয়েবসাইট প্রকাশের ধাপগুলোর সঠিক ক্রম কোনটি?`,
+  options: ["হোস্টিং → ফাইল আপলোড → ডোমেইন নিবন্ধন", "ফাইল আপলোড → হোস্টিং → ডোমেইন নিবন্ধন", "ডোমেইন নিবন্ধন → হোস্টিং → ফাইল আপলোড", "ফাইল আপলোড → ডোমেইন নিবন্ধন → হোস্টিং"],
+  answer: 2,
+  explain: "প্রথমে ডোমেইন নিবন্ধন, এরপর হোস্টিং গ্রহণ এবং সবশেষে ওয়েবসাইটের ফাইল সার্ভারে আপলোড করা হয়।"
+},
+{
+  q: `ওয়েবসাইটের ফাইল সার্ভারে আপলোড করতে কোন প্রোটোকল ব্যবহৃত হয়?`,
+  options: ["SMTP", "POP3", "DNS", "FTP"],
+  answer: 3,
+  explain: "FTP-এর পূর্ণরূপ File Transfer Protocol। এটি সার্ভারে ফাইল স্থানান্তরে ব্যবহৃত হয়।"
+},
+{
+  q: `ডোমেইন নেমকে IP অ্যাড্রেসে রূপান্তর করে কোনটি?`,
+  options: ["FTP", "DNS", "URL", "HTML"],
+  answer: 1,
+  explain: "DNS ডোমেইন নেমকে সংশ্লিষ্ট IP অ্যাড্রেসে রূপান্তর করে।"
+},
+{
+  q: `কোন কাঠামোর ওয়েবসাইটে পেজগুলো ধারাবাহিকভাবে একটির পর একটি সাজানো থাকে?`,
+  options: ["হাইব্রিড", "হায়ারারকিক্যাল", "লিনিয়ার", "ওয়েব লিংকড"],
+  answer: 2,
+  explain: "লিনিয়ার কাঠামোতে ওয়েব পেজগুলো ধারাবাহিকভাবে সাজানো থাকে।"
+},
+{
+  q: `কোন কাঠামোর ওয়েবসাইটে হোম পেজ থেকে শাখা-প্রশাখার মতো পেজ বিন্যস্ত থাকে?`,
+  options: ["সিকুয়েন্সিয়াল", "হায়ারারকিক্যাল বা ট্রি", "ওয়েব লিংকড", "লিনিয়ার"],
+  answer: 1,
+  explain: "হায়ারারকিক্যাল বা ট্রি কাঠামোতে হোম পেজ থেকে শাখা-প্রশাখার মতো পেজ সাজানো থাকে।"
+},
+{
+  q: `কোন কাঠামোর ওয়েবসাইটে প্রতিটি পেজ থেকে অন্য যেকোনো পেজে যাওয়া যায়?`,
+  options: ["লিনিয়ার", "হায়ারারকিক্যাল", "ট্রি", "ওয়েব লিংকড বা নেটওয়ার্ক"],
+  answer: 3,
+  explain: "ওয়েব লিংকড বা নেটওয়ার্ক কাঠামোতে বিভিন্ন পেজের মধ্যে সরাসরি সংযোগ থাকতে পারে।"
+},
+{
+  q: `একাধিক কাঠামোর সমন্বয়ে গঠিত ওয়েবসাইট কাঠামোকে কী বলে?`,
+  options: ["হাইব্রিড", "লিনিয়ার", "ট্রি", "রিং"],
+  answer: 0,
+  explain: "একাধিক ওয়েবসাইট কাঠামোর সমন্বয়ে গঠিত কাঠামোকে হাইব্রিড বলে।"
+},
+{
+  q: `উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও:<br>
+একটি কলেজের ওয়েবসাইটের হোম পেজ থেকে 'বিভাগ', 'ভর্তি' ও 'ফলাফল' পেজে যাওয়া যায়; আবার 'বিভাগ' পেজ থেকে প্রতিটি বিভাগের আলাদা পেজে যাওয়া যায়।<br>
+ওয়েবসাইটটির কাঠামো কোন ধরনের?`,
+  options: ["লিনিয়ার", "সিকুয়েন্সিয়াল", "ওয়েব লিংকড", "হায়ারারকিক্যাল"],
+  answer: 3,
+  explain: "হোম পেজ থেকে প্রধান পেজ এবং সেখান থেকে উপপেজে যাওয়ার ব্যবস্থা থাকায় এটি হায়ারারকিক্যাল কাঠামো।"
+},
+{
+  q: `অনলাইন পরীক্ষার প্রশ্নগুলো একটির পর একটি দেখানোর জন্য কোন কাঠামো উপযোগী?`,
+  options: ["ওয়েব লিংকড", "লিনিয়ার", "ট্রি", "হায়ারারকিক্যাল"],
+  answer: 1,
+  explain: "লিনিয়ার কাঠামোতে প্রশ্নগুলো ধারাবাহিকভাবে একটির পর একটি দেখানো যায়।"
+},
+{
+  q: `HTML এর পূর্ণরূপ কোনটি?`,
+  options: ["Hyper Text Markup Language", "High Text Markup Language", "Hyper Text Making Language", "Hyper Transfer Markup Language"],
+  answer: 0,
+  explain: "HTML-এর পূর্ণরূপ Hyper Text Markup Language।"
+},
+{
+  q: `HTML এর জনক কে?`,
+  options: ["চার্লস ব্যাবেজ", "ডেনিস রিচি", "বিল গেটস", "টিম বার্নার্স-লি"],
+  answer: 3,
+  explain: "টিম বার্নার্স-লি HTML-এর উদ্ভাবক হিসেবে পরিচিত।"
+},
+{
+  q: `HTML ফাইলের এক্সটেনশন কোনটি?`,
+  options: [".txt", ".doc", ".c", ".htm বা .html"],
+  answer: 3,
+  explain: "HTML ফাইল সাধারণত .htm অথবা .html এক্সটেনশনে সংরক্ষণ করা হয়।"
+},
+{
+  q: `HTML কোন ধরনের ভাষা?`,
+  options: ["মার্কআপ ভাষা", "মেশিন ভাষা", "প্রোগ্রামিং ভাষা", "অ্যাসেম্বলি ভাষা"],
+  answer: 0,
+  explain: "HTML একটি মার্কআপ ভাষা, যা ওয়েব পেজের কাঠামো তৈরি করে।"
+},
+{
+  q: `HTML ডকুমেন্টের মূল দুটি অংশ কোনগুলো?`,
+  options: ["head ও footer", "header ও table", "head ও body", "title ও body"],
+  answer: 2,
+  explain: "HTML ডকুমেন্টের প্রধান দুটি অংশ হলো head এবং body।"
+},
+{
+  q: `ওয়েব পেজের শিরোনাম ব্রাউজারের টাইটেল বারে দেখাতে কোন ট্যাগ ব্যবহৃত হয়?`,
+  options: ["&lt;title&gt;", "&lt;body&gt;", "&lt;h1&gt;", "&lt;head&gt;"],
+  answer: 0,
+  explain: "&lt;title&gt; ট্যাগের লেখা ব্রাউজারের টাইটেল বারে প্রদর্শিত হয়।"
+},
+{
+  q: `ওয়েব পেজে যা দেখা যায় তার সব বিষয়বস্তু কোন ট্যাগের মধ্যে লিখতে হয়?`,
+  options: ["&lt;html&gt;", "&lt;title&gt;", "&lt;head&gt;", "&lt;body&gt;"],
+  answer: 3,
+  explain: "ওয়েব পেজে দৃশ্যমান বিষয়বস্তু &lt;body&gt; ট্যাগের মধ্যে লেখা হয়।"
+},
+{
+  q: `নিচের কোনটি খালি (Empty) ট্যাগ?`,
+  options: ["&lt;table&gt;", "&lt;p&gt;", "&lt;b&gt;", "&lt;br&gt;"],
+  answer: 3,
+  explain: "&lt;br&gt; একটি খালি ট্যাগ, এর কোনো সমাপনী ট্যাগ প্রয়োজন হয় না।"
+},
+{
+  q: `খালি ট্যাগের উদাহরণ—<br>
+i. &lt;br&gt;<br>
+ii. &lt;hr&gt;<br>
+iii. &lt;p&gt;<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "&lt;br&gt; ও &lt;hr&gt; খালি ট্যাগ; কিন্তু &lt;p&gt; একটি কনটেইনার ট্যাগ।"
+},
+{
+  q: `HTML এ সমাপনী ট্যাগে কোন চিহ্ন ব্যবহৃত হয়?`,
+  options: ["!", "#", "/", "\\"],
+  answer: 2,
+  explain: "HTML-এর সমাপনী ট্যাগে নামের আগে স্ল্যাশ (/) ব্যবহৃত হয়।"
+},
+{
+  q: `HTML এ মন্তব্য লেখার সঠিক নিয়ম কোনটি?`,
+  options: ["/* মন্তব্য */", "&lt;!-- মন্তব্য --&gt;", "# মন্তব্য", "// মন্তব্য"],
+  answer: 1,
+  explain: "HTML-এ মন্তব্য লেখার জন্য &lt;!-- এবং --&gt; ব্যবহার করা হয়।"
+},
+{
+  q: `HTML ট্যাগের অতিরিক্ত বৈশিষ্ট্য নির্ধারণে কী ব্যবহৃত হয়?`,
+  options: ["ভেরিয়েবল", "অ্যাট্রিবিউট", "এলিমেন্ট", "ফাংশন"],
+  answer: 1,
+  explain: "অ্যাট্রিবিউট HTML ট্যাগের অতিরিক্ত বৈশিষ্ট্য নির্ধারণ করে।"
+},
+{
+  q: `ওয়েব পেজ তৈরির জন্য কোন সফটওয়্যারটি টেক্সট এডিটর হিসেবে ব্যবহার করা যায়?`,
+  options: ["Media Player", "MS Paint", "Notepad", "Calculator"],
+  answer: 2,
+  explain: "Notepad একটি সাধারণ টেক্সট এডিটর, যা দিয়ে HTML কোড লেখা যায়।"
+},
+{
+  q: `সবচেয়ে বড় হেডিং তৈরির ট্যাগ কোনটি?`,
+  options: ["&lt;hr&gt;", "&lt;h1&gt;", "&lt;h6&gt;", "&lt;head&gt;"],
+  answer: 1,
+  explain: "HTML-এ &lt;h1&gt; সবচেয়ে বড় এবং &lt;h6&gt; সবচেয়ে ছোট হেডিং।"
+},
+{
+  q: `HTML এ মোট কয়টি হেডিং ট্যাগ আছে?`,
+  options: ["6", "4", "7", "5"],
+  answer: 0,
+  explain: "HTML-এ h1 থেকে h6 পর্যন্ত মোট ৬টি হেডিং ট্যাগ রয়েছে।"
+},
+{
+  q: `লেখাকে বোল্ড করতে কোন ট্যাগ ব্যবহৃত হয়?`,
+  options: ["&lt;i&gt;", "&lt;b&gt;", "&lt;br&gt;", "&lt;u&gt;"],
+  answer: 1,
+  explain: "&lt;b&gt; ট্যাগ ব্যবহার করে লেখাকে বোল্ড করা হয়।"
+},
+{
+  q: `লেখার নিচে দাগ দিতে কোন ট্যাগ ব্যবহৃত হয়?`,
+  options: ["&lt;b&gt;", "&lt;u&gt;", "&lt;s&gt;", "&lt;i&gt;"],
+  answer: 1,
+  explain: "&lt;u&gt; ট্যাগ লেখার নিচে দাগ বা আন্ডারলাইন তৈরি করে।"
+},
+{
+  q: `নতুন লাইন শুরু করতে কোন ট্যাগ ব্যবহৃত হয়?`,
+  options: ["&lt;br&gt;", "&lt;nl&gt;", "&lt;p&gt;", "&lt;hr&gt;"],
+  answer: 0,
+  explain: "&lt;br&gt; ট্যাগ ব্যবহার করে নতুন লাইন শুরু করা হয়।"
+},
+{
+  q: `ওয়েব পেজে আনুভূমিক রেখা টানতে কোন ট্যাগ ব্যবহৃত হয়?`,
+  options: ["&lt;h1&gt;", "&lt;br&gt;", "&lt;line&gt;", "&lt;hr&gt;"],
+  answer: 3,
+  explain: "&lt;hr&gt; ট্যাগ ওয়েব পেজে আনুভূমিক রেখা তৈরি করে।"
+},
+{
+  q: `নতুন অনুচ্ছেদ তৈরির ট্যাগ কোনটি?`,
+  options: ["&lt;br&gt;", "&lt;p&gt;", "&lt;pr&gt;", "&lt;para&gt;"],
+  answer: 1,
+  explain: "&lt;p&gt; ট্যাগ ব্যবহার করে নতুন অনুচ্ছেদ তৈরি করা হয়।"
+},
+{
+  q: `H₂O লিখতে '2' কোন ট্যাগের মধ্যে লিখতে হবে?`,
+  options: ["&lt;sup&gt;", "&lt;small&gt;", "&lt;big&gt;", "&lt;sub&gt;"],
+  answer: 3,
+  explain: "রাসায়নিক সংকেতে নিচে লেখা সংখ্যা দেখাতে &lt;sub&gt; ট্যাগ ব্যবহৃত হয়।"
+},
+{
+  q: `a² লিখতে '2' কোন ট্যাগের মধ্যে লিখতে হবে?`,
+  options: ["&lt;sub&gt;", "&lt;sup&gt;", "&lt;b&gt;", "&lt;small&gt;"],
+  answer: 1,
+  explain: "ঘাত বা উপরে লেখা সংখ্যা দেখাতে &lt;sup&gt; ট্যাগ ব্যবহৃত হয়।"
+},
+{
+  q: `উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও:<br>
+রিফাত তার ওয়েব পেজে রাসায়নিক সংকেত CO₂ এবং গাণিতিক রাশি x³ প্রদর্শন করতে চায়।<br>
+CO₂ প্রদর্শনের সঠিক কোড কোনটি?`,
+  options: ["CO&lt;sub&gt;2&lt;/sub&gt;", "CO&lt;small&gt;2&lt;/small&gt;", "CO&lt;b&gt;2&lt;/b&gt;", "CO&lt;sup&gt;2&lt;/sup&gt;"],
+  answer: 0,
+  explain: "CO₂-তে 2 নিচে থাকে, তাই &lt;sub&gt; ট্যাগ ব্যবহার করতে হয়।"
+},
+{
+  q: `উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও:<br>
+রিফাত তার ওয়েব পেজে রাসায়নিক সংকেত CO₂ এবং গাণিতিক রাশি x³ প্রদর্শন করতে চায়।<br>
+x³ প্রদর্শনের সঠিক কোড কোনটি?`,
+  options: ["x&lt;sup&gt;3&lt;/sup&gt;", "x&lt;u&gt;3&lt;/u&gt;", "x&lt;sub&gt;3&lt;/sub&gt;", "x&lt;i&gt;3&lt;/i&gt;"],
+  answer: 0,
+  explain: "x³-তে 3 উপরে থাকে, তাই &lt;sup&gt; ট্যাগ ব্যবহার করতে হয়।"
+},
+{
+  q: `লেখাকে ইটালিক করতে কোন ট্যাগ ব্যবহৃত হয়?`,
+  options: ["&lt;i&gt;", "&lt;u&gt;", "&lt;b&gt;", "&lt;em&gt;"],
+  answer: 0,
+  explain: "&lt;i&gt; ট্যাগ লেখাকে ইটালিক করে। &lt;em&gt; ট্যাগও সাধারণত ইটালিক আকারে প্রদর্শিত হয়, তবে এটি গুরুত্ব বোঝায়।"
+},
+{
+  q: `লেখার রং পরিবর্তনে কোন অ্যাট্রিবিউট ব্যবহৃত হয়?`,
+  options: ["color", "face", "bgcolor", "size"],
+  answer: 0,
+  explain: "পুরোনো HTML-এর font ট্যাগে color অ্যাট্রিবিউট দিয়ে লেখার রং নির্ধারণ করা হতো।"
+},
+{
+  q: `ওয়েব পেজের পটভূমির রং নির্ধারণে body ট্যাগের কোন অ্যাট্রিবিউট ব্যবহৃত হয়?`,
+  options: ["color", "align", "bgcolor", "background-image"],
+  answer: 2,
+  explain: "পুরোনো HTML-এ body ট্যাগের bgcolor অ্যাট্রিবিউট দিয়ে পটভূমির রং নির্ধারণ করা হতো।"
+},
+{
+  q: `লেখাকে মাঝখানে আনতে কোন অ্যাট্রিবিউটের মান ব্যবহৃত হয়?`,
+  options: [`position="center"`, `text="center"`, `align="middle"`, `align="center"`],
+  answer: 3,
+  explain: `align="center" ব্যবহার করে লেখাকে মাঝখানে সাজানো যায়।`
+},
+{
+  q: `ক্রমিক নম্বরযুক্ত তালিকা তৈরির ট্যাগ কোনটি?`,
+  options: ["&lt;ul&gt;", "&lt;li&gt;", "&lt;dl&gt;", "&lt;ol&gt;"],
+  answer: 3,
+  explain: "&lt;ol&gt; ট্যাগ দিয়ে ক্রমিক নম্বরযুক্ত তালিকা তৈরি করা হয়।"
+},
+{
+  q: `বুলেটযুক্ত (ক্রমহীন) তালিকা তৈরির ট্যাগ কোনটি?`,
+  options: ["&lt;ol&gt;", "&lt;li&gt;", "&lt;dl&gt;", "&lt;ul&gt;"],
+  answer: 3,
+  explain: "&lt;ul&gt; ট্যাগ দিয়ে বুলেটযুক্ত বা ক্রমহীন তালিকা তৈরি করা হয়।"
+},
+{
+  q: `তালিকার প্রতিটি আইটেম কোন ট্যাগের মধ্যে লিখতে হয়?`,
+  options: ["&lt;td&gt;", "&lt;li&gt;", "&lt;ol&gt;", "&lt;it&gt;"],
+  answer: 1,
+  explain: "&lt;li&gt; ট্যাগের মধ্যে তালিকার প্রতিটি আইটেম লেখা হয়।"
+},
+{
+  q: `ক্রমিক তালিকায় রোমান সংখ্যা (i, ii, iii) দেখাতে কোন অ্যাট্রিবিউট ব্যবহৃত হয়?`,
+  options: [`type="1"`, `type="i"`, `type="a"`, `type="disc"`],
+  answer: 1,
+  explain: `&lt;ol&gt; ট্যাগে type="i" দিলে ছোট হাতের রোমান সংখ্যা দেখা যায়।`
+},
+{
+  q: `ক্রমিক তালিকা ৫ থেকে শুরু করতে কোন অ্যাট্রিবিউট ব্যবহৃত হয়?`,
+  options: [`value="5"`, `type="5"`, `start="5"`, `begin="5"`],
+  answer: 2,
+  explain: `&lt;ol&gt; ট্যাগে start="5" দিলে তালিকা ৫ থেকে শুরু হয়।`
+},
+{
+  q: `বুলেটযুক্ত তালিকায় বর্গাকার বুলেট দেখাতে কোন অ্যাট্রিবিউট ব্যবহৃত হয়?`,
+  options: [`type="disc"`, `type="square"`, `type="box"`, `type="circle"`],
+  answer: 1,
+  explain: `&lt;ul&gt; ট্যাগে type="square" দিলে বর্গাকার বুলেট দেখা যায়।`
+},
+{
+  q: `হাইপারলিংক তৈরির ট্যাগ কোনটি?`,
+  options: ["&lt;a&gt;", "&lt;href&gt;", "&lt;link&gt;", "&lt;url&gt;"],
+  answer: 0,
+  explain: "&lt;a&gt; ট্যাগ দিয়ে হাইপারলিংক তৈরি করা হয়।"
+},
+{
+  q: `হাইপারলিংকে গন্তব্যের ঠিকানা কোন অ্যাট্রিবিউটে দেওয়া হয়?`,
+  options: ["link", "alt", "href", "src"],
+  answer: 2,
+  explain: "href অ্যাট্রিবিউটে হাইপারলিংকের গন্তব্য ঠিকানা দেওয়া হয়।"
+},
+{
+  q: `লিংক নতুন ট্যাবে খোলার জন্য কোন অ্যাট্রিবিউট ব্যবহৃত হয়?`,
+  options: [`open="new"`, `new="tab"`, `target="_blank"`, `target="_self"`],
+  answer: 2,
+  explain: `target="_blank" ব্যবহার করলে লিংকটি নতুন ট্যাবে খোলে।`
+},
+{
+  q: `ওয়েব পেজে ছবি যুক্ত করতে কোন ট্যাগ ব্যবহৃত হয়?`,
+  options: ["&lt;image&gt;", "&lt;src&gt;", "&lt;pic&gt;", "&lt;img&gt;"],
+  answer: 3,
+  explain: "&lt;img&gt; ট্যাগ দিয়ে ওয়েব পেজে ছবি যুক্ত করা হয়।"
+},
+{
+  q: `&lt;img&gt; ট্যাগে ছবির ফাইলের ঠিকানা কোন অ্যাট্রিবিউটে দেওয়া হয়?`,
+  options: ["src", "link", "alt", "href"],
+  answer: 0,
+  explain: "src অ্যাট্রিবিউটে ছবির ফাইলের ঠিকানা দেওয়া হয়।"
+},
+{
+  q: `ছবি লোড না হলে বিকল্প লেখা দেখাতে কোন অ্যাট্রিবিউট ব্যবহৃত হয়?`,
+  options: ["title", "name", "alt", "src"],
+  answer: 2,
+  explain: "alt অ্যাট্রিবিউটে দেওয়া লেখা ছবি লোড না হলে বিকল্প হিসেবে দেখানো হয়।"
+},
+{
+  q: `&lt;img&gt; ট্যাগের অ্যাট্রিবিউট—<br>
+i. src<br>
+ii. width ও height<br>
+iii. href<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "&lt;img&gt; ট্যাগে src, width ও height ব্যবহৃত হয়; href সাধারণত লিংকের জন্য ব্যবহৃত হয়।"
+},
+{
+  q: `ছবিকে লিংক হিসেবে ব্যবহারের সঠিক কোড কোনটি?`,
+  options: ["&lt;link src=\"b.jpg\"&gt;", "&lt;img href=\"a.html\" src=\"b.jpg\"&gt;", "&lt;a src=\"b.jpg\"&gt;a.html&lt;/a&gt;", "&lt;a href=\"a.html\"&gt;&lt;img src=\"b.jpg\"&gt;&lt;/a&gt;"],
+  answer: 3,
+  explain: "ছবিকে লিংক করতে &lt;img&gt; ট্যাগকে &lt;a&gt; ট্যাগের ভেতরে রাখতে হয়।"
+},
+{
+  q: `ই-মেইল পাঠানোর লিংক তৈরিতে href এর মানে কোনটি ব্যবহৃত হয়?`,
+  options: ["email:", "send:", "http:", "mailto:"],
+  answer: 3,
+  explain: "ই-মেইল লিংক তৈরিতে href-এর মান হিসেবে mailto: ব্যবহার করা হয়।"
+},
+{
+  q: `HTML এ টেবিলের একটি সারি তৈরির ট্যাগ কোনটি?`,
+  options: ["&lt;td&gt;", "&lt;th&gt;", "&lt;tr&gt;", "&lt;row&gt;"],
+  answer: 2,
+  explain: "&lt;tr&gt; ট্যাগ দিয়ে টেবিলের একটি সারি তৈরি করা হয়।"
+},
+{
+  q: `টেবিলের একটি সাধারণ ঘর (ডেটা সেল) তৈরির ট্যাগ কোনটি?`,
+  options: ["&lt;tr&gt;", "&lt;th&gt;", "&lt;tc&gt;", "&lt;td&gt;"],
+  answer: 3,
+  explain: "&lt;td&gt; ট্যাগ দিয়ে টেবিলের সাধারণ ডেটা সেল তৈরি করা হয়।"
+},
+{
+  q: `টেবিলের শিরোনাম ঘর তৈরির ট্যাগ কোনটি, যার লেখা স্বয়ংক্রিয়ভাবে বোল্ড হয়?`,
+  options: ["&lt;tr&gt;", "&lt;head&gt;", "&lt;td&gt;", "&lt;th&gt;"],
+  answer: 3,
+  explain: "&lt;th&gt; ট্যাগ দিয়ে টেবিলের শিরোনাম ঘর তৈরি করা হয় এবং এর লেখা সাধারণত বোল্ড ও মাঝখানে থাকে।"
+},
+{
+  q: `একাধিক কলাম একত্র করে একটি ঘর তৈরিতে কোন অ্যাট্রিবিউট ব্যবহৃত হয়?`,
+  options: ["rowspan", "cellpadding", "colspan", "cellspacing"],
+  answer: 2,
+  explain: "colspan অ্যাট্রিবিউট ব্যবহার করে একাধিক কলাম একত্র করা হয়।"
+},
+{
+  q: `একাধিক সারি একত্র করে একটি ঘর তৈরিতে কোন অ্যাট্রিবিউট ব্যবহৃত হয়?`,
+  options: ["border", "rowspan", "width", "colspan"],
+  answer: 1,
+  explain: "rowspan অ্যাট্রিবিউট ব্যবহার করে একাধিক সারি একত্র করা হয়।"
+},
+{
+  q: `টেবিলের সীমানা রেখা দেখাতে কোন অ্যাট্রিবিউট ব্যবহৃত হয়?`,
+  options: ["edge", "frame", "border", "line"],
+  answer: 2,
+  explain: "border অ্যাট্রিবিউট দিয়ে টেবিলের সীমানা রেখা নির্ধারণ করা হয়।"
+},
+{
+  q: `টেবিলের ঘরের লেখা ও সীমানার মধ্যে ফাঁকা স্থান নির্ধারণে কোন অ্যাট্রিবিউট ব্যবহৃত হয়?`,
+  options: ["cellspacing", "border", "cellpadding", "colspan"],
+  answer: 2,
+  explain: "cellpadding ঘরের লেখা ও সীমানার মধ্যবর্তী ফাঁকা স্থান নির্ধারণ করে।"
+},
+{
+  q: `টেবিলের দুটি ঘরের মধ্যবর্তী দূরত্ব নির্ধারণে কোন অ্যাট্রিবিউট ব্যবহৃত হয়?`,
+  options: ["rowspan", "cellspacing", "cellpadding", "align"],
+  answer: 1,
+  explain: "cellspacing টেবিলের দুটি ঘরের মধ্যবর্তী দূরত্ব নির্ধারণ করে।"
+},
+{
+  q: `টেবিলের শিরোনাম (ক্যাপশন) যুক্ত করতে কোন ট্যাগ ব্যবহৃত হয়?`,
+  options: ["&lt;title&gt;", "&lt;head&gt;", "&lt;th&gt;", "&lt;caption&gt;"],
+  answer: 3,
+  explain: "&lt;caption&gt; ট্যাগ দিয়ে HTML টেবিলের ক্যাপশন যুক্ত করা হয়।"
+},
+{
+  q: `উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও:<br>
+একটি টেবিলের প্রথম সারিতে 'ফলাফল' শিরোনামটি তিনটি কলাম জুড়ে আছে। দ্বিতীয় সারিতে 'নাম', 'রোল' ও 'জিপিএ' আলাদা ঘরে আছে।<br>
+প্রথম সারির শিরোনাম তৈরির সঠিক কোড কোনটি?`,
+  options: ["&lt;th colspan=\"2\"&gt;ফলাফল&lt;/th&gt;", "&lt;th rowspan=\"3\"&gt;ফলাফল&lt;/th&gt;", "&lt;th colspan=\"3\"&gt;ফলাফল&lt;/th&gt;", "&lt;td span=\"3\"&gt;ফলাফল&lt;/td&gt;"],
+  answer: 2,
+  explain: "তিনটি কলাম একত্র করতে colspan=\"3\" ব্যবহার করতে হয়।"
+},
+{
+  q: `উদ্দীপকটি পড়ে প্রশ্নের উত্তর দাও:<br>
+একটি টেবিলের প্রথম সারিতে 'ফলাফল' শিরোনামটি তিনটি কলাম জুড়ে আছে। দ্বিতীয় সারিতে 'নাম', 'রোল' ও 'জিপিএ' আলাদা ঘরে আছে।<br>
+টেবিলটিতে প্রথম দুই সারি তৈরিতে কতটি &lt;tr&gt; ট্যাগ লাগবে?`,
+  options: ["1", "3", "2", "4"],
+  answer: 2,
+  explain: "প্রতিটি সারির জন্য একটি করে &lt;tr&gt; ট্যাগ লাগে। তাই দুটি সারির জন্য দুটি ট্যাগ প্রয়োজন।"
+},
+{
+  q: `ওয়েব পেজে চলমান লেখা তৈরির ট্যাগ কোনটি?`,
+  options: ["&lt;marquee&gt;", "&lt;scroll&gt;", "&lt;run&gt;", "&lt;move&gt;"],
+  answer: 0,
+  explain: "পুরোনো HTML-এ &lt;marquee&gt; ট্যাগ দিয়ে চলমান লেখা তৈরি করা হতো। এটি HTML5-এ সমর্থিত নয়।"
+},
+{
+  q: `ওয়েব পেজের নকশা ও সাজসজ্জা নিয়ন্ত্রণে HTML এর সঙ্গে কোনটি ব্যবহৃত হয়?`,
+  options: ["FTP", "SQL", "CSS", "C"],
+  answer: 2,
+  explain: "CSS ব্যবহার করে ওয়েব পেজের নকশা, রং, ফন্ট ও বিন্যাস নিয়ন্ত্রণ করা হয়।"
+},
+{
+  q: `ওয়েব পেজে ব্যবহারকারীর কাছ থেকে তথ্য নেওয়ার জন্য কোন ট্যাগ ব্যবহৃত হয়?`,
+  options: ["&lt;frame&gt;", "&lt;list&gt;", "&lt;form&gt;", "&lt;table&gt;"],
+  answer: 2,
+  explain: "&lt;form&gt; ট্যাগ ব্যবহার করে ব্যবহারকারীর কাছ থেকে তথ্য নেওয়ার ফর্ম তৈরি করা হয়।"
+},
+{
+  q: `ওয়েব পেজ প্রকাশে প্রয়োজন—<br>
+i. ডোমেইন নেম<br>
+ii. ওয়েব হোস্টিং<br>
+iii. কম্পাইলার<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "ওয়েবসাইট প্রকাশের জন্য সাধারণত ডোমেইন নেম ও ওয়েব হোস্টিং প্রয়োজন; কম্পাইলার আবশ্যক নয়।"
+},
+{
+  q: `নিচের কোনটি সার্চ ইঞ্জিন?`,
+  options: ["Firefox", "Opera", "Chrome", "Google"],
+  answer: 3,
+  explain: "Google একটি সার্চ ইঞ্জিন; Firefox, Opera ও Chrome হলো ওয়েব ব্রাউজার।"
+},
+{
+  q: `ওয়েব পেজে 'ছোট' চিহ্ন (&lt;) দেখাতে কোনটি লিখতে হয়?`,
+  options: ["&amp;nbsp;", "&amp;gt;", "&amp;lt;", "&amp;amp;"],
+  answer: 2,
+  explain: "&amp;lt; হলো HTML character entity, যা ছোট চিহ্ন (&lt;) প্রদর্শন করে।"
+},
+{
+  q: `HTML এ অতিরিক্ত ফাঁকা স্থান (Non-breaking space) দিতে কোনটি ব্যবহৃত হয়?`,
+  options: ["&amp;space;", "&amp;nbsp;", "&amp;sp;", "&amp;tab;"],
+  answer: 1,
+  explain: "&amp;nbsp; ব্যবহার করে Non-breaking space বা অতিরিক্ত ফাঁকা স্থান দেওয়া হয়।"
+}
+
+],
+
+  "তথ্য ও যোগাযোগ প্রযুক্তি|প্রোগ্রামিং ভাষা": [
+
+{
+  q: `সি-ভাষায় উপাত্ত গ্রহণের কমান্ড কোনটি? (Combined . 2026)`,
+  options: ["main()", "printf()", "scanf()", "getch()"],
+  answer: 2,
+  explain: "scanf() ফাংশনের মাধ্যমে সি ভাষায় ব্যবহারকারীর কাছ থেকে উপাত্ত গ্রহণ করা হয়।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Combined . 2026)<br>
+for (C = 15; C &lt;= 25; C = C + 2)<br>
+{<br>
+printf("Apple");<br>
+if (C == 21)<br>
+break;<br>
+}<br>
+Apple লেখাটি কতবার প্রদর্শিত হবে?`,
+  options: ["2", "3", "4", "5"],
+  answer: 2,
+  explain: "C-এর মান 15, 17, 19 ও 21 হলে printf() চলে। 21-এ break হওয়ায় মোট 4 বার Apple প্রদর্শিত হয়।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Combined . 2026)<br>
+for (C = 15; C &lt;= 25; C = C + 2)<br>
+{<br>
+printf("Apple");<br>
+if (C == 21)<br>
+break;<br>
+}<br>
+if শর্তটি বাদ দিলে Apple লেখাটি কতবার প্রদর্শিত হবে?`,
+  options: ["4", "5", "6", "7"],
+  answer: 2,
+  explain: "C-এর মান 15, 17, 19, 21, 23 ও 25 হয়। তাই Apple মোট 6 বার প্রদর্শিত হবে।"
+},
+{
+  q: `একটি প্রোগ্রামে int a[5] = {10, 20, 30, 40, 50}; থাকলে—<br>
+i. a[0] এর মান 10<br>
+ii. a[2] এর মান 30<br>
+iii. a[5] এর মান 50<br>
+নিচের কোনটি সঠিক? (Combined . 2026)`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: "অ্যারের ইনডেক্স 0 থেকে শুরু হয়। তাই a[0]=10 এবং a[2]=30। a[5] অ্যারের সীমার বাইরে।"
+},
+{
+  q: `সি-প্রোগ্রামের ক্ষেত্রে লজিক্যাল অপারেটর কোনটি? (Combined . 2026)`,
+  options: ["&&", "&lt;=", "!=", "=="],
+  answer: 0,
+  explain: "&& হলো Logical AND অপারেটর। অন্যগুলো রিলেশনাল অপারেটর।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Barisal . 2025)<br>
+#include &lt;stdio.h&gt;<br>
+int main() {<br>
+int a, b;<br>
+b = 125;<br>
+a = b % 25;<br>
+printf("%d", a);<br>
+return 0;<br>
+}<br>
+প্রোগ্রামটির আউটপুট কত?`,
+  options: ["0", "5", "25", "30"],
+  answer: 0,
+  explain: "125 কে 25 দিয়ে ভাগ করলে ভাগশেষ 0 হয়। তাই আউটপুট 0।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Barisal . 2025)<br>
+#include &lt;stdio.h&gt;<br>
+main()<br>
+int a, b;<br>
+b = 125;<br>
+a = b % 25;<br>
+printf("%d", a);<br>
+উদ্দীপকে ব্যবহৃত প্রোগ্রামিং ভাষাটি হচ্ছে—<br>
+i. general purpose language<br>
+ii. mid-level language<br>
+iii. case sensitive language<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "সি একটি general purpose, mid-level এবং case-sensitive প্রোগ্রামিং ভাষা।"
+},
+{
+  q: `নিচের কোনটি উচ্চতর ভাষায় লিখিত প্রোগ্রামকে মেশিন ভাষায় রূপান্তর করে? (Barisal . 2025)`,
+  options: ["কম্পাইলার", "এডিটর", "অ্যাসেম্বলার", "ডিবাগার"],
+  answer: 0,
+  explain: "কম্পাইলার উচ্চতর ভাষায় লেখা প্রোগ্রামকে মেশিন ভাষায় রূপান্তর করে।"
+},
+{
+  q: `ফরম্যাট স্পেসিফায়ার হলো— (Barisal . 2025)<br>
+i. %d<br>
+ii. %if<br>
+iii. %c<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "%d পূর্ণসংখ্যা এবং %c ক্যারেক্টারের ফরম্যাট স্পেসিফায়ার। %if সঠিক ফরম্যাট স্পেসিফায়ার নয়।"
+},
+{
+  q: `x = 10 এবং y = 20 হলে z = (x &gt; y)? x : y কন্ডিশনাল এক্সপ্রেশনের ফলাফল কোনটি? (Dhaka . 2025)`,
+  options: ["10", "20", "30", "50"],
+  answer: 1,
+  explain: "x > y শর্তটি মিথ্যা। তাই কন্ডিশনাল অপারেটর y-এর মান 20 প্রদান করে।"
+},
+{
+  q: `ক্যারেক্টার ইনপুট দেয়া যায় কোনটি দিয়ে? (Dhaka . 2025)`,
+  options: ["%c", "%f", "%lf", "%d"],
+  answer: 0,
+  explain: "%c ফরম্যাট স্পেসিফায়ার দিয়ে ক্যারেক্টার ইনপুট নেওয়া হয়।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Dhaka . 2025)<br>
+for (i=3; i &lt;= 15; i=i+2)<br>
+{<br>
+if (i==7 || i &gt;12)<br>
+continue;<br>
+printf("ICT");<br>
+}<br>
+প্রোগ্রামটিতে 'ICT' কতবার প্রদর্শিত হবে?`,
+  options: ["৩", "৪", "৫", "৬"],
+  answer: 1,
+  explain: "i-এর মান 3, 5, 7, 9, 11, 13 ও 15 হয়। 7, 13 ও 15-এ continue কার্যকর হয়। তাই ICT 4 বার প্রদর্শিত হয়।"
+},
+{
+  q: `নিচের উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Dhaka . 2025)<br>
+void main ()<br>
+{<br>
+int i = 15, j;<br>
+j = j++;<br>
+printf("%d %d", i, j);<br>
+}<br>
+উদ্দীপকের প্রোগ্রামটি রান করলে i ও j এর মান কত হবে?`,
+  options: ["15 15", "15 16", "নির্দিষ্ট ফলাফল নেই", "16 17"],
+  answer: 2,
+  explain: "j-কে আগে কোনো মান দেওয়া হয়নি। অনির্ধারিত j-এর ওপর j++ প্রয়োগ করায় প্রোগ্রামটির ফলাফল নির্দিষ্ট নয়।"
+},
+{
+  q: `অ্যাসেম্বলি ভাষায় নেমোনিক কোড কোনটি? (Dhaka . 2025)`,
+  options: ["main", "DIV", "return", "Int"],
+  answer: 1,
+  explain: "DIV হলো অ্যাসেম্বলি ভাষার একটি মেমোনিক নির্দেশ, যা ভাগ করার কাজে ব্যবহৃত হয়।"
+},
+{
+  q: `প্রশ্ন: উদ্দীপকের আলোকে প্রশ্নের উত্তর দাও। (Comilla . 2025)<br>
+#include &lt;stdio.h&gt;<br>
+void main() {<br>
+int i, n = 10;<br>
+for (i = 1; i &lt;= n; i = i + 3) {<br>
+if (i == 4) continue;<br>
+printf("\\nGood");<br>
+}<br>
+}<br>
+উদ্দীপকের কোডটির আউটপুটে Good লেখাটি কতবার প্রদর্শিত হবে?`,
+  options: ["2", "3", "4", "10"],
+  answer: 1,
+  explain: "i-এর মান 1, 4, 7 ও 10 হয়। 4-এ continue কার্যকর হওয়ায় Good মোট 3 বার প্রদর্শিত হয়।"
+},
+{
+  q: `উদ্দীপকের আলোকে প্রশ্নের উত্তর দাও। (Comilla . 2025)<br>
+#include &lt;stdio.h&gt;<br>
+void main ()<br>
+{<br>
+int i, n=10;<br>
+for (i=1; i&lt;=n; i+=3)<br>
+{<br>
+if (i==4) continue;<br>
+printf("\\nGood");<br>
+}<br>
+}<br>
+i += 3 এর পরিবর্তে i++ বসালে Good লেখাটি কতবার প্রদর্শিত হবে?`,
+  options: ["4", "5", "9", "10"],
+  answer: 3,
+  explain: "i++ হলে i-এর মান 1 থেকে 10 পর্যন্ত হয়। 4-এ continue হওয়ায় বাকি 9 বার Good প্রদর্শিত হবে।"
+},
+{
+  q: `sqrt() এর জন্য প্রয়োজনীয় হেডার ফাইল হলো— (Comilla . 2025)`,
+  options: ["&lt;stdio.h&gt;", "&lt;conio.h&gt;", "&lt;string.h&gt;", "&lt;math.h&gt;"],
+  answer: 3,
+  explain: "sqrt() ফাংশন ব্যবহারের জন্য math.h হেডার ফাইল যুক্ত করতে হয়।"
+},
+{
+  q: `double ডেটা টাইপের জন্য কয় বাইট মেমোরি প্রয়োজন? (Comilla . 2025)`,
+  options: ["2", "4", "8", "10"],
+  answer: 2,
+  explain: "সাধারণত C ভাষায় double ডেটা টাইপের জন্য 8 বাইট মেমোরি প্রয়োজন হয়।"
+},
+{
+  q: `কোনটি রিলেশনাল অপারেটর? (Comilla . 2025)`,
+  options: ["!=", "+=", "/=", "%="],
+  answer: 0,
+  explain: "!= হলো সমান নয় বোঝানোর রিলেশনাল অপারেটর।"
+},
+{
+  q: `লাইব্রেরি ফাংশনে getch() এর হেডার ফাইল— (Dinajpur . 2025)`,
+  options: ["graphics.h", "math.h", "stdio.h", "conio.h"],
+  answer: 3,
+  explain: "প্রচলিত Turbo C পরিবেশে getch() ফাংশনের হেডার ফাইল হলো conio.h।"
+},
+{
+  q: `While লুপের শর্ত কখন পরীক্ষা করা হয়? (Dinajpur . 2025)`,
+  options: ["লুপের শুরুতে", "লুপের শেষে", "লুপের মাঝখানে", "যে কোনো সময়"],
+  answer: 0,
+  explain: "While লুপে প্রতিবার লুপের কাজ শুরু হওয়ার আগে শর্ত পরীক্ষা করা হয়।"
+},
+{
+  q: `স্ট্রাকচার্ড প্রোগ্রাম হলো— (Dinajpur . 2025)<br>
+i. বেসিক<br>
+ii. ভিজ্যুয়াল-বেসিক<br>
+iii. সি<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"],
+  answer: 3,
+  explain: "বেসিক, ভিজ্যুয়াল-বেসিক ও সি ভাষায় কাঠামোবদ্ধ প্রোগ্রাম লেখা যায়।"
+},
+{
+  q: `নিম্নগতি থেকে উচ্চ গতির সঠিক ক্রম কোনটি? (Sylhet . 2025)`,
+  options: ["ভার্চুয়াল মেমরি → রেজিস্টার → র‍্যাম", "ভার্চুয়াল মেমরি → র‍্যাম → রেজিস্টার", "রেজিস্টার → র‍্যাম → ভার্চুয়াল মেমরি", "রেজিস্টার → ভার্চুয়াল মেমরি → র‍্যাম"],
+  answer: 1,
+  explain: "গতির নিম্নক্রম থেকে উচ্চক্রম হলো ভার্চুয়াল মেমরি, র‍্যাম ও রেজিস্টার।"
+},
+{
+  q: `উচ্চ স্তরের ভাষায় লেখা কোডকে মেশিন কোডে রূপান্তর করার জন্য প্রয়োজনীয় অনুবাদক প্রোগ্রাম হলো— (Sylhet . 2025)<br>
+i. অ্যাসেম্বলার<br>
+ii. কম্পাইলার<br>
+iii. ইন্টারপ্রেটার<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 2,
+  explain: "কম্পাইলার ও ইন্টারপ্রেটার উচ্চস্তরের ভাষা অনুবাদ করে। অ্যাসেম্বলার অ্যাসেম্বলি ভাষা অনুবাদ করে।"
+},
+{
+  q: `'সি'-প্রোগ্রামিং ভাষায় ভাগশেষ নির্ণয় করার অপারেটর হল— (Sylhet . 2025)`,
+  options: ["%", "/", "&", "\\"],
+  answer: 0,
+  explain: "% অপারেটর দিয়ে ভাগশেষ নির্ণয় করা হয়।"
+},
+{
+  q: `নিচের উদ্দীপকটি লক্ষ কর এবং প্রশ্নের উত্তর দাও: (Sylhet . 2025)<br>
+#include &lt;stdio.h&gt;<br>
+main ()<br>
+{<br>
+int i, s = 0;<br>
+for (i=1; i&lt;=6; i++)<br>
+{<br>
+s = s + i;<br>
+}<br>
+printf("%d", s);<br>
+}<br>
+প্রোগ্রামটির আউটপুট কত?`,
+  options: ["10", "15", "21", "28"],
+  answer: 2,
+  explain: "s = 1+2+3+4+5+6 = 21। তাই আউটপুট 21।"
+},
+{
+  q: `নিচের উদ্দীপকটি লক্ষ কর এবং প্রশ্নের উত্তর দাও: (Sylhet . 2025)<br>
+#include &lt;stdio.h&gt;<br>
+main ()<br>
+{<br>
+int i, s = 0;<br>
+for (i=1; i&lt;=6; i++)<br>
+{<br>
+s = s + i;<br>
+}<br>
+printf("%d", s);<br>
+}<br>
+"i" এর মানের কোন কোন পরিবর্তনে আউটপুট 10 হবে?`,
+  options: ["i = 0, i = i + 1", "i = 2, i = i + 1", "i = 3, i = i + 2", "i = 4, i = i + 2"],
+  answer: 3,
+  explain: "i=4 থেকে শুরু করে 2 করে বাড়লে i-এর মান 4 ও 6 হবে। যোগফল 4+6=10।"
+},
+{
+  q: `সি প্রোগ্রামিংয়ে একটি স্ট্রিংয়ের দৈর্ঘ্য বের করার জন্য কোন ফাংশনটি ব্যবহার করা হয়? (Mymensingh . 2025)`,
+  options: ["String()", "strlen()", "strcmp()", "charlen()"],
+  answer: 1,
+  explain: "strlen() ফাংশন দিয়ে একটি স্ট্রিংয়ের দৈর্ঘ্য নির্ণয় করা হয়।"
+},
+{
+  q: `IEEE কর্তৃক কোন প্রোগ্রামিং ভাষা সর্বশ্রেষ্ঠ হিসাবে স্বীকৃতি পেয়েছে? (Mymensingh . 2025)`,
+  options: ["সি", "পাইথন", "জাভা", "ফোরট্রান"],
+  answer: 1,
+  explain: "IEEE Spectrum-এর জনপ্রিয় প্রোগ্রামিং ভাষার র‍্যাঙ্কিংয়ে পাইথন শীর্ষস্থান অর্জন করেছে।"
+},
+{
+  q: `উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Mymensingh . 2025)<br>
+main ()<br>
+{<br>
+int x = 100;<br>
+x /= 20;<br>
+printf("%d", pow(x, 2));<br>
+}<br>
+উদ্দীপকের কোডের আউটপুট কত হবে?`,
+  options: ["5", "10", "25", "100"],
+  answer: 2,
+  explain: "x-এর মান 100/20 = 5। এরপর pow(5,2) = 25। তাই প্রত্যাশিত আউটপুট 25।"
+},
+{
+  q: `উদ্দীপকটি পড় এবং প্রশ্নের উত্তর দাও: (Mymensingh . 2025)<br>
+main ()<br>
+{<br>
+int x = 100;<br>
+x /= 20;<br>
+printf("%d", pow(x, 2));<br>
+}<br>
+উদ্দীপকের কোডে আবশ্যকীয় হেডার ফাইল হলো—<br>
+i. stdio.h<br>
+ii. conio.h<br>
+iii. math.h<br>
+নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 1,
+  explain: "printf() ব্যবহারের জন্য stdio.h এবং pow() ব্যবহারের জন্য math.h প্রয়োজন।"
+},
+{
+  q: `কোনটি রিলেশনাল অপারেটর? (Chittagong . 2025)`,
+  options: ["=", "&&", "==", "!"],
+  answer: 2,
+  explain: "== হলো সমান কি না যাচাই করার রিলেশনাল অপারেটর।"
+},
+{
+  q: `পূর্ণসংখ্যার ফরম্যাট স্পেসিফায়ার কোনটি? (Chittagong . 2025)`,
+  options: ["%C", "%f", "%lf", "%d"],
+  answer: 3,
+  explain: "%d ফরম্যাট স্পেসিফায়ার পূর্ণসংখ্যার জন্য ব্যবহৃত হয়।"
+},
+{
+  q: `নিচের সিনট্যাক্সগুলো দেখ এবং প্রশ্নের উত্তর দাও: (Chittagong . 2025)<br>
+int i;<br>
+for(i=1; i ≤ 5; i++);<br>
+{<br>
+if(i=3);<br>
+{<br>
+continue;<br>
+}<br>
+print f("%d", i);<br>
+}<br>
+সিনট্যাক্সগুলোতে কয়টি ভুল রয়েছে?`,
+  options: ["২", "৩", "৪", "৬"],
+  answer: 3,
+  explain: "এখানে <= অপারেটরের ভুল বানান, for-এর পরে অতিরিক্ত সেমিকোলন, if-এ ==-এর বদলে =, if-এর পরে অতিরিক্ত সেমিকোলন, লুপের বাইরে continue এবং printf-এর ভুল বানান রয়েছে। মোট ৬টি ভুল।"
+},
+{
+  q: `নিচের সিনট্যাক্সগুলো দেখ এবং প্রশ্নের উত্তর দাও: (Chittagong . 2025)<br>
+int i;<br>
+for(i = 1; i &lt;= 5; i++)<br>
+{<br>
+if(i == 3)<br>
+{<br>
+continue;<br>
+}<br>
+printf("%d", i);<br>
+}<br>
+প্রোগ্রামটি সি ভাষায় সঠিকভাবে লেখা হলে এর আউটপুট কী হবে?`,
+  options: ["11", "15", "1245", "12345"],
+  answer: 2,
+  explain: "i-এর মান 1 থেকে 5 পর্যন্ত চলে। 3 হলে continue হওয়ায় 3 প্রদর্শিত হয় না। তাই আউটপুট 1245।"
+},
+{
+  q: `কোনটি সার্বজনীন ভাষা? (Chittagong . 2025)`,
+  options: ["সি", "জাভা", "ওরাকল", "পাইথন"],
+  answer: 0,
+  explain: "সি ভাষাকে সাধারণভাবে একটি সার্বজনীন বা General Purpose প্রোগ্রামিং ভাষা বলা হয়।"
+},
+{
+  q: `C ভাষায় F = POW(5, (7 MOD 3)) + (6/3) * 2 + 5 হলে F এর সরলীকৃত মান কত? (Rajshahi . 2025)`,
+  options: ["14", "31", "34", "40"],
+  answer: 0,
+  explain: "7 MOD 3 = 1 এবং POW(5,1) = 5। তাই F = 5 + 2×2 + 5 = 14।"
+},
+{
+  q: `'C' ভাষায় লজিক্যাল অপারেটর কোনটি? (Rajshahi . 2025)`,
+  options: ["&", "!", "=", ">"],
+  answer: 1,
+  explain: "! হলো Logical NOT অপারেটর।"
+},
+{
+  q: `নিচের উদ্দীপকটি লক্ষ কর এবং প্রশ্নের উত্তর দাও: (Rajshahi . 2025)<br>
+#include &lt;stdio.h&gt;<br>
+main() {<br>
+int C, S = 1;<br>
+for (C = 2; C &lt;= 10; C += 3) {<br>
+S = S + C;<br>
+}<br>
+printf("%d", S);<br>
+}<br>
+প্রোগ্রামটি রান করালে আউটপুট কত হবে?`,
+  options: ["15", "16", "18", "19"],
+  answer: 1,
+  explain: "C-এর মান 2, 5 ও 8। তাই S = 1+2+5+8 = 16।"
+},
+{
+  q: `নিচের উদ্দীপকটি লক্ষ কর এবং প্রশ্নের উত্তর দাও: (Rajshahi . 2025)<br>
+#include &lt;stdio.h&gt;<br>
+main() {<br>
+int C, S = 1;<br>
+for (C = 2; C &lt;= 10; C += 3) {<br>
+S = S + C;<br>
+}<br>
+printf("%d", S);<br>
+}<br>
+প্রোগ্রামটির আউটপুট 127 পেতে হলে কী পরিবর্তন করতে হবে?`,
+  options: ["C = 1, S = S + C * C;", "C = 2, S = S + C * C;", "C = 3, S = S + C * C;", "C = 4, S = S + C * C;"],
+  answer: 2,
+  explain: "C=3 থেকে 3 করে বাড়ালে C-এর মান 3, 6 ও 9 হয়। S = 1+9+36+81 = 127।"
+},
+{
+  q: `নতুন লাইনসহ শুরুতে আউটপুট প্রদর্শনের জন্য নিচের কোন escape sequence টি ব্যবহৃত হয়? (Rajshahi . 2025)`,
+  options: ["//n", "\\n", "/n", "\\n"],
+  answer: 1,
+  explain: `\\n হলো Newline escape sequence, যা আউটপুটে নতুন লাইন তৈরি করে।`
+},
+{
+  q: `নিচের কোনটি Volatile মেমোরি? (Jessore . 2025)`,
+  options: ["হার্ড ডিস্ক", "রম", "র‍্যাম", "ডিভিডি"],
+  answer: 2,
+  explain: `RAM হলো Volatile Memory; বিদ্যুৎ সংযোগ বন্ধ হলে এতে সংরক্ষিত ডেটা মুছে যায়।`
+},
+{
+  q: `নিচের কোনগুলো সঠিক Keyword? (Jessore . 2025)\ni. scan<br>ii. double<br>iii. float<br>নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 2,
+  explain: `double ও float সি ভাষার সংরক্ষিত Keyword। scan কোনো C Keyword নয়।`
+},
+{
+  q: `নিচের কোডটি লক্ষ্য কর:<br>int k;<br>for (k = 7; k < 49; k = k + 7)<br>printf("Exam\\n");<br>প্রোগ্রামটি রান করলে "Exam" লেখাটি কতবার প্রদর্শিত হবে? (Jessore . 2025)`,
+  options: ["6", "7", "25", "49"],
+  answer: 0,
+  explain: `k-এর মান হবে 7, 14, 21, 28, 35 ও 42। তাই মোট ৬ বার প্রদর্শিত হবে।`
+},
+{
+  q: `আগের কোডে printf("Exam\\n") স্টেটমেন্টের পূর্বে if (k == 35) break; ব্যবহার করা হলে "Exam" লেখাটি কতবার প্রদর্শিত হবে? (Jessore . 2025)`,
+  options: ["2", "4", "6", "7"],
+  answer: 1,
+  explain: `k-এর মান 7, 14, 21 ও 28 হলে Exam প্রদর্শিত হবে। k = 35 হলে break কার্যকর হবে। তাই ৪ বার।`
+},
+{
+  q: `সি প্রোগ্রামে চলকের নাম হিসেবে কোনগুলো গ্রহণযোগ্য নয়? (কুমিল্লা ভিক্টোরিয়া সরকারি কলেজ . 2024)<br>i. ict<br>ii. test exam<br>iii. Omarks<br>নিচের কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 0,
+  explain: `ict ও Omarks বৈধ চলকের নাম। কিন্তু চলকের নামে ফাঁকা স্থান ব্যবহার করা যায় না, তাই test exam অবৈধ।`
+},
+{
+  q: `নিচের সি প্রোগ্রামটির আউটপুট কী?<br>int x = 1;<br>while (x <= 2) {<br>printf("%d", x);<br>x = x + 1;<br>}<br>(কুমিল্লা ভিক্টোরিয়া সরকারি কলেজ . 2024)`,
+  options: ["1", "1 2", "12", "2"],
+  answer: 2,
+  explain: `লুপে প্রথমে 1 এবং পরে 2 প্রিন্ট হয়। printf-এর মধ্যে কোনো ফাঁকা স্থান নেই, তাই আউটপুট 12।`
+},
+{
+  q: `আগের প্রোগ্রামে do-while loop ব্যবহার করে condition-এ x < 1 ব্যবহার করলে আউটপুট কী হবে? (কুমিল্লা ভিক্টোরিয়া সরকারি কলেজ . 2024)`,
+  options: ["0", "1", "2", "-1"],
+  answer: 1,
+  explain: `do-while লুপে শর্ত পরীক্ষা করার আগে একবার লুপের বডি চলে। তাই শুরুতে x = 1 প্রিন্ট হবে।`
+},
+{
+  q: `ডেটাটাইপ int-এর মেমোরি সাইজ কত বিট? (কুমিল্লা ভিক্টোরিয়া সরকারি কলেজ . 2024)`,
+  options: ["32", "4", "8", "16"],
+  answer: 0,
+  explain: `সাধারণ 32-bit ও 64-bit আধুনিক সিস্টেমে int-এর সাইজ 4 বাইট বা 32 বিট।`
+},
+{
+  q: `সি প্রোগ্রামের ভাষায় long int টাইপ ডেটার জন্য স্মৃতিতে সাধারণত কত বাইট জায়গা লাগে? (নটরডেম কলেজ . 2024)`,
+  options: ["2", "4", "6", "8"],
+  answer: 1,
+  explain: `প্রচলিত 32-bit সিস্টেমে long int-এর সাইজ 4 বাইট। তবে সিস্টেমভেদে এর সাইজ ভিন্ন হতে পারে।`
+},
+{
+  q: `নিচের কোড অনুযায়ী y চলকের সর্বশেষ মান কত?<br>x = 25;<br>y = x * 2;<br>y = y % 3;<br>(নটরডেম কলেজ . 2024)`,
+  options: ["০", "১", "২", "৩"],
+  answer: 2,
+  explain: `y = 25 × 2 = 50। এরপর 50 % 3 = 2। তাই সর্বশেষ মান ২।`
+},
+{
+  q: `প্রোগ্রামিং ভাষায় লেখা প্রোগ্রামকে কী বলা হয়? (নটরডেম কলেজ . 2024)`,
+  options: ["গন্তব্য প্রোগ্রাম", "সোর্স প্রোগ্রাম", "ভিজ্যুয়াল প্রোগ্রাম", "অবজেক্ট প্রোগ্রাম"],
+  answer: 1,
+  explain: `প্রোগ্রামিং ভাষায় লেখা মূল প্রোগ্রামকে Source Program বা Source Code বলা হয়।`
+},
+{
+  q: `সি প্রোগ্রামের ভাষায় 16-bit int টাইপ চলকের ব্যাপ্তি কত? (নটরডেম কলেজ . 2024)`,
+  options: ["–32767 থেকে 32767", "–32768 থেকে 32767", "–32768 থেকে 32768", "–32767 থেকে 32769"],
+  answer: 1,
+  explain: `16-bit signed int-এর ব্যাপ্তি হলো –32768 থেকে 32767।`
+},
+{
+  q: `নিচের কোনটি সঠিক চলক? (নটরডেম কলেজ . 2024)`,
+  options: ["1test", "test 1", "test @a", "test_1"],
+  answer: 3,
+  explain: `চলকের নাম সংখ্যা দিয়ে শুরু হতে পারে না এবং ফাঁকা স্থান বা @ ব্যবহার করা যায় না। test_1 সঠিক।`
+},
+{
+  q: `নিচের স্টেটমেন্টটির ফলাফল কোনটি?<br>for(i = 1; i <= 10; i += 4)<br>printf("%d\\t", i);<br>(নটরডেম কলেজ . 2024)`,
+  options: ["১ ৩ ৭", "১ ৫ ৭", "১ ৫ ৯", "৯ ৫ ১"],
+  answer: 2,
+  explain: `i-এর মান হবে 1, 5 ও 9। এরপর i = 13 হলে শর্ত মিথ্যা হবে।`
+},
+{
+  q: `নিচের কোডে Hello লেখাটি কতবার প্রদর্শিত হবে?<br>for(i = 1; i <= 12; i = i + 2) {<br>printf("Hello");<br>if(i == 5) break;<br>}<br>(ঢাকা রেসিডেনসিয়াল মডেল কলেজ . 2024)`,
+  options: ["১", "২", "৩", "৫"],
+  answer: 2,
+  explain: `i-এর মান 1, 3 ও 5 হলে Hello প্রিন্ট হয়। i = 5 হলে break কার্যকর হয়। তাই ৩ বার।`
+},
+{
+  q: `আগের কোড থেকে if শর্তটি বাদ দিলে Hello লেখাটি কতবার প্রদর্শিত হবে? (ঢাকা রেসিডেনসিয়াল মডেল কলেজ . 2024)`,
+  options: ["২", "৩", "৫", "৬"],
+  answer: 3,
+  explain: `i-এর মান হবে 1, 3, 5, 7, 9 ও 11। তাই Hello মোট ৬ বার প্রদর্শিত হবে।`
+},
+{
+  q: `কখন do-while লুপে condition পরীক্ষা করা হয়? (ঢাকা রেসিডেনসিয়াল মডেল কলেজ . 2024)`,
+  options: ["লুপের শেষে", "লুপের শুরুতে", "লুপের মাঝখানে", "যেকোনো সময়"],
+  answer: 0,
+  explain: `do-while লুপে লুপের বডি একবার সম্পন্ন হওয়ার পর শেষে condition পরীক্ষা করা হয়।`
+},
+{
+  q: `নিচের কোনটি সঠিক চলক? (ঢাকা রেসিডেনসিয়াল মডেল কলেজ . 2024)`,
+  options: ["1 temp", "temp1", "temp@", "Temp_1"],
+  answer: 3,
+  explain: `Temp_1 বৈধ চলকের নাম। temp1-ও বৈধ, তাই প্রশ্নে দুটি সঠিক উত্তর রয়েছে।`
+},
+{
+  q: `%f কাজ করে কোন ধরনের ডেটার জন্য? (ঢাকা রেসিডেনসিয়াল মডেল কলেজ . 2024)<br>i. integer<br>ii. floating point<br>iii. real<br>কোনটি সঠিক?`,
+  options: ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"],
+  answer: 2,
+  explain: `%f floating-point বা real ধরনের মানের জন্য ব্যবহৃত হয়; integer-এর জন্য নয়।`
+},
+{
+  q: `Assembly ভাষায় লিখিত প্রোগ্রামকে কী বলে? (আদমজী ক্যান্টনমেন্ট কলেজ . 2024)`,
+  options: ["Assembler code", "Machine code", "Source code", "Object code"],
+  answer: 2,
+  explain: `Assembly ভাষায় লেখা প্রোগ্রামকে Source Code বলা হয়।`
+},
+{
+  q: `সমীকরণটি অনুসরণ করে R-এর মান নির্ণয় কর:<br>R = (N % 3) % (N % 2)<br>N = 100 হলে R-এর মান কত? (আদমজী ক্যান্টনমেন্ট কলেজ . 2024)`,
+  options: ["১", "০", "অসীম", "লজিক্যাল ত্রুটি"],
+  answer: 3,
+  explain: `100 % 3 = 1 এবং 100 % 2 = 0। ফলে 1 % 0 হয়, যা সি ভাষায় অবৈধ এবং division by zero-এর সমস্যা সৃষ্টি করে।`
+},
+{
+  q: `নিচের সি প্রোগ্রামটির আউটপুট কত? (আদমজী ক্যান্টনমেন্ট কলেজ . 2024)<br>int a, b;<br>b = 50;<br>a = b % 25;<br>printf("%d", a);`,
+  options: ["0", "2", "25", "50"],
+  answer: 0,
+  explain: `50 কে 25 দিয়ে ভাগ করলে ভাগশেষ 0 থাকে। তাই আউটপুট 0।`
+},
+{
+  q: `প্রোগ্রামিং এর ক্ষেত্রে প্রসেসিং চিহ্ন হিসেবে ব্যবহৃত হয় কোনটি? (আদমজী ক্যান্টনমেন্ট কলেজ, ঢাকা . আদমজী ক্যান্টনমেন্ট . 2024)
+  <br><br>
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 560 300"
+       style="width:100%;height:auto;background:#fff;display:block;">
+
+    <g fill="none" stroke="#111" stroke-width="4">
+      <!-- A: Circle -->
+      <circle cx="100" cy="65" r="34"/>
+
+      <!-- B: Rectangle -->
+      <rect x="340" y="30" width="135" height="65"/>
+
+      <!-- C: Diamond -->
+      <path d="M100 175 L140 215 L100 255 L60 215 Z"/>
+
+      <!-- D: Parallelogram -->
+      <path d="M345 175 L510 175 L490 235 L330 235 Z"/>
+    </g>
+
+    <g fill="#111" font-family="Arial, sans-serif"
+       font-size="26">
+      <text x="42" y="75">A</text>
+      <text x="315" y="70">B</text>
+      <text x="42" y="225">C</text>
+      <text x="290" y="210">D</text>
+    </g>
+  </svg>
+  <br>
+  Q. প্রোগ্রামিং এর ক্ষেত্রে প্রসেসিং চিহ্ন হিসেবে ব্যবহৃত হয় কোনটি?`,
+  options: ["A", "B", "C", "D"],
+  answer: 1,
+  explain: "ফ্লোচার্টে আয়তক্ষেত্র (Rectangle) প্রসেসিং বা প্রক্রিয়াকরণ বোঝাতে ব্যবহৃত হয়। তাই সঠিক উত্তর B।"
+}
+
+],
 
   "বাংলা প্রথম পত্র|বাঙ্গালার নব্য লেখকদিগের প্রতি নিবেদন": [
 
