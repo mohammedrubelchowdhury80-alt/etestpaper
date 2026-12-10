@@ -43,7 +43,27 @@ header p{margin-top:7px;font-size:13px}
 .card h3{font-size:15px;color:var(--color)}
 .card p{font-size:11px;color:#777;margin-top:6px}
 .topbar{display:flex;align-items:center;gap:12px;margin-bottom:18px}
-.back{border:none;background:#087a42;color:white;padding:10px 15px;border-radius:8px;font-size:14px}
+.back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  background: #3C0008;
+  color: #ffffff;
+  padding: 7px 13px;
+  border-radius: 6px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 3px 7px rgba(60, 0, 8, 0.25);
+  transition: 0.2s ease;
+}
+
+.back .back-icon {
+  font-size: 15px;
+  color: #ffffff;
+}
 .page-title{font-size:19px;color:#087a42}
 .item{background:white;padding:17px;margin-bottom:12px;border-radius:11px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 2px 8px #0000000c;cursor:pointer;border-left:5px solid var(--color)}
 .item h3{color:var(--color);font-size:16px}
@@ -1191,9 +1211,10 @@ body.admin-copy-enabled * {
 <div id="profilePage" class="hidden">
 
   <div class="topbar">
-    <button class="back" onclick="closeStudentProfile()">
-      ← ফিরে যান
-    </button>
+<button class="back" onclick="closeStudentProfile()">
+  <span class="back-icon">◀</span>
+  <span>Back</span>
+</button>
     <h2 class="page-title">আমার প্রোফাইল</h2>
   </div>
 
@@ -1265,7 +1286,7 @@ body.admin-copy-enabled * {
 <div id="adminPage" class="hidden">
 
   <div class="topbar">
-    <button class="back" onclick="goHome()">← ফিরে যান</button>
+    <button class="back" onclick="goHome()">◀ Back</button>
     <h2 class="page-title">Admin Panel</h2>
   </div>
 
@@ -1322,7 +1343,7 @@ body.admin-copy-enabled * {
 <!-- ADMIN PANEL END -->
 <div id="subjectsPage" class="hidden">
 <div class="topbar">
-<button class="back" onclick="goHome()">← ফিরে যান</button>
+<button class="back" onclick="goHome()">◀ Back</button>
 <h2 class="page-title" id="subjectHeading"></h2>
 </div>
 <div class="common-heading">📚 আবশ্যিক বিষয় — সবার জন্য</div>
@@ -1335,7 +1356,7 @@ body.admin-copy-enabled * {
 
 <div id="booksPage" class="hidden">
 <div class="topbar">
-<button class="back" onclick="goSubjects()">← ফিরে যান</button>
+<button class="back" onclick="goSubjects()">◀ Back</button>
 <h2 class="page-title" id="bookHeading"></h2>
 </div>
 <h3 class="section-title">বই নির্বাচন করুন</h3>
@@ -1344,7 +1365,7 @@ body.admin-copy-enabled * {
 
 <div id="chapterPage" class="hidden">
 <div class="topbar">
-<button class="back" onclick="goBooks()">← ফিরে যান</button>
+<button class="back" onclick="goBooks()">◀ Back</button>
 <h2 class="page-title" id="chapterBookHeading"></h2>
 </div>
 <h3 class="section-title">অধ্যায় নির্বাচন করুন</h3>
@@ -1354,7 +1375,7 @@ body.admin-copy-enabled * {
 
 <div id="detailsPage" class="hidden">
 <div class="topbar">
-<button class="back" onclick="goChapters()">← ফিরে যান</button>
+<button class="back" onclick="goChapters()">◀ Back</button>
 <h2 class="page-title">অধ্যায়ের প্রস্তুতি</h2>
 </div>
 <div class="chapter-heading">
@@ -1385,7 +1406,7 @@ body.admin-copy-enabled * {
 
 <div id="practicePage" class="hidden">
 <div class="topbar">
-<button class="back" onclick="goDetails()">← ফিরে যান</button>
+<button class="back" onclick="goDetails()">◀ Back</button>
 <h2 class="page-title">অনুশীলন মোড</h2>
 </div>
 <div class="chapter-heading"><h2 id="practiceHeading"></h2></div>
@@ -1394,7 +1415,7 @@ body.admin-copy-enabled * {
 
 <div id="testPage" class="hidden">
 <div class="topbar">
-<button class="back" onclick="goDetails()">← ফিরে যান</button>
+<button class="back" onclick="goDetails()">◀ Back</button>
 <h2 class="page-title">পরীক্ষা মোড</h2>
 </div>
 <div class="chapter-heading"><h2 id="testHeading"></h2></div>
@@ -1405,7 +1426,7 @@ body.admin-copy-enabled * {
 
 <div id="resultPage" class="hidden">
 <div class="topbar">
-<button class="back" onclick="goDetails()">← ফিরে যান</button>
+<button class="back" onclick="goDetails()">◀ Back</button>
 <h2 class="page-title">পরীক্ষার ফলাফল</h2>
 </div>
 <div id="resultContent"></div>
@@ -1414,7 +1435,7 @@ body.admin-copy-enabled * {
 
 <div id="cqPage" class="hidden">
 <div class="topbar">
-<button class="back" onclick="goDetails()">← ফিরে যান</button>
+<button class="back" onclick="goDetails()">◀ Back</button>
 <h2 class="page-title">সৃজনশীল প্রশ্ন</h2>
 </div>
 
@@ -1442,7 +1463,7 @@ body.admin-copy-enabled * {
 <div id="knowledgePage" class="hidden">
 
   <div class="topbar">
-    <button class="back" onclick="appGoBack('cqPage')">← ফিরে যান</button>
+    <button class="back" onclick="appGoBack('cqPage')">◀ Back</button>
     <h2 class="page-title">জ্ঞানমূলক প্রশ্ন</h2>
   </div>
 
@@ -1457,7 +1478,7 @@ body.admin-copy-enabled * {
 <div id="understandingPage" class="hidden">
 
   <div class="topbar">
-    <button class="back" onclick="appGoBack('cqPage')">← ফিরে যান</button>
+    <button class="back" onclick="appGoBack('cqPage')">◀ Back</button>
     <h2 class="page-title">অনুধাবনমূলক প্রশ্ন</h2>
   </div>
 
@@ -1471,7 +1492,7 @@ body.admin-copy-enabled * {
 <div id="creativePage" class="hidden">
 
   <div class="topbar">
-  <button class="back" onclick="appGoBack('cqPage')">← ফিরে যান</button>
+  <button class="back" onclick="appGoBack('cqPage')">◀ Back</button>
   <h2 class="page-title">সৃজনশীল প্রশ্ন</h2>
   </div>
 
@@ -1486,7 +1507,7 @@ body.admin-copy-enabled * {
 <div id="banglaAnswersPage" class="hidden">
 
   <div class="topbar">
-    <button class="back" onclick="goChapters()">← ফিরে যান</button>
+    <button class="back" onclick="goChapters()">◀ Back</button>
     <h2 class="page-title">প্রশ্ন ও উত্তর</h2>
   </div>
 
@@ -64962,7 +64983,7 @@ if(selectedBook==="বাংলা দ্বিতীয় পত্র"){
 const questions=banglaQuestionBank[name] || [];
 
 document.getElementById("banglaAnswersHeading").innerText=name;
-
+document.querySelector("#banglaAnswersPage .chapter-heading").style.background = "#40050E";
 let html="";
 
 if(questions.length===0){
@@ -64997,6 +65018,91 @@ return;
 
 document.getElementById("detailChapterNumber").innerText="অধ্যায় "+(index+1);
 document.getElementById("detailHeading").innerText=name;
+
+const bookColors = {
+  "তথ্য ও যোগাযোগ প্রযুক্তি": "#03045E",
+
+  "বাংলা প্রথম পত্র": "#8b0000",
+  "বাংলা দ্বিতীয় পত্র": "#7B1FA2",
+
+  "English 1st Paper": "#1565C0",
+  "English 2nd Paper": "#008577",
+
+  "পৌরনীতি ও সুশাসন ১ম পত্র": "#AD1457",
+  "পৌরনীতি ও সুশাসন ২য় পত্র": "#6A1B9A",
+
+  "অর্থনীতি প্রথম পত্র": "#2E5B1E",
+  "অর্থনীতি দ্বিতীয় পত্র": "#25301F",
+
+  "ইতিহাস প্রথম পত্র": "#2E1114",
+  "ইতিহাস দ্বিতীয় পত্র": "#33291B",
+
+  "ইসলামের ইতিহাস প্রথম পত্র": "#2E7D32",
+  "ইসলামের ইতিহাস দ্বিতীয় পত্র": "#558B2F",
+
+  "ভূগোল প্রথম পত্র": "#123524",
+  "ভূগোল দ্বিতীয় পত্র": "#0b3d2e",
+
+  "যুক্তিবিদ্যা প্রথম পত্র": "#4527A0",
+  "যুক্তিবিদ্যা দ্বিতীয় পত্র": "#3949AB",
+
+  "সমাজবিজ্ঞান প্রথম পত্র": "#C2185B",
+  "সমাজবিজ্ঞান দ্বিতীয় পত্র": "#8E24AA",
+
+  "সমাজকর্ম প্রথম পত্র": "#EF6C00",
+  "সমাজকর্ম দ্বিতীয় পত্র": "#F4511E",
+
+  "ইসলাম শিক্ষা প্রথম পত্র": "#1B5E20",
+  "ইসলাম শিক্ষা দ্বিতীয় পত্র": "#33691E",
+
+  "মনোবিজ্ঞান প্রথম পত্র": "#2A1A2E",
+  "মনোবিজ্ঞান দ্বিতীয় পত্র": "#0F1724",
+
+  "গার্হস্থ্য বিজ্ঞান প্রথম পত্র": "#AD1457",
+  "গার্হস্থ্য বিজ্ঞান দ্বিতীয় পত্র": "#D81B60",
+
+  "পরিসংখ্যান প্রথম পত্র": "#283593",
+  "পরিসংখ্যান দ্বিতীয় পত্র": "#303F9F",
+
+  "কৃষি শিক্ষা প্রথম পত্র": "#388E3C",
+  "কৃষি শিক্ষা দ্বিতীয় পত্র": "#daa520",
+
+  "পদার্থবিজ্ঞান ১ম পত্র": "#14251F",
+  "পদার্থবিজ্ঞান ২য় পত্র": "#1B2A36",
+
+  "রসায়ন ১ম পত্র": "#512DA8",
+  "রসায়ন ২য় পত্র": "#673AB7",
+
+  "জীববিজ্ঞান ১ম পত্র": "#2E7D32",
+  "জীববিজ্ঞান ২য় পত্র": "#43A047",
+
+  "উচ্চতর গণিত ১ম পত্র": "#0021f3",
+  "উচ্চতর গণিত ২য় পত্র": "#0006b1",
+
+  "হিসাববিজ্ঞান ১ম পত্র": "#6A1B9A",
+  "হিসাববিজ্ঞান ২য় পত্র": "#8E24AA",
+
+  "ব্যবসায় সংগঠন ও ব্যবস্থাপনা ১ম পত্র": "#BF360C",
+  "ব্যবসায় সংগঠন ও ব্যবস্থাপনা ২য় পত্র": "#E65100",
+
+  "ফিন্যান্স, ব্যাংকিং ও বিমা ১ম পত্র": "#735bff",
+  "ফিন্যান্স, ব্যাংকিং ও বিমা ২য় পত্র": "#4a1f57",
+
+  "উৎপাদন ব্যবস্থাপনা ও বিপণন ১ম পত্র": "#12071F",
+  "উৎপাদন ব্যবস্থাপনা ও বিপণন ২য় পত্র": "#1B1B2F"
+};
+
+document.querySelectorAll(
+  "#detailsPage .chapter-heading, " +
+  "#practicePage .chapter-heading, " +
+  "#testPage .chapter-heading, " +
+  "#cqPage .chapter-heading, " +
+  "#knowledgePage .chapter-heading, " +
+  "#understandingPage .chapter-heading, " +
+  "#creativePage .chapter-heading"
+).forEach(heading => {
+  heading.style.background = bookColors[selectedBook] || "#008577";
+});
 
 const loader=document.getElementById("appLoading");
 const progress=document.querySelector(".loader-progress");
@@ -87698,7 +87804,10 @@ openChapter = function(index, name) {
     const questions = englishQuestionBank[key] || [];
 
     document.getElementById("banglaAnswersHeading").innerText = name;
-
+    document.querySelector("#banglaAnswersPage .chapter-heading").style.background =
+  selectedBook === "English 1st Paper" ? "#2B055A" :
+  selectedBook === "English 2nd Paper" ? "#4C0860" :
+  "#087a42";
     let html = "";
 
     if (questions.length === 0) {
