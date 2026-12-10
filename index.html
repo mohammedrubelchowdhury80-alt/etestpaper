@@ -87882,7 +87882,14 @@ doc
   const auth = getAuth(app);
   const db = getFirestore(app);
   const provider = new GoogleAuthProvider();
-
+// =================================
+// THREE ADMIN UID SYSTEM
+// =================================
+const ADMIN_UIDS = new Set([
+  "GR9ubWW5B9XTUddsXM6rPyz72xA3",
+  "xLTEICMzzFUILIdNWpGg12yh9wG3",
+  "AXbi0eZN4oP4mCTSLPVeGFmZoZ33"
+]);
   const screen = document.getElementById("authScreen");
   const form = document.getElementById("authForm");
   const title = document.getElementById("authTitle");
@@ -88025,11 +88032,11 @@ onAuthStateChanged(auth, (user) => {
     logoutBtn.textContent = "Profile";
 
     // শুধু Admin অ্যাকাউন্ট Admin Panel দেখতে পারবে
-    if (user.uid === "GR9ubWW5B9XTUddsXM6rPyz72xA3") {
-      adminAccess.style.display = "block";
-    } else {
-      adminAccess.style.display = "none";
-    }
+    if (ADMIN_UIDS.has(user.uid)) {
+  adminAccess.style.display = "block";
+} else {
+  adminAccess.style.display = "none";
+  }
 
   } else {
     screen.style.display = "flex";
@@ -88089,8 +88096,10 @@ window.closeStudentProfile = function() {
 
   const user = auth.currentUser;
 
-  if (user && user.uid === "GR9ubWW5B9XTUddsXM6rPyz72xA3") {
+  if (user && ADMIN_UIDS.has(user.uid)) {
     adminAccess.style.display = "block";
+  } else {
+    adminAccess.style.display = "none";
   }
 };
 
@@ -88133,9 +88142,9 @@ document.getElementById("saveQuestionBtn")
 
     const user = auth.currentUser;
 
-    if (!user || user.uid !== "GR9ubWW5B9XTUddsXM6rPyz72xA3") {
-      alert("তোমার Admin অনুমতি নেই!");
-      return;
+if (!user || !ADMIN_UIDS.has(user.uid)) {
+  alert("তোমার Admin অনুমতি নেই!");
+  return;
   }
 
     const subjectId = document.getElementById("adminSubject").value;
@@ -88180,13 +88189,13 @@ document.getElementById("saveQuestionBtn")
       alert("প্রশ্ন সংরক্ষণ হয়নি: " + error.message);
     }
   });
-  // Admin MCQ List
+// Admin MCQ List
 window.loadAdminQuestionList = async function() {
   const area = document.getElementById("adminQuestionList");
   area.textContent = "MCQ লোড হচ্ছে...";
 
   if (!auth.currentUser ||
-      auth.currentUser.uid !== "GR9ubWW5B9XTUddsXM6rPyz72xA3") {
+      !ADMIN_UIDS.has(auth.currentUser.uid)) {
     area.textContent = "Admin অনুমতি নেই!";
     return;
   }
