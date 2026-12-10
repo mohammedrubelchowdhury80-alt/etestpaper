@@ -1098,7 +1098,19 @@ text-rendering: geometricPrecision;
 .technique-item svg {
   stroke: #FB923C !important;
 }
+/* ===== COPY PROTECTION ===== */
 
+body * {
+  -webkit-user-select: none !important;
+  user-select: none !important;
+}
+
+/* Admin Copy Permission */
+
+body.admin-copy-enabled * {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+  }
 
 </style>
 </head>
@@ -87890,6 +87902,44 @@ const ADMIN_UIDS = new Set([
   "xLTEICMzzFUILIdNWpGg12yh9wG3",
   "AXbi0eZN4oP4mCTSLPVeGFmZoZ33"
 ]);
+// =================================
+// ADMIN ONLY COPY PERMISSION
+// =================================
+
+function updateCopyPermission() {
+  const user = auth.currentUser;
+
+  if (user && ADMIN_UIDS.has(user.uid)) {
+    document.body.classList.add("admin-copy-enabled");
+  } else {
+    document.body.classList.remove("admin-copy-enabled");
+  }
+}
+
+document.addEventListener("copy", function(e) {
+  if (!ADMIN_UIDS.has(auth.currentUser?.uid)) {
+    e.preventDefault();
+  }
+});
+
+document.addEventListener("cut", function(e) {
+  if (!ADMIN_UIDS.has(auth.currentUser?.uid)) {
+    e.preventDefault();
+  }
+});
+
+document.addEventListener("contextmenu", function(e) {
+  if (!ADMIN_UIDS.has(auth.currentUser?.uid)) {
+    e.preventDefault();
+  }
+});
+
+document.addEventListener("selectstart", function(e) {
+  if (!ADMIN_UIDS.has(auth.currentUser?.uid)) {
+    e.preventDefault();
+  }
+});
+  
   const screen = document.getElementById("authScreen");
   const form = document.getElementById("authForm");
   const title = document.getElementById("authTitle");
@@ -88024,6 +88074,7 @@ document.getElementById("forgotPasswordBtn")
   const adminAccess = document.getElementById("adminAccess");
 
 onAuthStateChanged(auth, (user) => {
+updateCopyPermission();
   console.log("Firebase Auth State:", user);
 
   if (user) {
