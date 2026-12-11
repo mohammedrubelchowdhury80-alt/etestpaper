@@ -1141,7 +1141,7 @@ body.admin-copy-enabled * {
     background: #ffffff;
     border: 2px solid #25D366;
     border-radius: 10px;
-    display: flex;
+    display: none;
     flex-direction: column;
     align-items: center;
     justify-content: center;
@@ -1241,6 +1241,141 @@ body.admin-copy-enabled * {
   -webkit-text-stroke: 0.7px white;
   paint-order: stroke fill;
   }
+  
+/* ===== PROFILE PAGE DESIGN ===== */
+
+.profile-card {
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 500px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.profile-avatar-options {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin: 18px 0;
+}
+
+.profile-avatar-choice {
+  width: 105px;
+  min-height: 90px;
+  border: 2px solid #ccc;
+  border-radius: 14px;
+  background: #fff;
+  color: #222;
+  font-size: 34px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.profile-avatar-choice span {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.profile-avatar-choice.selected {
+  border: 3px solid #08752f;
+  background: #e8f8ed;
+}
+
+.profile-field {
+  text-align: left;
+  margin: 16px 0;
+}
+
+.profile-field label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: bold;
+  color: inherit;
+}
+
+.profile-input,
+.profile-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #aaa;
+  border-radius: 9px;
+  font-size: 15px;
+  background: #fff;
+  color: #222;
+  outline: none;
+}
+
+.profile-input:focus,
+.profile-textarea:focus {
+  border: 2px solid #08752f;
+}
+
+.profile-textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+.profile-save {
+  width: 100%;
+  margin-top: 12px;
+  padding: 13px;
+  border-radius: 10px;
+  background: #08752f;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#profileSaveMessage {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.profile-photo,
+.profile-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: 12px auto;
+  object-fit: cover;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-avatar {
+  font-size: 55px;
+  background: #e8f0ff;
+}
+#authBackBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 22px;
+  margin: 0;
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  z-index: 10;
+  border: 2px solid #25D366;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4C0860, #167D70);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  transition: 0.2s ease;
+}
+
+#authBackBtn:active {
+  transform: scale(0.95);
+}
 </style>
 </head>
 <body>
@@ -1255,11 +1390,27 @@ body.admin-copy-enabled * {
   </div>
 </div>
 <header>
+<button id="loginBtn" type="button"
+style="
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 7px 14px;
+  border: 3px solid #25D366;
+  border-radius: 12px;
+  background: #ffffff;
+color: #4C0860;
+font-size: 16px;
+font-weight: 900;
+-webkit-text-stroke: 0;
+letter-spacing: 0.5px;
+">
+  Login
+</button>
 <div class="logo">
   <img src="https://i.ibb.co.com/4vqxL7H/HSC-E-Test-Paper-HD.png" alt="HSC Logo">
 </div>
 <h1>HSC E-Test Paper</h1>
-
 <div class="headline">
   <div class="headline-text">
     এইচএসসি পরীক্ষার প্রস্তুতি নিন সহজে ✦ বোর্ড পরীক্ষার গুরুত্বপূর্ণ প্রশ্ন ও উত্তর ✦ সকল বিষয়ের অধ্যায়ভিত্তিক প্রস্তুতি ✦ নিয়মিত নতুন প্রশ্ন যুক্ত হচ্ছে ✦ ঘরে বসেই নিন পরীক্ষার প্রস্তুতি ✦
@@ -1316,27 +1467,100 @@ body.admin-copy-enabled * {
 <div class="grid" id="streamList"></div>
 </div>
 
+
 <!-- STUDENT PROFILE PAGE -->
 <div id="profilePage" class="hidden">
 
   <div class="topbar">
-<button class="back" onclick="closeStudentProfile()">
-  <span class="back-icon">◀</span>
-  <span>Back</span>
-</button>
+    <button class="back" onclick="closeStudentProfile()">
+      <span class="back-icon">◀</span>
+      <span>Back</span>
+    </button>
     <h2 class="page-title">আমার প্রোফাইল</h2>
   </div>
 
   <div class="option profile-card">
 
+    <h2>প্রোফাইল ছবি নির্বাচন</h2>
+
+    <div class="profile-avatar-options">
+
+      <button type="button"
+        id="profileAvatarMale"
+        class="profile-avatar-choice"
+        data-avatar="👨‍🎓">
+        👨‍🎓
+        <span>ছেলে</span>
+      </button>
+
+      <button type="button"
+        id="profileAvatarFemale"
+        class="profile-avatar-choice"
+        data-avatar="👩‍🎓">
+        👩‍🎓
+        <span>মেয়ে</span>
+      </button>
+
+    </div>
+
     <img id="profilePhoto" class="profile-photo"
-      alt="Profile Photo">
+      alt="Profile Photo" style="display:none;">
 
     <div id="profileAvatar" class="profile-avatar">
-      👤
+      👨‍🎓
     </div>
 
     <h2 id="profileName">শিক্ষার্থী</h2>
+
+    <div class="profile-field">
+      <label for="studentNameInput">শিক্ষার্থীর নাম</label>
+      <input type="text" id="studentNameInput"
+        class="profile-input"
+        placeholder="আপনার নাম লিখুন"
+        maxlength="80">
+    </div>
+
+    <div class="profile-field">
+      <label for="collegeNameInput">কলেজের নাম</label>
+      <input type="text" id="collegeNameInput"
+        class="profile-input"
+        placeholder="আপনার কলেজের নাম লিখুন"
+        maxlength="120">
+    </div>
+
+    <div class="profile-field">
+      <label for="studentAddressInput">ঠিকানা</label>
+      <textarea id="studentAddressInput"
+        class="profile-textarea"
+        placeholder="আপনার ঠিকানা লিখুন"
+        maxlength="300"></textarea>
+    </div>
+
+    <div class="profile-field">
+      <label for="academicYearInput">শিক্ষাবর্ষ</label>
+      <input type="text" id="academicYearInput"
+        class="profile-input"
+        placeholder="যেমন: ২০২৬-২০২৭"
+        maxlength="20">
+    </div>
+
+    <div class="profile-field">
+      <label for="studentDepartmentInput">বিভাগ নির্বাচন</label>
+      <select id="studentDepartmentInput"
+        class="profile-input">
+        <option value="">বিভাগ নির্বাচন করুন</option>
+        <option value="মানবিক">মানবিক</option>
+        <option value="ব্যবসায় শিক্ষা">ব্যবসায় শিক্ষা</option>
+        <option value="বিজ্ঞান">বিজ্ঞান</option>
+      </select>
+    </div>
+
+    <button type="button" id="saveStudentProfileBtn"
+      class="action profile-save">
+      তথ্য সংরক্ষণ করুন
+    </button>
+
+    <p id="profileSaveMessage"></p>
 
     <p class="profile-label">ইমেইল ঠিকানা</p>
     <p id="profileEmail" class="profile-value"></p>
@@ -65069,7 +65293,12 @@ function showPage(id, addHistory = true){
   pages.forEach(p=>{
     document.getElementById(p).classList.toggle("hidden",p!==id);
   });
+  const supportButton = document.querySelector(".whatsapp-support");
 
+  if (supportButton) {
+    supportButton.style.display =
+      id === "homePage" ? "flex" : "none";
+  }
   window.scrollTo(0,0);
 }
 
@@ -88403,6 +88632,7 @@ const firebaseConfig = {
     box-sizing: border-box;
     text-align: center;
     color: #173b29;
+    position: relative;
   }
 
   .authLogo {
@@ -88478,15 +88708,16 @@ const firebaseConfig = {
   background: #f5f5f5;
 }
 
-
-  
-
 #logoutBtn {
     position: absolute;
     top: 10px;
     right: 10px;
     z-index: 999998;
-    padding: 10px 16px;
+
+    width: 52px;
+    height: 52px;
+    box-sizing: border-box;
+    padding: 4px;
     border: 2px solid transparent;
     border-radius: 10px;
 
@@ -88497,7 +88728,11 @@ const firebaseConfig = {
     background-size: 100% 100%, 300% 300%;
 
     color: #222;
+    font-size: 10px;
     font-weight: bold;
+    line-height: 1.1;
+    text-align: center;
+
     display: none;
     cursor: pointer;
 
@@ -88508,6 +88743,15 @@ const firebaseConfig = {
       profileRainbow 4s linear infinite,
       profileGlow 2s ease-in-out infinite alternate;
 }
+
+#logoutBtn::before {
+    content: var(--profile-avatar, "👨‍🎓");
+    display: block;
+    font-size: 26px;
+    line-height: 1.1;
+    margin-bottom: 2px;
+  }
+
 
 /* বর্ডারের রঙিন অ্যানিমেশন */
 @keyframes profileRainbow {
@@ -88827,6 +89071,9 @@ const firebaseConfig = {
 
 <div id="authScreen">
   <div class="authCard">
+    <button type="button" id="authBackBtn">
+  ◀ Back
+    </button>
     <img src="https://i.ibb.co.com/4vqxL7H/HSC-E-Test-Paper-HD.png" class="authLogo" alt="HSC Logo">
 <h2 class="authHeading">HSC E-Test Paper</h2>
     <p id="authTitle">শিক্ষার্থী লগইন</p>
@@ -88889,15 +89136,19 @@ const firebaseConfig = {
     getApp,
     getApps
   } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+
 import {
   getFirestore,
-collection,
-addDoc,
-getDocs,
-updateDoc,
-deleteDoc,
-doc
+  collection,
+  addDoc,
+  getDocs,
+  updateDoc,
+  deleteDoc,
+  doc,
+  getDoc,
+  setDoc
 } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+
   // আগের Firebase App-ই ব্যবহার করা হচ্ছে
   const app = getApps().length ? getApp() : null;
 
@@ -88955,6 +89206,22 @@ document.addEventListener("selectstart", function(e) {
 });
   
   const screen = document.getElementById("authScreen");
+  const authBackBtn = document.getElementById("authBackBtn");
+
+authBackBtn?.addEventListener("click", () => {
+  screen.style.display = "none";
+
+  const supportButton = document.querySelector(".whatsapp-support");
+  if (supportButton) supportButton.style.display = "flex";
+});
+  const loginBtn = document.getElementById("loginBtn");
+
+loginBtn?.addEventListener("click", () => {
+  screen.style.display = "flex";
+
+  const supportButton = document.querySelector(".whatsapp-support");
+  if (supportButton) supportButton.style.display = "none";
+});
   const form = document.getElementById("authForm");
   const title = document.getElementById("authTitle");
   const submit = document.getElementById("authSubmit");
@@ -88969,9 +89236,14 @@ document.addEventListener("selectstart", function(e) {
 
 getRedirectResult(auth)
   .then((result) => {
-    if (result && result.user) {
+if (result && result.user) {
       console.log("Google Redirect Success:", result.user);
       message.textContent = "Google Login সফল হয়েছে।";
+
+      screen.style.display = "none";
+
+      const supportButton = document.querySelector(".whatsapp-support");
+      if (supportButton) supportButton.style.display = "flex";
     } else {
       message.textContent =
         "Firebase থেকে কোনো Google Login Result পাওয়া যায়নি।";
@@ -89052,9 +89324,14 @@ document.getElementById("forgotPasswordBtn")
     try {
       if (isRegister) {
         await createUserWithEmailAndPassword(auth, email, password);
-      } else {
+            } else {
         await signInWithEmailAndPassword(auth, email, password);
-      }
+
+        screen.style.display = "none";
+
+        const supportButton = document.querySelector(".whatsapp-support");
+        if (supportButton) supportButton.style.display = "flex";
+  }
     } catch (error) {
       message.textContent = error.code === "auth/email-already-in-use"
         ? "এই Email দিয়ে আগে অ্যাকাউন্ট তৈরি হয়েছে।"
@@ -89092,6 +89369,16 @@ updateCopyPermission();
   console.log("Firebase Auth State:", user);
 
   if (user) {
+      const supportButton = document.querySelector(".whatsapp-support");
+
+    if (supportButton) {
+      const homePage = document.getElementById("homePage");
+
+      supportButton.style.display =
+        homePage && !homePage.classList.contains("hidden")
+          ? "flex"
+          : "none";
+    }
     screen.style.display = "none";
     logoutBtn.style.display = "block";
     logoutBtn.textContent = "Profile";
@@ -89103,54 +89390,161 @@ updateCopyPermission();
   adminAccess.style.display = "none";
   }
 
-  } else {
-    screen.style.display = "flex";
+    } else {
+    screen.style.display = "none";
     logoutBtn.style.display = "none";
     adminAccess.style.display = "none";
 
     document.getElementById("profilePage").classList.add("hidden");
     document.getElementById("homePage").classList.remove("hidden");
+
+    const supportButton = document.querySelector(".whatsapp-support");
+    if (supportButton) {
+      supportButton.style.display = "flex";
+    }
   }
 });
 
 // PROFILE BUTTON SYSTEM
+
 logoutBtn.textContent = "Profile";
 
-logoutBtn.addEventListener("click", () => {
-  const user = auth.currentUser;
+let selectedProfileAvatar = "👨‍🎓";
 
-  if (!user) return;
+const profileAvatar = document.getElementById("profileAvatar");
+const profilePhoto = document.getElementById("profilePhoto");
 
-  // সব পেজ বন্ধ
-  document.querySelectorAll(".container > div:not(#logoutModal)").forEach(page => {
-  page.classList.add("hidden");
+profilePhoto.style.display = "none";
+profileAvatar.style.display = "flex";
+
+function updateProfileAvatar(avatar) {
+  selectedProfileAvatar = avatar;
+logoutBtn.style.setProperty("--profile-avatar", '"' + avatar + '"');
+  
+  profileAvatar.textContent = avatar;
+  profilePhoto.style.display = "none";
+  profileAvatar.style.display = "flex";
+
+  document.querySelectorAll(".profile-avatar-choice").forEach(btn => {
+    btn.classList.toggle(
+      "selected",
+      btn.dataset.avatar === avatar
+    );
+  });
+}
+
+// Avatar নির্বাচন
+document.getElementById("profileAvatarMale").addEventListener("click", () => {
+  updateProfileAvatar("👨‍🎓");
 });
 
-  // Profile পেজ দেখানো
+document.getElementById("profileAvatarFemale").addEventListener("click", () => {
+  updateProfileAvatar("👩‍🎓");
+});
+
+// Firestore থেকে প্রোফাইল লোড
+async function loadStudentProfile(user) {
+  try {
+    const profileRef = doc(db, "users", user.uid);
+    const profileSnap = await getDoc(profileRef);
+
+    let data = {};
+
+if (profileSnap.exists()) {
+  data = profileSnap.data();
+}
+
+document.getElementById("saveStudentProfileBtn").textContent =
+  profileSnap.exists() ? "তথ্য আপডেট করুন" : "তথ্য সংরক্ষণ করুন";
+  
+    document.getElementById("studentNameInput").value =
+      data.studentName || user.displayName || "";
+
+    document.getElementById("collegeNameInput").value =
+      data.collegeName || "";
+
+    document.getElementById("studentAddressInput").value =
+      data.address || "";
+
+    document.getElementById("academicYearInput").value =
+      data.academicYear || "";
+
+    document.getElementById("studentDepartmentInput").value =
+      data.department || "";
+
+    updateProfileAvatar(data.avatar || "👨‍🎓");
+
+    document.getElementById("profileName").textContent =
+      data.studentName || user.displayName || "শিক্ষার্থী";
+
+    document.getElementById("profileEmail").textContent =
+      user.email || "ইমেইল নেই";
+
+    document.getElementById("profileCreated").textContent =
+      user.metadata.creationTime
+        ? new Date(user.metadata.creationTime).toLocaleDateString("bn-BD")
+        : "তথ্য পাওয়া যায়নি";
+
+  } catch (error) {
+    console.error("Profile Load Error:", error);
+    document.getElementById("profileSaveMessage").textContent =
+      "প্রোফাইল তথ্য লোড করা যায়নি।";
+  }
+}
+
+// Profile পেজ খোলা
+logoutBtn.addEventListener("click", async () => {
+  const user = auth.currentUser;
+  if (!user) return;
+
+  document.querySelectorAll(".container > div:not(#logoutModal)").forEach(page => {
+    page.classList.add("hidden");
+  });
+
   document.getElementById("profilePage").classList.remove("hidden");
 
-  // Profile তথ্য দেখানো
-  document.getElementById("profileName").textContent =
-    user.displayName || "শিক্ষার্থী";
+  document.getElementById("profileSaveMessage").textContent = "";
 
-  document.getElementById("profileEmail").textContent =
-    user.email || "ইমেইল নেই";
+  await loadStudentProfile(user);
+});
 
-  document.getElementById("profileCreated").textContent =
-    user.metadata.creationTime
-      ? new Date(user.metadata.creationTime).toLocaleDateString("bn-BD")
-      : "তথ্য পাওয়া যায়নি";
+// Profile তথ্য সংরক্ষণ
+document.getElementById("saveStudentProfileBtn").addEventListener("click", async () => {
+  const user = auth.currentUser;
+  if (!user) return;
 
-  const photo = document.getElementById("profilePhoto");
-  const avatar = document.getElementById("profileAvatar");
+  const studentName = document.getElementById("studentNameInput").value.trim();
+  const collegeName = document.getElementById("collegeNameInput").value.trim();
 
-  if (user.photoURL) {
-    photo.src = user.photoURL;
-    photo.style.display = "block";
-    avatar.style.display = "none";
-  } else {
-    photo.style.display = "none";
-    avatar.style.display = "flex";
+  if (!studentName || !collegeName) {
+    document.getElementById("profileSaveMessage").textContent =
+      "শিক্ষার্থীর নাম ও কলেজের নাম লিখুন।";
+    return;
+  }
+
+  const profileData = {
+    studentName,
+    collegeName,
+    address: document.getElementById("studentAddressInput").value.trim(),
+    academicYear: document.getElementById("academicYearInput").value.trim(),
+    department: document.getElementById("studentDepartmentInput").value,
+    avatar: selectedProfileAvatar,
+    updatedAt: new Date().toISOString()
+  };
+
+  const message = document.getElementById("profileSaveMessage");
+  message.textContent = "তথ্য সংরক্ষণ হচ্ছে...";
+
+  try {
+    await setDoc(doc(db, "users", user.uid), profileData, { merge: true });
+
+    document.getElementById("profileName").textContent = studentName;
+ document.getElementById("saveStudentProfileBtn").textContent = "তথ্য আপডেট করুন";
+    message.textContent = "প্রোফাইলের তথ্য সফলভাবে সংরক্ষিত হয়েছে।";
+
+  } catch (error) {
+    console.error("Profile Save Error:", error);
+    message.textContent = "তথ্য সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।";
   }
 });
 
