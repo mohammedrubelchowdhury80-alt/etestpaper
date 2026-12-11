@@ -321,17 +321,20 @@ footer{text-align:center;color:#888;font-size:12px;padding:25px 10px}
   margin-top: 22px;
   font-size: 15px;
 }
-/* ===== APP STARTUP LOADING ===== */
+
+/* ===== PREMIUM STARTUP LOADING ===== */
 
 #startupLoading {
   position: fixed;
   inset: 0;
   z-index: 100000;
-  background: #080d1d;
+  background: #071426;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
+  padding: 20px;
+  box-sizing: border-box;
   transition: opacity .5s ease;
 }
 
@@ -340,61 +343,126 @@ footer{text-align:center;color:#888;font-size:12px;padding:25px 10px}
   pointer-events: none;
 }
 
+/* APP TITLE */
+
 .startup-title {
   color: #ffffff;
   font-size: 27px;
-  font-weight: bold;
+  font-weight: 900;
   text-align: center;
+  letter-spacing: 1px;
 }
 
 .startup-subtitle {
   color: #9bbce9;
-  font-size: 13px;
-  margin-top: 12px;
+  font-size: 12px;
+  margin-top: 10px;
+  letter-spacing: 2px;
+  text-align: center;
 }
 
-.startup-loading-text {
-  color: #ffffff;
-  font-size: 24px;
-  font-weight: bold;
-  margin-top: 55px;
+/* LOADING BAR */
+
+.startup-progress-track {
+  width: 82%;
+  max-width: 280px;
+  height: 5px;
+  margin-top: 45px;
+  background: #19334d;
+  border-radius: 20px;
+  overflow: hidden;
 }
+
+.startup-progress-fill {
+  width: 35%;
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(
+    90deg,
+    #269bff,
+    #42e5ff,
+    #269bff
+  );
+  animation: startupBarMove 1.5s ease-in-out infinite;
+}
+
+@keyframes startupBarMove {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(310%);
+  }
+}
+
+/* LOADING MESSAGE */
+
+.startup-loading-text {
+  color: #c5def5;
+  font-size: 14px;
+  margin-top: 22px;
+  text-align: center;
+  letter-spacing: .3px;
+}
+
+/* FOUR ANIMATED DOTS */
 
 .startup-dots {
   display: flex;
-  gap: 12px;
-  margin-top: 20px;
+  gap: 11px;
+  margin-top: 22px;
+  align-items: center;
 }
 
 .startup-dots span {
-  width: 12px;
-  height: 12px;
+  width: 10px;
+  height: 10px;
   background: #39c5ff;
   border-radius: 50%;
-  box-shadow: 0 0 12px #39c5ff;
-  animation: dotDance .65s infinite alternate;
+  animation: startupDotBounce .65s infinite alternate;
 }
 
 .startup-dots span:nth-child(2) {
-  animation-delay: .2s;
+  animation-delay: .15s;
 }
 
 .startup-dots span:nth-child(3) {
-  animation-delay: .4s;
+  animation-delay: .30s;
 }
 
-@keyframes dotDance {
+.startup-dots span:nth-child(4) {
+  animation-delay: .45s;
+}
+
+@keyframes startupDotBounce {
   from {
     transform: translateY(0);
-    opacity: .4;
+    opacity: .45;
   }
   to {
-    transform: translateY(-13px);
+    transform: translateY(-11px);
     opacity: 1;
   }
 }
 
-/* ===== END STARTUP LOADING ===== */
+/* APP LOGO BOX */
+
+.startup-logo-box {
+  width: 92px;
+  height: 92px;
+  margin-top: -30px;
+  transform: translateY(-20px);
+}
+
+.startup-logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* ===== END PREMIUM STARTUP LOADING ===== */
+
   
 /* ===== GLOBAL TOUCH EFFECT ===== */
 
@@ -1134,7 +1202,7 @@ body.admin-copy-enabled * {
 /* WhatsApp Support Button */
 .whatsapp-support {
     position: absolute;
-    top: 65px;
+    top: 75px;
     right: 10px;
     width: 52px;
     height: 52px;
@@ -1379,16 +1447,39 @@ body.admin-copy-enabled * {
 </style>
 </head>
 <body>
+
 <div id="startupLoading">
-  <div class="startup-title">HSC E-TEST PAPER</div>
-  <div class="startup-subtitle">SMART LEARNING EXPERIENCE</div>
-  <div class="startup-loading-text">Loading</div>
+  <div class="startup-logo-box">
+    <img
+      src="https://i.ibb.co.com/4vqxL7H/HSC-E-Test-Paper-HD.png"
+      alt="HSC E-TEST PAPER Logo"
+    >
+  </div>
+  <div class="startup-title">
+    HSC E-TEST PAPER
+  </div>
+
+  <div class="startup-subtitle">
+    SMART LEARNING EXPERIENCE
+  </div>
+
+  <div class="startup-progress-track">
+    <div class="startup-progress-fill"></div>
+  </div>
+
+  <div class="startup-loading-text">
+    Preparing your learning space...
+  </div>
+
   <div class="startup-dots">
     <span></span>
     <span></span>
     <span></span>
+    <span></span>
   </div>
+
 </div>
+
 <header>
 <button id="loginBtn" type="button"
 style="
@@ -65305,6 +65396,23 @@ function showPage(id, addHistory = true){
 
 window.addEventListener("popstate", function(){
 
+  // Login Screen খোলা থাকলে মোবাইল Back চাপলে Home-এ ফিরবে
+  const authScreen = document.getElementById("authScreen");
+
+  if (authScreen && authScreen.style.display !== "none") {
+    authScreen.style.display = "none";
+
+    showPage("homePage", false);
+
+    const supportButton = document.querySelector(".whatsapp-support");
+    if (supportButton) {
+      supportButton.style.display = "flex";
+    }
+
+    history.pushState({appPage:"homePage"}, "", location.href);
+    return;
+  }
+
   const adminPage = document.getElementById("adminPage");
 
   // Admin Panel থেকে আগের পেজে ফিরে যাবে
@@ -88616,7 +88724,7 @@ const firebaseConfig = {
     inset: 0;
     z-index: 999999;
     background: linear-gradient(135deg, #063d25, #087b43);
-    display: flex;
+    display: none;
     justify-content: center;
     align-items: center;
     padding: 18px;
