@@ -1131,7 +1131,116 @@ body.admin-copy-enabled * {
   -webkit-user-select: text !important;
   user-select: text !important;
   }
+/* WhatsApp Support Button */
+.whatsapp-support {
+    position: absolute;
+    top: 65px;
+    right: 10px;
+    width: 52px;
+    height: 52px;
+    background: #ffffff;
+    border: 2px solid #25D366;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    z-index: 999999;
+    box-shadow: 0 3px 10px #00000030;
+}
 
+.whatsapp-support svg {
+    width: 25px;
+    height: 25px;
+    fill: #25D366;
+}
+
+.whatsapp-support span {
+    color: #128C4A;
+    font-size: 9px;
+    font-weight: bold;
+    margin-top: 2px;
+  }
+  
+/* About Us Page */
+
+.info-page {
+  min-height: 55vh;
+}
+
+.info-content {
+  line-height: 1.9;
+  color: #333;
+}
+
+.info-content h2 {
+  font-size: 25px;
+  font-weight: 800;
+  color: #087a42;
+  line-height: 1.5;
+  margin-top: 20px;
+  margin-bottom: 16px;
+}
+
+.info-content h3 {
+  font-size: 19px;
+  font-weight: 800;
+  color: #087a42;
+  line-height: 1.5;
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+.info-content p {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.9;
+  margin-top: 12px;
+  margin-bottom: 16px;
+}
+
+.info-content ul {
+  padding-left: 22px;
+  margin: 8px 0 12px;
+  font-size: 14px;
+}
+
+.info-content li {
+  margin-bottom: 8px;
+  font-weight: 400;
+}
+
+.info-content a {
+  color: #087a42;
+  font-weight: bold;
+  text-decoration: none;
+  }
+/* Dark and Bold Headings */
+.info-content h2,
+.info-content h3,
+.page-title {
+  color: #171717;
+  font-weight: 800;
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  .info-content h2,
+  .info-content h3,
+  .page-title {
+    color: #f1f1f1;
+  }
+}
+/* Black Text with White Stroke */
+.info-content h2,
+.info-content h3,
+.page-title {
+  color: #000000;
+  font-weight: 800;
+  -webkit-text-stroke: 0.7px white;
+  paint-order: stroke fill;
+  }
 </style>
 </head>
 <body>
@@ -1518,9 +1627,332 @@ body.admin-copy-enabled * {
   <div id="banglaAnswersContent"></div>
 
 </div>
+<!-- About Us Page -->
+<div id="aboutPage" class="hidden info-page">
 
-<footer>HSC E-Test Paper © 2026</footer>
+  <div class="topbar">
+    <button class="back" onclick="showPage('homePage')">
+      ◀ Back
+    </button>
+    <h2 class="page-title">About Us</h2>
+  </div>
+<div class="option info-content">
 
+  <h2>🌟 Welcome to HSC E-Test Paper!</h2>
+
+  <p>
+    HSC E-Test Paper is an online educational platform
+    designed to make HSC examination preparation
+    easier, smarter, and more effective for students.
+  </p>
+
+  <h3>🎯 What We Offer</h3>
+
+  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin:15px 0;">
+
+    <div style="background:#e8f5ff;padding:14px;border-radius:14px;display:flex;align-items:center;gap:12px;">
+      <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="22" fill="#D6EEFF"/>
+        <path d="M7 17L24 9L41 17L24 25L7 17Z" fill="#1686D9"/>
+        <path d="M14 21V29C20 35 28 35 34 29V21L24 26L14 21Z" fill="#0875B9"/>
+        <path d="M40 18V29" stroke="#0875B9" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <b>Preparation for All Groups in One App</b>
+    </div>
+
+    <div style="background:#fff5d9;padding:14px;border-radius:14px;display:flex;align-items:center;gap:12px;">
+      <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="22" fill="#FFE9A8"/>
+        <path d="M12 8H31L37 14V40H12V8Z" fill="#E7A900"/>
+        <path d="M31 8V15H37" stroke="#fff" stroke-width="2"/>
+        <path d="M18 22H31M18 28H31M18 34H28" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <b>Previous 10 Years’ Board Questions and Answers</b>
+    </div>
+
+    <div style="background:#e0fff5;padding:14px;border-radius:14px;display:flex;align-items:center;gap:12px;">
+      <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="22" fill="#BDF5E2"/>
+        <path d="M10 13H17V36H10Z M21 13H28V36H21Z M32 13H39V36H32Z" fill="#08A77B"/>
+      </svg>
+      <b>Chapter and Topic-Based Preparation for 51 Subjects</b>
+    </div>
+
+    <div style="background:#f6e8ff;padding:14px;border-radius:14px;display:flex;align-items:center;gap:12px;">
+      <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="22" fill="#EBD5FF"/>
+        <rect x="12" y="9" width="24" height="31" rx="4" fill="#B34CE0"/>
+        <path d="M18 18L21 21L29 13M18 29H30M18 34H27" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <b>Chapter-Wise MCQ Tests and Results</b>
+    </div>
+
+    <div style="background:#ffe8f2;padding:14px;border-radius:14px;display:flex;align-items:center;gap:12px;">
+      <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="22" fill="#FFD1E4"/>
+        <path d="M24 7L29 17L40 19L32 27L34 39L24 33L14 39L16 27L8 19L19 17L24 7Z" fill="#E83E91"/>
+      </svg>
+      <b>Questions and Answers from Top Colleges</b>
+    </div>
+
+    <div style="background:#fff0df;padding:14px;border-radius:14px;display:flex;align-items:center;gap:12px;">
+      <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="22" fill="#FFE0B8"/>
+        <path d="M29 7C20 7 15 14 18 22C19 26 23 28 23 32H29C29 28 33 26 34 22C37 14 33 7 29 7Z" fill="#F59A32"/>
+        <path d="M23 36H29M24 40H28" stroke="#C87513" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <b>Topic and Chapter-Based Learning Techniques</b>
+    </div>
+
+  </div>
+
+  <h3>📚 Our Educational Resources</h3>
+
+  <p>Our platform provides learning resources for students from three academic groups:</p>
+
+  <ul>
+    <li>📖 Humanities</li>
+    <li>💼 Business Studies</li>
+    <li>🔬 Science</li>
+  </ul>
+
+  <h3>🚀 Our Mission</h3>
+
+  <p>
+    Our mission is to provide quality educational resources
+    and make HSC exam preparation accessible, convenient,
+    and effective for every student.
+  </p>
+
+  <h3>💬 Need Help?</h3>
+
+  <p>
+    If you have any questions or need assistance,
+    feel free to contact us through WhatsApp.
+  </p>
+
+  <p>
+    <a href="https://wa.me/8801897047623"
+       target="_blank"
+       style="display:inline-block;background:#16a765;color:white;padding:11px 20px;border-radius:9px;text-decoration:none;font-weight:bold;">
+      💬 Contact Us on WhatsApp
+    </a>
+  </p>
+ </div>
+</div>
+  
+<!-- Privacy Policy Page -->
+<div id="privacyPage" class="hidden info-page">
+
+  <div class="topbar">
+    <button class="back" onclick="showPage('homePage')">
+      ◀ Back
+    </button>
+    <h2 class="page-title">Privacy Policy</h2>
+  </div>
+
+  <div class="option info-content">
+
+    <h2>🔒 Privacy Policy - HSC E-Test Paper</h2>
+
+    <p>
+      Welcome to HSC E-Test Paper. We value your privacy
+      and take the confidentiality and security of your
+      personal information seriously when you use our website.
+    </p>
+
+    <h3>📋 1. Information We Collect</h3>
+    <p>
+      When students log in using Google/Gmail, their
+      Google account name and email address may be
+      displayed on our website. This information may
+      be used to manage accounts and identify students.
+    </p>
+
+    <h3>⚙️ 2. How We Use Your Information</h3>
+    <p>
+      Collected information may be used to manage student
+      accounts, provide login facilities, and operate
+      the educational services of our website.
+    </p>
+
+    <h3>📝 3. Online Exam Results</h3>
+    <p>
+      Students can view their results after completing
+      online examinations. If exam results are stored,
+      they may be used to track students' learning
+      progress and manage their accounts.
+    </p>
+
+    <h3>🛡️ 4. Data Security</h3>
+    <p>
+      We will make reasonable efforts to protect users'
+      personal information through appropriate security
+      measures. However, complete security of information
+      transmitted over the internet cannot be guaranteed.
+    </p>
+
+    <h3>🌐 5. Third-Party Services</h3>
+    <p>
+      Third-party services used to operate our website,
+      including Google Login, may process information
+      according to their own privacy policies.
+    </p>
+
+    <h3>👤 6. User Responsibilities</h3>
+    <p>
+      Users are responsible for maintaining the security
+      of their own accounts and must not use another
+      person's personal information without permission.
+    </p>
+
+    <h3>🔄 7. Changes to This Policy</h3>
+    <p>
+      We may update or modify this Privacy Policy when
+      necessary. Any changes will be published on this page.
+    </p>
+
+    <h3>💬 8. Contact Us</h3>
+    <p>
+      If you have any questions or feedback regarding
+      this Privacy Policy, please feel free to contact us.
+    </p>
+
+    <p>
+      <a href="https://wa.me/8801897047623"
+         target="_blank"
+         style="display:inline-block;background:#16a765;color:white;padding:11px 20px;border-radius:9px;text-decoration:none;font-weight:bold;">
+        💬 WhatsApp Support
+      </a>
+    </p>
+
+  </div>
+</div>
+
+<!-- Terms & Conditions Page -->
+<div id="termsPage" class="hidden info-page">
+
+  <div class="topbar">
+    <button class="back" onclick="showPage('homePage')">
+      ◀ Back
+    </button>
+    <h2 class="page-title">Terms & Conditions</h2>
+  </div>
+
+  <div class="option info-content">
+
+    <h2>📜 Terms & Conditions - HSC E-Test Paper</h2>
+
+<p>
+  Please read the following Terms & Conditions before using
+  the HSC E-Test Paper website. By using this website, you
+  agree to follow these terms.
+</p>
+
+<h3>📚 1. Use of the Website</h3>
+<p>
+  HSC E-Test Paper is designed to help students with their
+  studies and examination preparation. Users may use this
+  website for educational purposes only.
+</p>
+
+<h3>🔐 2. Account and Login</h3>
+<p>
+  Users should log in using their own Google or Gmail account.
+  Each user is responsible for maintaining the security of
+  their account and login information.
+</p>
+
+<h3>📝 3. Educational Materials</h3>
+<p>
+  MCQs, board questions, answers, notes, and other educational
+  materials are provided to support students in their studies
+  and examination preparation.
+</p>
+
+<h3>📊 4. Examination Results</h3>
+<p>
+  Online test results are provided to help students evaluate
+  their preparation and identify areas for improvement.
+  These results do not guarantee any official examination
+  outcome or academic achievement.
+</p>
+
+<h3>🚫 5. Prohibited Activities</h3>
+<p>
+  Users must not attempt to damage the website, modify any
+  information without permission, use another person's
+  account, or access restricted areas without authorization.
+</p>
+
+<h3>©️ 6. Content Rights</h3>
+<p>
+  Original writings, designs, and materials created for this
+  website must not be copied, republished, or used for
+  commercial purposes without permission. Materials
+  belonging to other sources remain subject to their
+  respective owners' rights.
+</p>
+
+<h3>🔄 7. Changes to Services</h3>
+<p>
+  We reserve the right to modify, suspend, or discontinue
+  any feature or service of the website whenever necessary.
+</p>
+
+<h3>📢 8. Changes to These Terms</h3>
+<p>
+  These Terms & Conditions may be updated from time to time.
+  Any changes will be published on this page. Users are
+  encouraged to review this page periodically.
+</p>
+
+<h3>📞 9. Contact Us</h3>
+<p>
+  If you have any questions about these Terms & Conditions,
+  please contact us through WhatsApp.
+</p>
+
+<p>
+  <a href="https://wa.me/8801897047623"
+     target="_blank"
+     style="display:inline-block;background:#16a765;color:white;padding:11px 20px;border-radius:9px;text-decoration:none;font-weight:bold;">
+    💬 Contact Us on WhatsApp
+  </a>
+</p>
+    
+  </div>
+</div>
+
+
+<footer>
+  <div class="footer-links">
+
+    <a href="#privacy"
+       onclick="showPage('privacyPage'); return false;">
+      Privacy Policy
+    </a>
+
+    <span>|</span>
+
+    <a href="#terms"
+       onclick="showPage('termsPage'); return false;">
+      Terms &amp; Conditions
+    </a>
+
+    <span>|</span>
+
+    <a href="#about"
+       onclick="showPage('aboutPage'); return false;">
+      About Us
+    </a>
+
+  </div>
+
+  <div>HSC E-Test Paper © 2026</div>
+</footer>
+
+  
 <script>
 const streams=[
 {id:"humanities",name:"মানবিক",english:"Humanities",emoji:"📚",color:"#e53935"},
@@ -64561,7 +64993,10 @@ const pages=[
 "homePage","subjectsPage","booksPage","chapterPage",
 "detailsPage","practicePage","testPage","resultPage",
 "cqPage","knowledgePage","understandingPage","creativePage",
-"banglaAnswersPage"
+"banglaAnswersPage",
+"aboutPage",
+"privacyPage",
+"termsPage",
 ];
 
 
@@ -88424,7 +88859,19 @@ const firebaseConfig = {
 </div>
 
 <button id="logoutBtn">Logout</button>
+<a
+  href="https://wa.me/8801897047623"
+  class="whatsapp-support"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="WhatsApp Support">
 
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path d="M16 2.5A13.4 13.4 0 0 0 4.4 22.6L2.5 29.5l7.1-1.9A13.5 13.5 0 1 0 16 2.5zm0 24.5c-2.1 0-4.1-.6-5.9-1.7l-.4-.2-4.2 1.1 1.1-4.1-.3-.5A11 11 0 1 1 16 27zm6-8.2c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a9 9 0 0 1-2.7-1.7 10 10 0 0 1-1.9-2.4c-.2-.4 0-.5.2-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6s-.7-1.8-1-2.4c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4a13 13 0 0 0 5 4.4c.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5s-.3-.2-.6-.4z"/>
+  </svg>
+
+  <span>Support</span>
+</a>
 <script type="module">
     import {
     getAuth,
