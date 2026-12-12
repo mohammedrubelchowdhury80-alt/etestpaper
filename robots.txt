@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohammedrubelchowdhury80-alt.github.io/etestpaper/sitemap.xml
