@@ -1472,6 +1472,35 @@ body.admin-copy-enabled * {
 #authBackBtn:active {
   transform: scale(0.95);
 }
+  .practice-shortcut {
+    color: #073B66 !important;
+}
+
+.technique-shortcut {
+    color: #07552F !important;
+  }
+  .chapter-part-btn.technique-shortcut {
+    background: #FFFFFF !important;
+  }
+#groupHeading {
+    font-weight: 800 !important;
+    color: #000000 !important;
+}
+
+#groupHeading span {
+    color: #000000 !important;
+    font-weight: 800 !important;
+    display: inline-block !important;
+    transform: translateY(-8px) !important;
+}
+
+#groupHeading svg {
+    width: 28px !important;
+    height: 28px !important;
+    position: relative;
+    top: -4px;
+    margin-right: 8px;
+}
 </style>
 </head>
 <body>
@@ -1797,8 +1826,87 @@ letter-spacing: 0.5px;
 <div class="topbar">
 <button class="back" onclick="goHome()">◀ Back</button>
 <h2 class="page-title" id="subjectHeading"></h2>
+</div> 
+  <div class="common-heading">
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 1280 1173"
+       width="25"
+       height="25"
+       style="display:inline-block;vertical-align:middle;flex-shrink:0">
+
+    <defs>
+      <filter id="whiteOutline"
+              x="-10%" y="-10%"
+              width="120%" height="120%">
+        <feMorphology in="SourceAlpha"
+                      operator="dilate"
+                      radius="6"
+                      result="expanded"/>
+        <feFlood flood-color="#FFFFFF" result="whiteColor"/>
+        <feComposite in="whiteColor" in2="expanded"
+                     operator="in" result="outline"/>
+        <feMerge>
+          <feMergeNode in="outline"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+    </defs>
+
+    <g filter="url(#whiteOutline)"
+       stroke="#000"
+       stroke-linejoin="round"
+       stroke-linecap="round">
+
+      <path d="M125 235 Q70 245 75 335 Q75 425 125 455 L585 575 L1158 430 Q1145 355 1170 290 L1240 270 L605 418 Z"
+            fill="#8ED8FF" stroke-width="9"/>
+
+      <path d="M120 222 L815 126 L1235 250 Q1265 260 1235 278 L605 418 L145 270 Q90 245 75 320 Q65 405 110 445 L585 575 L1158 430 Q1145 355 1170 290 L1210 282 Q1245 285 1210 310 L605 625 L100 475 Q45 450 52 330 Q55 240 120 222 Z"
+            fill="#000" stroke-width="5"/>
+
+      <path d="M145 270 L605 418 L1235 278 Q1170 310 1160 365 Q1150 405 1158 430 L585 575 L125 455 Q75 425 75 335 Q75 270 125 270 Q135 270 145 270 Z"
+            fill="#8ED8FF" stroke-width="5"/>
+
+      <path d="M100 445 L585 575 L1158 430 L1235 450 Q1275 465 1235 480 L605 650 L65 510 Q25 495 52 480 Z"
+            fill="#000" stroke-width="5"/>
+
+      <path d="M590 418 L585 575"
+            fill="none" stroke="#000" stroke-width="12"/>
+
+      <path d="M75 510 Q125 520 125 610 L680 805 L1150 680 Q1200 655 1190 570 Q1185 515 1140 500 L690 650 Z"
+            fill="#FFF09B" stroke-width="9"/>
+
+      <path d="M65 480 L680 650 L1190 500 Q1220 515 1225 565 Q1240 665 1175 710 L700 865 L55 685 Q5 670 20 640 L125 655 L680 805 L1150 680 Q1200 655 1190 570 Q1185 515 1140 500 L690 650 L75 510 Q25 500 65 480 Z"
+            fill="#000" stroke-width="5"/>
+
+      <path d="M125 540 L680 650 L1190 500 Q1220 535 1225 565 Q1240 665 1175 710 L700 805 L125 655 Q100 630 125 540 Z"
+            fill="#FFF09B" stroke-width="5"/>
+
+      <path d="M55 655 L700 805 L1175 710 Q1220 720 1200 745 L700 885 L35 725 Q0 710 35 690 Z"
+            fill="#000" stroke-width="5"/>
+
+      <path d="M680 650 L700 805"
+            fill="none" stroke="#000" stroke-width="12"/>
+
+      <path d="M85 735 Q35 755 40 850 Q40 920 90 945 L545 1080 L1135 900 Q1110 825 1145 755 L1190 735 L700 865 Z"
+            fill="#FFAAA4" stroke-width="9"/>
+
+      <path d="M55 685 L700 865 L1175 735 Q1215 725 1200 750 L1145 775 Q1110 825 1135 900 L545 1080 L90 945 Q35 930 20 850 Q5 755 55 685 Z"
+            fill="#000" stroke-width="5"/>
+
+      <path d="M90 740 L545 885 L1190 735 Q1140 770 1135 830 Q1120 885 1135 900 L545 1080 L90 945 Q40 920 40 850 Q40 770 90 740 Z"
+            fill="#FFAAA4" stroke-width="5"/>
+
+      <path d="M55 910 L545 1080 L1135 900 Q1190 915 1225 935 Q1240 945 1200 955 L545 1102 L55 950 Q15 935 55 910 Z"
+            fill="#000" stroke-width="5"/>
+
+      <path d="M560 885 L545 1080"
+            fill="none" stroke="#000" stroke-width="12"/>
+
+    </g>
+  </svg>
+  <span style="margin-left:6px;">আবশ্যিক বিষয় — সবার জন্য</span>
 </div>
-<div class="common-heading">📚 আবশ্যিক বিষয় — সবার জন্য</div>
+  
 <div id="commonBookList"></div>
 <div class="group-heading">📘 গ্রুপের বিষয়</div>
 <div id="groupSubjectList"></div>
@@ -88469,21 +88577,153 @@ common.appendChild(item);
 const groupHeading=document.querySelector(".group-heading");
 const optionalHeading=document.querySelector(".optional-heading");
 
+function optionalHeadingHTML() {
+  return `
+    <svg xmlns="http://www.w3.org/2000/svg"
+         viewBox="0 0 1294 1090"
+         width="28" height="28"
+         style="vertical-align: middle; margin-right: 5px;transform: translateY(-2px);"
+         fill="none">
+
+  <!-- Background transparent -->
+
+  <!-- পিছনের বাম পৃষ্ঠা -->
+  <path d="M143 245 L75 300 L15 1018
+           L570 1018 L630 1000
+           L530 960 L100 968 Z"
+        fill="#FFB74D"
+        stroke="#000" stroke-width="12"
+        stroke-linejoin="round"/>
+
+  <!-- পিছনের ডান পৃষ্ঠা -->
+  <path d="M1151 245 L1219 300 L1279 1018
+           L724 1018 L664 1000
+           L764 960 L1194 968 Z"
+        fill="#64B5F6"
+        stroke="#000" stroke-width="12"
+        stroke-linejoin="round"/>
+
+  <!-- বাম পাশের অতিরিক্ত পৃষ্ঠা -->
+  <path d="M211 235 L155 275 L85 970
+           Q320 925 590 1010
+           L645 1000 L550 940
+           L173 840 Z"
+        fill="#81C784"
+        stroke="#000" stroke-width="12"
+        stroke-linejoin="round"/>
+
+  <!-- ডান পাশের অতিরিক্ত পৃষ্ঠা -->
+  <path d="M1083 235 L1139 275 L1209 970
+           Q974 925 704 1010
+           L649 1000 L744 940
+           L1121 840 Z"
+        fill="#BA68C8"
+        stroke="#000" stroke-width="12"
+        stroke-linejoin="round"/>
+
+  <!-- সামনের বাম সাদা পৃষ্ঠা -->
+  <path d="M209 180
+           C330 155 515 195 647 316
+           L647 1000
+           C535 875 390 800 174 835 Z"
+        fill="#FFFFFF"
+        stroke="#000000"
+        stroke-width="24"
+        stroke-linejoin="round"/>
+
+  <!-- সামনের ডান সাদা পৃষ্ঠা -->
+  <path d="M1085 180
+           C964 155 779 195 647 316
+           L647 1000
+           C759 875 904 800 1120 835 Z"
+        fill="#FFFFFF"
+        stroke="#000000"
+        stroke-width="24"
+        stroke-linejoin="round"/>
+
+ <!-- মাঝখানের ভাঁজ -->
+  <path d="M647 316 L647 1000"
+        stroke="#000000"
+        stroke-width="7"/>
+
+  <!-- বাম পাতার নিচের দাগ -->
+  <path d="M220 901 Q350 888 480 934"
+        stroke="#000" stroke-width="5"
+        stroke-linecap="round"/>
+
+  <!-- ডান পাতার নিচের দাগ -->
+  <path d="M1074 901 Q944 888 814 934"
+        stroke="#000" stroke-width="5"
+        stroke-linecap="round"/>
+
+  <!-- নিচের পাতার রঙিন রেখা -->
+  <path d="M5 1018 Q300 1012 550 1015"
+        stroke="#FF7043" stroke-width="12"/>
+
+  <path d="M744 1015 Q994 1012 1289 1018"
+        stroke="#26A69A" stroke-width="12"/>
+
+  <!-- বইয়ের নিচের কালো কভার -->
+  <path d="M3 1018
+           L550 1018
+           Q610 1018 647 1035
+           Q684 1018 744 1018
+           L1291 1018
+           L1291 1065
+           L752 1065
+           Q748 1090 647 1090
+           Q546 1090 542 1065
+           L3 1065 Z"
+        fill="#000000"
+        stroke="#000000"
+        stroke-width="8"/>
+ </svg>
+    <span>ঐচ্ছিক বিষয়</span>
+`;
+  }
+  
 if(id==="humanities"){
-createSubjectItems(humanitiesGroup,"groupSubjectList");
-createSubjectItems(humanitiesOptional,"optionalSubjectList");
-groupHeading.innerText="📘 গ্রুপের বিষয়";
-optionalHeading.innerText="📙 ঐচ্ছিক বিষয়";
+    createSubjectItems(humanitiesGroup,"groupSubjectList");
+    createSubjectItems(humanitiesOptional,"optionalSubjectList");
+
+    groupHeading.innerHTML = `
+        ${streams.find(s => s.id === "humanities").emoji
+.replace(/width="[^"]*"/, 'width="28"')
+.replace(/height="[^"]*"/, 'height="28"')
+.replace('<svg ', '<svg style="transform: translateY(8px);" ')}
+        <span>মানবিক বিভাগের বিষয়</span>
+    `;
+
+optionalHeading.innerHTML = optionalHeadingHTML();
+
 }else if(id==="science"){
-createSubjectItems(scienceSubjects,"groupSubjectList");
-createSubjectItems(scienceOptional,"optionalSubjectList");
-groupHeading.innerText="🔬 বিজ্ঞান বিভাগের বিষয়";
-optionalHeading.innerText="📙 ঐচ্ছিক বিষয়";
+    createSubjectItems(scienceSubjects,"groupSubjectList");
+    createSubjectItems(scienceOptional,"optionalSubjectList");
+
+    groupHeading.innerHTML = `
+        ${streams.find(s => s.id === "science").emoji
+.replace(/width="[^"]*"/, 'width="28"')
+.replace(/height="[^"]*"/, 'height="28"')
+.replace('<svg ', '<svg style="transform: translateY(6px);" ')}
+        <span>বিজ্ঞান বিভাগের বিষয়</span>
+    `;
+
+optionalHeading.innerHTML = optionalHeadingHTML();
+
 }else{
-createSubjectItems(businessSubjects,"groupSubjectList");
-createSubjectItems(businessOptional,"optionalSubjectList");
-groupHeading.innerText="💼 ব্যবসায় শিক্ষা বিভাগের বিষয়";
-optionalHeading.innerText="📙 ঐচ্ছিক বিষয়";
+    createSubjectItems(businessSubjects,"groupSubjectList");
+    createSubjectItems(businessOptional,"optionalSubjectList");
+
+    groupHeading.innerHTML = `
+        ${streams.find(s => s.id === "business").emoji
+.replace(/width="[^"]*"/, 'width="28"')
+.replace(/height="[^"]*"/, 'height="28"')
+.replace('<svg ', '<svg style="transform: translateY(6px);" ')}
+        <span>ব্যবসায় শিক্ষা বিভাগের বিষয়</span>
+    `;
+
+optionalHeading.innerHTML = optionalHeadingHTML();
+
 }
 
 groupHeading.classList.remove("hidden");
@@ -88622,6 +88862,7 @@ const item=document.createElement("div");
 item.className="item";
 item.style.setProperty("--color","#087a42");
 
+
 item.innerHTML=`
 <div class="chapter-card-main">
   <h3>অধ্যায় ${i+1}</h3>
@@ -88630,12 +88871,177 @@ item.innerHTML=`
   <div class="chapter-part-actions">
 
     <button type="button" class="chapter-part-btn practice-shortcut">
-      📖 অনুশীলন পার্ট
+      <svg xmlns="http://www.w3.org/2000/svg"
+           viewBox="0 0 1294 1090"
+           width="22" height="22"
+           style="vertical-align: middle; margin-right: 5px; transform: translateY(-6px, -2px);"
+           fill="none">
+
+        <!-- Background transparent -->
+
+        <!-- পিছনের বাম পৃষ্ঠা -->
+        <path d="M143 245 L75 300 L15 1018
+                 L570 1018 L630 1000
+                 L530 960 L100 968 Z"
+              fill="#FFB74D"
+              stroke="#000" stroke-width="12"
+              stroke-linejoin="round"/>
+
+        <!-- পিছনের ডান পৃষ্ঠা -->
+        <path d="M1151 245 L1219 300 L1279 1018
+                 L724 1018 L664 1000
+                 L764 960 L1194 968 Z"
+              fill="#64B5F6"
+              stroke="#000" stroke-width="12"
+              stroke-linejoin="round"/>
+
+        <!-- বাম পাশের অতিরিক্ত পৃষ্ঠা -->
+        <path d="M211 235 L155 275 L85 970
+                 Q320 925 590 1010
+                 L645 1000 L550 940
+                 L173 840 Z"
+              fill="#81C784"
+              stroke="#000" stroke-width="12"
+              stroke-linejoin="round"/>
+
+        <!-- ডান পাশের অতিরিক্ত পৃষ্ঠা -->
+        <path d="M1083 235 L1139 275 L1209 970
+                 Q974 925 704 1010
+                 L649 1000 L744 940
+                 L1121 840 Z"
+              fill="#BA68C8"
+              stroke="#000" stroke-width="12"
+              stroke-linejoin="round"/>
+
+        <!-- সামনের বাম সাদা পৃষ্ঠা -->
+        <path d="M209 180
+                 C330 155 515 195 647 316
+                 L647 1000
+                 C535 875 390 800 174 835 Z"
+              fill="#FFFFFF"
+              stroke="#000000"
+              stroke-width="24"
+              stroke-linejoin="round"/>
+
+        <!-- সামনের ডান সাদা পৃষ্ঠা -->
+        <path d="M1085 180
+                 C964 155 779 195 647 316
+                 L647 1000
+                 C759 875 904 800 1120 835 Z"
+              fill="#FFFFFF"
+              stroke="#000000"
+              stroke-width="24"
+              stroke-linejoin="round"/>
+
+        <!-- মাঝখানের ভাঁজ -->
+        <path d="M647 316 L647 1000"
+              stroke="#000000"
+              stroke-width="7"/>
+
+        <!-- বাম পাতার নিচের দাগ -->
+        <path d="M220 901 Q350 888 480 934"
+              stroke="#000" stroke-width="5"
+              stroke-linecap="round"/>
+
+        <!-- ডান পাতার নিচের দাগ -->
+        <path d="M1074 901 Q944 888 814 934"
+              stroke="#000" stroke-width="5"
+              stroke-linecap="round"/>
+
+        <!-- নিচের পাতার রঙিন রেখা -->
+        <path d="M5 1018 Q300 1012 550 1015"
+              stroke="#FF7043" stroke-width="12"/>
+
+        <path d="M744 1015 Q994 1012 1289 1018"
+              stroke="#26A69A" stroke-width="12"/>
+
+        <!-- বইয়ের নিচের কালো কভার -->
+        <path d="M3 1018
+                 L550 1018
+                 Q610 1018 647 1035
+                 Q684 1018 744 1018
+                 L1291 1018
+                 L1291 1065
+                 L752 1065
+                 Q748 1090 647 1090
+                 Q546 1090 542 1065
+                 L3 1065 Z"
+              fill="#000000"
+              stroke="#000000"
+              stroke-width="8"/>
+      </svg>
+      <span>অনুশীলন পার্ট</span>
     </button>
 
     <button type="button" class="chapter-part-btn technique-shortcut">
-      💡 টেকনিক পার্ট
-    </button>
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 500 700"
+       width="22"
+       height="22"
+       style="vertical-align: middle; margin-right: 5px; transform: translate(-8px);">
+
+    <rect width="500" height="700" fill="none"/>
+
+    <!-- Golden bulb body -->
+    <path d="
+      M250 5
+      C135 5 65 65 30 150
+      C-5 235 20 315 65 390
+      C95 440 125 475 135 510
+      C140 530 140 550 145 565
+      Q150 585 175 600
+      L325 600
+      Q350 585 355 565
+      C360 550 360 530 365 510
+      C375 475 405 440 435 390
+      C480 315 505 235 470 150
+      C435 65 365 5 250 5
+      Z"
+      fill="#FFD700"
+      stroke="#000000"
+      stroke-width="12"
+      stroke-linejoin="round"/>
+
+    <!-- Filament -->
+    <path d="
+      M125 175 L150 150 L175 195
+      L200 150 L225 195 L250 150
+      L275 195 L300 150 L325 195
+      L350 150 L375 175"
+      fill="none"
+      stroke="#000000"
+      stroke-width="11"
+      stroke-linejoin="miter"/>
+
+    <!-- Support wires -->
+    <path d="M125 180 L195 315 L210 455"
+      fill="none" stroke="#000000" stroke-width="11"
+      stroke-linejoin="round"/>
+
+    <path d="M375 180 L305 315 L290 455"
+      fill="none" stroke="#000000" stroke-width="11"
+      stroke-linejoin="round"/>
+
+    <!-- Bulb neck -->
+    <path d="M175 595 L175 620 L325 620 L325 595 Z"
+      fill="#000000"/>
+
+    <!-- Screw base -->
+    <path d="
+      M175 615 L325 615 L325 635
+      Q295 650 325 665
+      Q295 680 325 695
+      Q295 710 325 725
+      L280 770 L220 770 L175 725
+      Q205 710 175 695
+      Q205 680 175 665
+      Q205 650 175 635 Z"
+      fill="#000000"
+      transform="translate(0,-55)"/>
+
+  </svg>
+<span style="margin-left: -9px;">টেকনিক পার্ট</span>
+</button>
 
   </div>
 </div>
