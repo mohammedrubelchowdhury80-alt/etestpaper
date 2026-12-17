@@ -1331,6 +1331,7 @@ body.admin-copy-enabled * {
   -webkit-user-select: text !important;
   user-select: text !important;
   }
+
 /* WhatsApp Support Button */
 .whatsapp-support {
     position: absolute;
@@ -1338,8 +1339,8 @@ body.admin-copy-enabled * {
     right: 10px;
     width: 52px;
     height: 52px;
-    background: #ffffff;
-    border: 2px solid #25D366;
+    background: linear-gradient(145deg, #00C853, #009B45);
+    border: 2px solid #A5FFCA;
     border-radius: 10px;
     display: none;
     flex-direction: column;
@@ -1347,21 +1348,43 @@ body.admin-copy-enabled * {
     justify-content: center;
     text-decoration: none;
     z-index: 999999;
-    box-shadow: 0 3px 10px #00000030;
-}
+    box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.25);
+  }
 
 .whatsapp-support svg {
     width: 25px;
     height: 25px;
-    fill: #25D366;
+    fill: #ffffff;
 }
 
 .whatsapp-support span {
-    color: #128C4A;
+    color: #ffffff;
     font-size: 9px;
     font-weight: bold;
     margin-top: 2px;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.35);
+}
+
+/* Dark Mode - Keep Bright Green */
+@media (prefers-color-scheme: dark) {
+    .whatsapp-support {
+        background: linear-gradient(145deg, #00C853, #009B45);
+        border-color: #A5FFCA !important;
+        box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.3);
+
   }
+
+    .whatsapp-support svg {
+        fill: #ffffff !important;
+    }
+
+    .whatsapp-support span {
+        color: #ffffff !important;
+    }
+}
+
   
 /* About Us Page */
 
@@ -1605,6 +1628,23 @@ body.admin-copy-enabled * {
     top: -4px;
     margin-right: 8px;
 }
+/* ===== AUTO PROFILE NAME FONT SIZE ===== */
+
+#logoutBtn {
+    white-space: normal !important;
+    overflow: hidden !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    text-align: center !important;
+    line-height: 1.05 !important;
+    padding-bottom: 8px !important;
+}
+  #logoutBtn span {
+    position: relative !important;
+    top: -2px !important;
+  }
+
+/* ===== END AUTO PROFILE NAME FONT SIZE ===== */
 </style>
 </head>
 <body>
@@ -89180,10 +89220,9 @@ function showPage(id, addHistory = true){
   });
   const supportButton = document.querySelector(".whatsapp-support");
 
-  if (supportButton) {
-    supportButton.style.display =
-      id === "homePage" ? "flex" : "none";
-  }
+if (supportButton) {
+  supportButton.style.display = "flex";
+}
   window.scrollTo(0,0);
 }
 
@@ -114113,16 +114152,12 @@ updateCopyPermission();
       const supportButton = document.querySelector(".whatsapp-support");
 
     if (supportButton) {
-      const homePage = document.getElementById("homePage");
-
-      supportButton.style.display =
-        homePage && !homePage.classList.contains("hidden")
-          ? "flex"
-          : "none";
-    }
+  supportButton.style.display = "flex";
+}
     screen.style.display = "none";
     logoutBtn.style.display = "block";
-    logoutBtn.textContent = "Profile";
+    logoutBtn.textContent = user.displayName || "Profile";
+loadStudentProfile(user);
 
     // শুধু Admin অ্যাকাউন্ট Admin Panel দেখতে পারবে
     if (ADMIN_UIDS.has(user.uid)) {
@@ -114157,7 +114192,43 @@ const profilePhoto = document.getElementById("profilePhoto");
 
 profilePhoto.style.display = "none";
 profileAvatar.style.display = "flex";
+  
+// নামের দৈর্ঘ্য অনুযায়ী ফন্ট সাইজ নির্ধারণ
+function updateProfileButtonName(name) {
+    const displayName = (name || "Profile").trim();
 
+    const cleanName = displayName.replace(/\s/g, "");
+    const length = Array.from(cleanName).length;
+
+    let fontSize = 10;
+
+if (length > 15) {
+    fontSize = 7;
+} else if (length > 10) {
+    fontSize = 8;
+} else if (length > 5) {
+    fontSize = 9;
+  }
+
+    const words = displayName.split(/\s+/);
+const firstLine = words.slice(0, -1).join(" ");
+const lastLine = words.length > 1 ? words[words.length - 1] : "";
+
+logoutBtn.innerHTML = `
+    <span style="display:block; white-space:nowrap; font-size:8px;">
+        ${firstLine}
+    </span>
+    ${lastLine ? `<span style="display:block; white-space:nowrap; font-size:8px;">${lastLine}</span>` : ""}
+`;
+  
+
+    logoutBtn.style.setProperty(
+        "font-size",
+        fontSize + "px",
+        "important"
+    );
+  }
+  
 function updateProfileAvatar(avatar) {
   selectedProfileAvatar = avatar;
 logoutBtn.style.setProperty("--profile-avatar", '"' + avatar + '"');
@@ -114217,7 +114288,8 @@ document.getElementById("saveStudentProfileBtn").textContent =
 
     document.getElementById("profileName").textContent =
       data.studentName || user.displayName || "শিক্ষার্থী";
-
+    updateProfileButtonName(
+    data.studentName || user.displayName || "Profile");
     document.getElementById("profileEmail").textContent =
       user.email || "ইমেইল নেই";
 
@@ -114280,6 +114352,7 @@ document.getElementById("saveStudentProfileBtn").addEventListener("click", async
     await setDoc(doc(db, "users", user.uid), profileData, { merge: true });
 
     document.getElementById("profileName").textContent = studentName;
+    updateProfileButtonName(studentName);
  document.getElementById("saveStudentProfileBtn").textContent = "তথ্য আপডেট করুন";
     message.textContent = "প্রোফাইলের তথ্য সফলভাবে সংরক্ষিত হয়েছে।";
 
