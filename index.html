@@ -49,17 +49,36 @@ header p{margin-top:7px;font-size:13px}
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 5px;
   border: none;
-  background: #3C0008;
+  background: linear-gradient(
+  120deg,
+  #00a844,
+  #d90020,
+  #008fc4,
+  #7900bd,
+  #c66a00,
+  #ff3d91,
+  #477cff,
+  #800020,
+  #A5BE00,
+  #00e0c3,
+  #00d4ff,
+  #735bff,
+  #00a844
+);
+
+background-size: 600% 600%;
+animation: premiumLoginGlow 8s ease infinite;
   color: #ffffff;
-  padding: 7px 13px;
+  padding: 5px 10px;
   border-radius: 6px;
-  font-size: 17px;
+  font-size: 15px;
   font-weight: 600;
   cursor: pointer;
   box-shadow: 0 3px 7px rgba(60, 0, 8, 0.25);
   transition: 0.2s ease;
+  border: 3px solid #25D366;
 }
 
 .back .back-icon {
@@ -1339,50 +1358,61 @@ body.admin-copy-enabled * {
     right: 10px;
     width: 52px;
     height: 52px;
-    background: linear-gradient(145deg, #00C853, #009B45);
-    border: 2px solid #A5FFCA;
+
+    background: linear-gradient(
+      120deg,
+      #00a844,
+      #d90020,
+      #008fc4,
+      #7900bd,
+      #c66a00,
+      #ff3d91,
+      #477cff,
+      #800020,
+      #A5BE00,
+      #00e0c3,
+      #00d4ff,
+      #735bff,
+      #00a844
+    );
+    background-size: 600% 600%;
+    animation: premiumLoginGlow 8s ease infinite;
+
+    border: none;
     border-radius: 10px;
+   outline: 2px solid #25D366;
+   outline-offset: 1px;
+  
     display: none;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     text-decoration: none;
     z-index: 999999;
-    box-shadow:
-    0 2px 6px rgba(0, 0, 0, 0.25);
-  }
 
-.whatsapp-support svg {
-    width: 25px;
-    height: 25px;
-    fill: #ffffff;
-}
-
-.whatsapp-support span {
-    color: #ffffff;
-    font-size: 9px;
-    font-weight: bold;
-    margin-top: 2px;
-    text-shadow: 0 1px 2px rgba(0,0,0,0.35);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
 }
 
 /* Dark Mode - Keep Bright Green */
 @media (prefers-color-scheme: dark) {
     .whatsapp-support {
-        background: linear-gradient(145deg, #00C853, #009B45);
-        border-color: #A5FFCA !important;
         box-shadow:
     0 2px 6px rgba(0, 0, 0, 0.3);
 
   }
 
     .whatsapp-support svg {
-        fill: #ffffff !important;
-    }
+    width: 28px !important;
+    height: 28px !important;
+    fill: #ffffff !important;
+}
 
     .whatsapp-support span {
-        color: #ffffff !important;
-    }
+    font-size: 11px !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+    color: #ffffff !important;
+}
 }
 
   
@@ -1585,9 +1615,26 @@ body.admin-copy-enabled * {
   top: 18px;
   left: 18px;
   z-index: 10;
-  border: 2px solid #25D366;
   border-radius: 12px;
-  background: linear-gradient(135deg, #4C0860, #167D70);
+  background: linear-gradient(
+    120deg,
+    #00a844,
+    #d90020,
+    #008fc4,
+    #7900bd,
+    #c66a00,
+    #ff3d91,
+    #477cff,
+    #800020,
+    #A5BE00,
+    #00e0c3,
+    #00d4ff,
+    #735bff,
+    #00a844
+  );
+  background-size: 600% 600%;
+  animation: premiumLoginGlow 8s ease infinite;
+  border: 3px solid #25D366;
   color: #ffffff;
   font-size: 16px;
   font-weight: 800;
@@ -1688,14 +1735,32 @@ style="
   top: 10px;
   left: 10px;
   padding: 7px 14px;
-  border: 3px solid #25D366;
+  border: 2px solid #25D366;
   border-radius: 12px;
-  background: #ffffff;
-color: #4C0860;
-font-size: 16px;
-font-weight: 900;
--webkit-text-stroke: 0;
-letter-spacing: 0.5px;
+  background: linear-gradient(
+  120deg,
+  #00a844,
+  #d90020,
+  #008fc4,
+  #7900bd,
+  #c66a00,
+  #ff3d91,
+  #477cff,
+  #800020,
+  #A5BE00,
+  #00e0c3,
+  #00d4ff,
+  #735bff,
+  #00a844
+);
+background-size: 600% 600%;
+animation: premiumLoginGlow 8s ease infinite;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 900;
+  -webkit-text-stroke: 0;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
 ">
   Login
 </button>
@@ -89336,7 +89401,7 @@ const subjectColorMap = {
   "ভূগোল": ["#E65100", "#EF6C00", "#F57C00", "#FFA726", "#FFCC80"],
   "যুক্তিবিদ্যা": ["#1A237E", "#283593", "#3949AB", "#5C6BC0", "#9FA8DA"],
   "সমাজবিজ্ঞান": ["#880E4F", "#AD1457", "#C2185B", "#EC407A", "#F48FB1"],
-  "সমাজকর্ম": ["#FFD700", "#FFFF00", "#F0E68C", "#FFFFE0", "#FFE4B5"],
+  "সমাজকর্ম": ["#FFD700", "#FFFF00", "#F0E68C", "#efdf00", "#ecb731"],
   "ইসলাম শিক্ষা": ["#00FFFF", "#00BFFF", "#00CED1", "#87CEEB", "#00FFFF"],
   "মনোবিজ্ঞান": ["#0000FF", "#0000CD", "#0000FF", "#0000CD", "#0000FF"],
   "গার্হস্থ্য বিজ্ঞান": ["#8E2400", "#BF360C", "#D84315", "#FF7043", "#FFAB91"],
@@ -113418,6 +113483,7 @@ const firebaseConfig = {
   background: #f5f5f5;
 }
 
+
 #logoutBtn {
     position: absolute;
     top: 10px;
@@ -113428,16 +113494,31 @@ const firebaseConfig = {
     height: 52px;
     box-sizing: border-box;
     padding: 4px;
-    border: 2px solid transparent;
+    border: none;
     border-radius: 10px;
+    outline: 2px solid #25D366;
+    outline-offset: 1px;
+    
 
-    background:
-      linear-gradient(120deg, #fff0f5, #fff0f5) padding-box,
-      linear-gradient(120deg, #ff1744, #ff9100, #ffee00, #00c853, #00b0ff, #d500f9, #ff1744) border-box;
+    background: linear-gradient(
+      120deg,
+      #00a844,
+      #d90020,
+      #008fc4,
+      #7900bd,
+      #c66a00,
+      #ff3d91,
+      #477cff,
+      #800020,
+      #A5BE00,
+      #00e0c3,
+      #00d4ff,
+      #735bff,
+      #00a844
+    );
+    background-size: 600% 600%;
 
-    background-size: 100% 100%, 300% 300%;
-
-    color: #222;
+    color: #ffffff;
     font-size: 10px;
     font-weight: bold;
     line-height: 1.1;
@@ -113447,11 +113528,7 @@ const firebaseConfig = {
     cursor: pointer;
 
     box-shadow: 0 4px 12px #00000030;
-
-    animation:
-      profileInnerColor 4s ease-in-out infinite,
-      profileRainbow 4s linear infinite,
-      profileGlow 2s ease-in-out infinite alternate;
+    animation: premiumLoginGlow 8s ease infinite;
 }
 
 #logoutBtn::before {
@@ -113580,15 +113657,23 @@ const firebaseConfig = {
 .authBtn:not(.googleBtn) {
   background: linear-gradient(
     120deg,
-    #087b43,
-    #00a878,
-    #087bce,
-    #7048e8,
-    #087b43
+    #00a844,
+    #d90020,
+    #008fc4,
+    #7900bd,
+    #c66a00,
+    #ff3d91,
+    #477cff,
+    #800020,
+    #A5BE00,
+    #00e0c3,
+    #00d4ff,
+    #735bff,
+    #00a844
   );
-  background-size: 300% 300%;
-  animation: premiumLoginGlow 5s ease infinite;
-  border: none;
+  background-size: 600% 600%;
+  animation: premiumLoginGlow 8s ease infinite;
+  border: 3px solid #25D366;
   border-radius: 12px;
   color: white;
   font-size: 17px;
@@ -114024,11 +114109,10 @@ if (result && result.user) {
 
       const supportButton = document.querySelector(".whatsapp-support");
       if (supportButton) supportButton.style.display = "flex";
-    } else {
-      message.textContent =
-        "Firebase থেকে কোনো Google Login Result পাওয়া যায়নি।";
+        } else {
+      message.textContent = "";
       console.log("Google Redirect Result:", result);
-    }
+  }
   })
   .catch((error) => {
     console.error("Google Redirect Error:", error);
