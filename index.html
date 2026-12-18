@@ -94,10 +94,66 @@ animation: premiumLoginGlow 8s ease infinite;
 .empty h3{color:#087a42;margin-bottom:10px}
 footer{text-align:center;color:#888;font-size:12px;padding:25px 10px}
 .option{background:white;padding:17px;margin-bottom:12px;border-radius:12px;box-shadow:0 2px 8px #0000000c}
-.action{width:100%;border:0;border-radius:9px;padding:13px;margin:6px 0;background:#087a42;color:white;font-size:15px;cursor:pointer}
-.action.blue{background:#1976d2}
-.action.orange{background:#e67e22}
-.action.gray{background:#666}
+/* ===== PREMIUM GRADIENT BUTTONS ===== */
+
+.action {
+    width: 100%;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 12px;
+    padding: 14px;
+    margin: 7px 0;
+    color: #FFFFFF !important;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 12px rgba(0,0,0,0.22),
+        inset 0 1px 2px rgba(255,255,255,0.22);
+
+    transition: transform 0.2s ease;
+}
+
+/* ১ - উজ্জ্বল সোনালি */
+.action {
+    background: linear-gradient(
+        120deg,
+        #694000,
+        #ffd000
+    ) !important;
+}
+
+/* ২ - উজ্জ্বল বেগুনি */
+.action.blue {
+    background: linear-gradient(
+        120deg,
+        #5638e8,
+        #7f95ff
+    ) !important;
+}
+
+/* ৩ - গাঢ় মেরুন */
+.action.orange {
+    background: linear-gradient(
+        120deg,
+        #4a0000,
+        #800020
+    ) !important;
+}
+
+/* ৪ - অলিভ সবুজ */
+.action.gray {
+    background: linear-gradient(
+        120deg,
+        #679436,
+        #A5BE00
+    ) !important;
+}
+
+/* BUTTON PRESS EFFECT */
+.action:active {
+    transform: scale(0.98);
+}
 .small{font-size:12px;color:#777;margin-top:7px;line-height:1.6}
 .question{background:white;border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 2px 8px #0000000c}
 .question h3{font-size:16px;line-height:1.6;margin-bottom:12px}
@@ -1709,6 +1765,44 @@ body.admin-copy-enabled * {
   }
 
 /* ===== END AUTO PROFILE NAME FONT SIZE ===== */
+/* ===== PREMIUM GRADIENT BUTTONS ===== */
+
+#cqPage button.action {
+    color: #FFFFFF !important;
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px;
+
+    box-shadow: 0 5px 12px rgba(0,0,0,0.18);
+}
+
+/* জ্ঞানমূলক - ফিরোজা */
+#cqPage button.action[onclick*="knowledge"] {
+    background: linear-gradient(
+        120deg,
+        #003f49,
+        #00e0c3
+    ) !important;
+}
+
+/* অনুধাবনমূলক - প্রিমিয়াম কমলা */
+#cqPage button.action[onclick*="understanding"] {
+    background: linear-gradient(
+        120deg,
+        #542300,
+        #c66a00
+    ) !important;
+}
+
+/* সৃজনশীল - নীল */
+#cqPage button.action[onclick*="creative"] {
+    background: linear-gradient(
+        120deg,
+        #101e75,
+        #477cff
+    ) !important;
+  }
 </style>
 </head>
 <body>
@@ -89418,7 +89512,7 @@ const subjectColorMap = {
   "ভূগোল": ["#E65100", "#EF6C00", "#F57C00", "#FFA726", "#FFCC80"],
   "যুক্তিবিদ্যা": ["#1A237E", "#283593", "#3949AB", "#5C6BC0", "#9FA8DA"],
   "সমাজবিজ্ঞান": ["#880E4F", "#AD1457", "#C2185B", "#EC407A", "#F48FB1"],
-  "সমাজকর্ম": ["#FFD700", "#FFFF00", "#F0E68C", "#efdf00", "#ecb731"],
+  "সমাজকর্ম": ["#B88600", "#D4A017", "#E6B800", "#F2CC00", "#FFE033"],
   "ইসলাম শিক্ষা": ["#00FFFF", "#00BFFF", "#00CED1", "#87CEEB", "#00FFFF"],
   "মনোবিজ্ঞান": ["#0000FF", "#0000CD", "#0000FF", "#0000CD", "#0000FF"],
   "গার্হস্থ্য বিজ্ঞান": ["#8E2400", "#BF360C", "#D84315", "#FF7043", "#FFAB91"],
