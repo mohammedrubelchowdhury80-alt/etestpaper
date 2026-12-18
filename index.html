@@ -1275,56 +1275,60 @@ text-rendering: geometricPrecision;
 }
 
 
-/* ===== WELCOME TITLE SMOOTH COLOR ANIMATION ===== */
+
+/* ===== WELCOME TITLE MULTICOLOR ANIMATION ===== */
 
 #homePage .banner h2.welcome-title {
-  font-size: 28px !important;
-  font-weight: 1000 !important;
+    font-size: 30px !important;
+    font-weight: 1000 !important;
+    -webkit-text-stroke:0.8px    #000000 !important;
+    paint-order: stroke fill !important;
 
-  color: #B5D8FF !important;
-  -webkit-text-fill-color: #B5D8FF !important;
+    text-shadow:
+        0.5px 0 0 currentColor,
+        -0.5px 0 0 currentColor,
+        0 0.5px 0 currentColor,
+        0 -0.5px 0 currentColor !important;
 
-  background: none !important;
-  background-image: none !important;
+    background-image: linear-gradient(
+      120deg,
+      #00a844,
+      #d90020,
+      #008fc4,
+      #7900bd,
+      #c66a00,
+      #ff3d91,
+      #477cff,
+      #800020,
+      #A5BE00,
+      #00e0c3,
+      #00d4ff,
+      #735bff,
+      #00a844
+    ) !important;
 
-  -webkit-background-clip: border-box !important;
-  background-clip: border-box !important;
+    background-size: 600% 600% !important;
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
 
-  animation: welcomeTitleSmooth 8s ease-in-out infinite alternate !important;
+    color: transparent !important;
+    -webkit-text-fill-color: transparent !important;
 
-  text-shadow: none !important;
-  -webkit-text-stroke: 1.3px #000000 !important;
-  paint-order: stroke fill !important;
+    animation: welcomeGradientMove 8s linear infinite !important;
+    
 }
 
-/* ===== TITLE COLOR KEYFRAMES ===== */
-
-@keyframes welcomeTitleSmooth {
-
-  0% {
-    color: #B5D8FF;
-    -webkit-text-fill-color: #B5D8FF;
-  }
-
-  25% {
-    color: #D2BFFF;
-    -webkit-text-fill-color: #D2BFFF;
-  }
-
-  50% {
-    color: #FFBFD8;
-    -webkit-text-fill-color: #FFBFD8;
-  }
-
-  75% {
-    color: #FFD6A5;
-    -webkit-text-fill-color: #FFD6A5;
-  }
-
-  100% {
-    color: #A9E6CF;
-    -webkit-text-fill-color: #A9E6CF;
-  }
+  
+@keyframes welcomeGradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
 }
 
 /* ===== TECHNIQUE TEXT & ICON COLOR ===== */
@@ -1351,7 +1355,9 @@ body.admin-copy-enabled * {
   user-select: text !important;
   }
 
-/* WhatsApp Support Button */
+
+/* ===== WhatsApp Support Button ===== */
+
 .whatsapp-support {
     position: absolute;
     top: 75px;
@@ -1375,44 +1381,55 @@ body.admin-copy-enabled * {
       #735bff,
       #00a844
     );
+
     background-size: 600% 600%;
     animation: premiumLoginGlow 8s ease infinite;
 
     border: none;
     border-radius: 10px;
-   outline: 2px solid #25D366;
-   outline-offset: 1px;
-  
+
+    outline: 2px solid #25D366;
+    outline-offset: 1px;
+
     display: none;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+
     text-decoration: none;
     z-index: 999999;
 
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
 }
 
-/* Dark Mode - Keep Bright Green */
-@media (prefers-color-scheme: dark) {
-    .whatsapp-support {
-        box-shadow:
-    0 2px 6px rgba(0, 0, 0, 0.3);
 
-  }
+/* ===== WhatsApp Icon - Both Modes ===== */
 
-    .whatsapp-support svg {
+.whatsapp-support svg {
     width: 28px !important;
     height: 28px !important;
     fill: #ffffff !important;
 }
 
-    .whatsapp-support span {
+
+/* ===== WhatsApp Text - Both Modes ===== */
+
+.whatsapp-support span {
     font-size: 11px !important;
     line-height: 1 !important;
     white-space: nowrap !important;
     color: #ffffff !important;
 }
+
+
+/* ===== Dark Mode ===== */
+
+@media (prefers-color-scheme: dark) {
+
+    .whatsapp-support {
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    }
+
 }
 
   
