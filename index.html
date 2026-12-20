@@ -94439,10 +94439,10 @@ const firstPage = pages.find(p =>
 
 history.scrollRestoration = "manual";
 
-history.replaceState(
+history.pushState(
   {appPage:firstPage,index:0},
   "",
-  location.pathname + location.search + "#" + firstPage
+  location.href
 );
 
 history.pushState(
@@ -94450,7 +94450,6 @@ history.pushState(
   "",
   location.href
 );
-
 
 function navigateToPage(id){
 
@@ -119729,15 +119728,14 @@ confirmLogoutBtn.addEventListener("click", async () => {
 
   // অ্যাপ থেকে বের হওয়ার ব্যবস্থা
   if (window.exitModalMode) {
+  logoutModal.style.display = "none";
+  window.exitModalMode = false;
 
-    logoutModal.style.display = "none";
-    window.exitModalMode = false;
+  window.allowAppExit = true;
+  history.go(-2);
 
-    window.allowAppExit = true;
-    history.back();
-
-    return;
-  }
+  return;
+}
 
   // স্বাভাবিক Logout ব্যবস্থা
   try {
