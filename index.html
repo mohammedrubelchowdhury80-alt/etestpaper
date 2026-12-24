@@ -7,6 +7,7 @@
 <title>HSC E-Test Paper</title>
 <meta name="description" content="HSC E-Test Paper-এ এইচএসসি শিক্ষার্থীরা বিষয়ভিত্তিক বই, অধ্যায়ভিত্তিক প্রশ্ন, MCQ ও উত্তর দিয়ে পরীক্ষার প্রস্তুতি নিতে পারবে।">
 <link rel="canonical" href="https://mohammedrubelchowdhury80-alt.github.io/etestpaper/">
+
 <style>
   .spelling-table{
   width:100%;
@@ -782,6 +783,18 @@ button:active,
 
 /* ===== SUBJECT BOX GRID FIX ===== */
 
+/* ===== SUBJECT BOOK ICON ===== */
+
+.book-subject-icon {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+/* ===== END SUBJECT BOOK ICON ===== */
+  
 #commonBookList,
 #groupSubjectList,
 #optionalSubjectList {
@@ -799,8 +812,10 @@ button:active,
   align-items: center;
   text-align: center;
   min-width: 0;
-  min-height: 115px;
-  padding: 18px 8px;
+  min-height: 0;
+  aspect-ratio: 5 / 6;
+  box-sizing: border-box;
+  padding: 12px 8px;
   margin: 0;
   border-left: 0;
   border-radius: 15px;
@@ -811,6 +826,12 @@ button:active,
 #optionalSubjectList .item > div {
   width: 100%;
 }
+#commonBookList .common-book > div,
+#groupSubjectList .item > div,
+#optionalSubjectList .item > div {
+  transform: translateY(-8px);
+}
+/* ===== END ===== */
 
 #commonBookList .arrow,
 #groupSubjectList .arrow,
@@ -1822,6 +1843,182 @@ body.admin-copy-enabled * {
     }
 
   }
+  
+/* =====================================
+   CQ PAGE - তিনটি রঙিন প্রশ্ন কার্ড
+===================================== */
+
+/* ১ - জ্ঞানমূলক: উজ্জ্বল ফিরোজা */
+#cqPage > .option:nth-of-type(2) {
+  background: linear-gradient(120deg, #003f49, #00e0c3);
+  box-shadow: 0 8px 20px rgba(0, 63, 73, 0.25);
+}
+
+/* ২ - অনুধাবনমূলক: উজ্জ্বল গোলাপি */
+#cqPage > .option:nth-of-type(3) {
+  background: linear-gradient(120deg, #72002f, #ff3d91);
+  box-shadow: 0 8px 20px rgba(114, 0, 47, 0.25);
+}
+
+/* ৩ - সৃজনশীল: উজ্জ্বল নীল */
+#cqPage > .option:nth-of-type(4) {
+  background: linear-gradient(120deg, #101e75, #477cff);
+  box-shadow: 0 8px 20px rgba(16, 30, 117, 0.25);
+}
+
+/* কার্ডের শিরোনাম সাদা */
+#cqPage > .option h3,
+#cqPage > .option h3 span {
+  color: #ffffff !important;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.35);
+}
+
+/* কার্ডের বিবরণ সাদা */
+#cqPage > .option p {
+  color: #ffffff !important;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+/* বোর্ড ও কলেজ প্রশ্নের বাটন আগের মতো সাদা */
+#cqPage .chapter-part-btn {
+  background: #ffffff !important;
+  color: #07552f !important;
+  border: 1px solid #ffffff80;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+  /* বোর্ড প্রশ্ন ও উত্তর - নেভি ব্লু */
+#cqPage .chapter-part-btn:first-child {
+  color: #000080 !important;
+                              }
+  /* =========================================
+   DETAILS PAGE - FOUR PREMIUM GRADIENT CARDS
+========================================= */
+
+/* ১ - অনুশীলন মোড: উজ্জ্বল সোনালি */
+#detailsPage > .option:nth-of-type(4) {
+    background: linear-gradient(120deg, #694000, #ffd000) !important;
+    box-shadow: 0 8px 20px rgba(105, 64, 0, 0.25);
+}
+
+/* ২ - পরীক্ষা মোড: উজ্জ্বল বেগুনি */
+#detailsPage > .option:nth-of-type(5) {
+    background: linear-gradient(120deg, #5638e8, #7f95ff) !important;
+    box-shadow: 0 8px 20px rgba(86, 56, 232, 0.25);
+}
+
+/* ৩ - সকল MCQ উত্তর: উজ্জ্বল লাল */
+#detailsPage > .option:nth-of-type(6) {
+    background: linear-gradient(120deg, #d40732, #ed1740) !important;
+    box-shadow: 0 8px 20px rgba(121, 0, 25, 0.30);
+}
+
+/* ৪ - সৃজনশীল প্রশ্ন: অলিভ সবুজ */
+#detailsPage > .option:nth-of-type(7) {
+    background: linear-gradient(120deg, #679436, #A5BE00) !important;
+    box-shadow: 0 8px 20px rgba(103, 148, 54, 0.25);
+}
+
+/* কার্ডের শিরোনাম সাদা */
+#detailsPage > .option h3,
+#detailsPage > .option h3 span {
+    color: #FFFFFF !important;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.25);
+}
+
+/* কার্ডের বিবরণ সাদা */
+#detailsPage > .option p.small {
+    color: #FFFFFF !important;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.25);
+}
+
+/* বাটনের সাদা লেখা কালো */
+#detailsPage > .option button.action {
+    color: #000000 !important;
+  }
+/* চারটি কার্ডের ভিতরের সাদা বাটন ছোট করা */
+#detailsPage > .option button.action {
+    width: 94% !important;
+    margin: 0 auto !important;
+    padding: 13px 10px !important;
+
+    display: block !important;
+    background: #FFFFFF !important;
+    background-image: none !important;
+    color: #000000 !important;
+
+    border: 2px solid rgba(255,255,255,0.9) !important;
+    border-radius: 16px !important;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15) !important;
+}
+
+/* বাটনের ভেতরের আইকন ও লেখা */
+#detailsPage > .option button.action span,
+#detailsPage > .option button.action i {
+    color: #000000 !important;
+  }
+</style>
+
+<style id="water-bubble-click-style">
+.water-click-ripple {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 18px;
+  height: 18px;
+  z-index: 2147483000;
+  pointer-events: none;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(1.5);
+  opacity: 0;
+  background: radial-gradient(
+    circle at 35% 30%,
+    rgba(255,255,255,0.95) 0%,
+    rgba(190,240,255,0.8) 25%,
+    rgba(100,200,255,0.45) 60%,
+    rgba(100,200,255,0.05) 100%
+  );
+  box-shadow:
+    0 0 3px rgba(120,210,255,0.5),
+    inset 0 0 2px rgba(255,255,255,0.7);
+  animation: waterSurfaceWave 300ms ease-out forwards;
+}
+
+@keyframes waterSurfaceWave {
+  0% {
+  transform: translate(-50%, -50%) scale(1.5);
+  opacity: 0;
+}
+20% {
+  opacity: 1;
+}
+100% {
+  transform: translate(-50%, -50%) scale(1.5);
+  opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .water-click-ripple {
+    animation-duration: 3ms;
+  }
+}
+  .book-subject-icon.economics-icon {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  }
+  .book-subject-icon.history-icon {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  }
+  .islam-history-logo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  transform: translateY(-4px);
+  }
 </style>
 </head>
 <body>
@@ -2817,15 +3014,67 @@ animation: premiumLoginGlow 8s ease infinite;
 
     </svg>
 
-    <span>জ্ঞানমূলক প্রশ্ন</span>
+    <span>জ্ঞানমূলক প্রশ্ন ও উত্তর</span>
 
   </h3>
 
-  <p class="small">সংজ্ঞা ও সংক্ষিপ্ত প্রশ্নের উত্তর অনুশীলন করুন।</p>
+  <p class="small">জ্ঞানমূলক প্রশ্ন ও উত্তর পড়ুন।</p>
 
-  <button class="action" onclick="showCQType('knowledge')">
-    জ্ঞানমূলক প্রশ্ন দেখুন
+  <div class="chapter-part-actions">
+
+  <button type="button" class="chapter-part-btn"
+    onclick="showCQType('knowledge','board')">
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         width="23" height="23" viewBox="0 0 64 64"
+         fill="none" aria-hidden="true"
+         style="vertical-align:middle; margin-right:5px;">
+
+      <path d="M32 18C23 11 13 12 6 16V49C15 45 24 46 32 53C40 46 49 45 58 49V16C51 12 41 11 32 18Z"
+            fill="#EAF3FF" stroke="#000080"
+            stroke-width="4" stroke-linejoin="round"/>
+
+      <path d="M32 18V53"
+            stroke="#000080" stroke-width="3"/>
+
+      <path d="M12 24L25 27M52 24L39 27"
+            stroke="#000080" stroke-width="2.5"/>
+
+    </svg>
+
+    বোর্ড প্রশ্ন ও উত্তর
   </button>
+
+  <button type="button" class="chapter-part-btn"
+    onclick="showCQType('knowledge','college')">
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         width="23" height="23" viewBox="0 0 64 64"
+         fill="none" aria-hidden="true"
+         style="vertical-align:middle; margin-right:5px;">
+
+      <path d="M7 25L32 10L57 25H7Z"
+            fill="#087A45" stroke="#07552F"
+            stroke-width="3"/>
+
+      <path d="M12 29H52V52H12Z"
+            fill="#F4FFF5" stroke="#087A45"
+            stroke-width="3"/>
+
+      <path d="M20 32V52M32 32V52M44 32V52"
+            stroke="#087A45" stroke-width="4"/>
+
+      <path d="M8 55H56"
+            stroke="#087A45" stroke-width="4"/>
+
+      <circle cx="32" cy="22" r="5" fill="#F00024"/>
+
+    </svg>
+
+    কলেজ প্রশ্ন ও উত্তর
+  </button>
+
+  </div>
 
 </div>
 
@@ -2917,15 +3166,67 @@ animation: premiumLoginGlow 8s ease infinite;
 
     </svg>
 
-    <span>অনুধাবনমূলক প্রশ্ন</span>
+    <span>অনুধাবনমূলক প্রশ্ন ও উত্তর</span>
 
   </h3>
 
-  <p class="small">অনুধাবনমূলক প্রশ্ন ও ব্যাখ্যাসহ উত্তর পড়ুন।</p>
+  <p class="small">অনুধাবনমূলক প্রশ্ন ও উত্তর পড়ুন।</p>
 
-  <button class="action blue" onclick="showCQType('understanding')">
-    অনুধাবনমূলক প্রশ্ন দেখুন
+  <div class="chapter-part-actions">
+
+  <button type="button" class="chapter-part-btn"
+    onclick="showCQType('understanding','board')">
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         width="23" height="23" viewBox="0 0 64 64"
+         fill="none" aria-hidden="true"
+         style="vertical-align:middle; margin-right:5px;">
+
+      <path d="M32 18C23 11 13 12 6 16V49C15 45 24 46 32 53C40 46 49 45 58 49V16C51 12 41 11 32 18Z"
+            fill="#EAF3FF" stroke="#000080"
+            stroke-width="4" stroke-linejoin="round"/>
+
+      <path d="M32 18V53"
+            stroke="#000080" stroke-width="3"/>
+
+      <path d="M12 24L25 27M52 24L39 27"
+            stroke="#000080" stroke-width="2.5"/>
+
+    </svg>
+
+    বোর্ড প্রশ্ন ও উত্তর
   </button>
+
+  <button type="button" class="chapter-part-btn"
+    onclick="showCQType('understanding','college')">
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         width="23" height="23" viewBox="0 0 64 64"
+         fill="none" aria-hidden="true"
+         style="vertical-align:middle; margin-right:5px;">
+
+      <path d="M7 25L32 10L57 25H7Z"
+            fill="#087A45" stroke="#07552F"
+            stroke-width="3"/>
+
+      <path d="M12 29H52V52H12Z"
+            fill="#F4FFF5" stroke="#087A45"
+            stroke-width="3"/>
+
+      <path d="M20 32V52M32 32V52M44 32V52"
+            stroke="#087A45" stroke-width="4"/>
+
+      <path d="M8 55H56"
+            stroke="#087A45" stroke-width="4"/>
+
+      <circle cx="32" cy="22" r="5" fill="#F00024"/>
+
+    </svg>
+
+    কলেজ প্রশ্ন ও উত্তর
+  </button>
+
+  </div>
 
 </div>
 
@@ -3017,15 +3318,67 @@ animation: premiumLoginGlow 8s ease infinite;
 
     </svg>
 
-    <span>সৃজনশীল প্রশ্ন</span>
+    <span>সৃজনশীল প্রশ্ন ও উত্তর</span>
 
   </h3>
 
-  <p class="small">উদ্দীপকসহ ক, খ, গ ও ঘ প্রশ্নের উত্তর অনুশীলন করুন।</p>
+  <p class="small">উদ্দীপকসহ সৃজনশীল প্রশ্ন ও উত্তর পড়ুন।</p>
 
-  <button class="action orange" onclick="showCQType('creative')">
-    সৃজনশীল প্রশ্ন দেখুন
+  <div class="chapter-part-actions">
+
+  <button type="button" class="chapter-part-btn"
+    onclick="showCQType('creative','board')">
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         width="23" height="23" viewBox="0 0 64 64"
+         fill="none" aria-hidden="true"
+         style="vertical-align:middle; margin-right:5px;">
+
+      <path d="M32 18C23 11 13 12 6 16V49C15 45 24 46 32 53C40 46 49 45 58 49V16C51 12 41 11 32 18Z"
+            fill="#EAF3FF" stroke="#000080"
+            stroke-width="4" stroke-linejoin="round"/>
+
+      <path d="M32 18V53"
+            stroke="#000080" stroke-width="3"/>
+
+      <path d="M12 24L25 27M52 24L39 27"
+            stroke="#000080" stroke-width="2.5"/>
+
+    </svg>
+
+    বোর্ড প্রশ্ন ও উত্তর
   </button>
+
+  <button type="button" class="chapter-part-btn"
+    onclick="showCQType('creative','college')">
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         width="23" height="23" viewBox="0 0 64 64"
+         fill="none" aria-hidden="true"
+         style="vertical-align:middle; margin-right:5px;">
+
+      <path d="M7 25L32 10L57 25H7Z"
+            fill="#087A45" stroke="#07552F"
+            stroke-width="3"/>
+
+      <path d="M12 29H52V52H12Z"
+            fill="#F4FFF5" stroke="#087A45"
+            stroke-width="3"/>
+
+      <path d="M20 32V52M32 32V52M44 32V52"
+            stroke="#087A45" stroke-width="4"/>
+
+      <path d="M8 55H56"
+            stroke="#087A45" stroke-width="4"/>
+
+      <circle cx="32" cy="22" r="5" fill="#F00024"/>
+
+    </svg>
+
+    কলেজ প্রশ্ন ও উত্তর
+  </button>
+
+  </div>
 
 </div>
 </div>
@@ -92800,6 +93153,602 @@ XY = (31.E)₁₆ = 110001.111000
     ∴ ইমনের তিনটি বিষয়ে মোট প্রাপ্ত নম্বর বাইনারিতে (11111100)₂
     <br><br>
   `
+},
+{
+  title: "সৃজনশীল প্রশ্ন ২২",
+  board: "Dhaka - 2024",
+
+  stimulus: `
+    Y = (A + B)(A + B̅)(A̅ + C)
+  `,
+
+  aQuestion: `ক. ASCII কী?`,
+
+  bQuestion: `খ. বিয়োগের কাজ যোগের মাধ্যমে করা সম্ভব—ব্যাখ্যা কর।`,
+
+  cQuestion: `গ. উদ্দীপকে প্রদত্ত লজিক ফাংশনটির সত্যক সারণি তৈরি কর।`,
+
+  dQuestion: `ঘ. "Y-কে বুলিয়ান অ্যালজেবরার সাহায্যে সরলীকরণ করার ফলে বর্তনী বাস্তবায়ন সহজ হয়েছে"—বিশ্লেষণপূর্বক উক্তিটির সত্যতা যাচাই কর।`,
+
+  aAnswer: `
+    ASCII হলো একটি বহুল প্রচলিত 7 বিট কোড।
+    <br>
+    ASCII এর পূর্ণনাম American Standard Code for Information Interchange।
+    <br><br>
+  `,
+
+  bAnswer: `
+    বিয়োগের কাজ যোগের মাধ্যমে করা সম্ভব। 2 এর পরিপূরক গঠনে যোগ ও বিয়োগের জন্য একই বর্তনী ব্যবহার করা যায়। বাইনারি সংখ্যার 1 এর পরিপূরকের সাথে 1 যোগ করলে 2 এর পরিপূরক পাওয়া যায়। এক্ষেত্রে যেকোনো ধনাত্মক সংখ্যার ঋণাত্মক মান বের করার জন্য ঐ সংখ্যার 2 এর পরিপূরক তৈরি করে সমকক্ষ 8 টি বাইনারি সংখ্যার সমান করতে হবে। অতঃপর সংখ্যাদ্বয়ের চূড়ান্ত অবস্থা যোগ করে ফলাফল নির্ণয় করা হয়।
+    <br><br>
+  `,
+
+  cAnswer: `
+    উদ্দীপকে প্রদত্ত লজিক ফাংশনটির সত্যক সারণি নিচে দেখানো হলো—
+    <br><br>
+    <img src="https://github.com/user-attachments/assets/6ff80814-e255-41cd-b70c-cf796211d731"
+         style="width:100%;height:auto;display:block;">
+    <br><br>
+  `,
+
+  dAnswer: `
+  উদ্দীপকে Y-কে বুলিয়ান অ্যালজেবরার সাহায্যে সরলীকরণ করার ফলে বর্তনী বাস্তবায়ন সহজ হয়েছে। নিচে উক্তিটির সত্যতা যাচাই করা হলো-
+
+  <br><br>
+  Y = (A + B)(A + B̅)(A̅ + C)
+
+  <br><br>
+  = (AA + AB̅ + AB + BB̅)(A̅ + C)
+
+  <br><br>
+  = (A + AB̅ + AB + 0)(A̅ + C)
+  <span style="float:right;">[∵ AA = A</span>
+  <br>
+  <span style="float:right;">∵ BB̅ = 0]</span>
+  <br><br>
+
+  = (A + AB̅ + AB)(A̅ + C)
+
+  <br><br>
+  = A A̅ + A A̅B̅ + A A̅B + AC + AB̅C + ABC
+
+  <br><br>
+  = 0 + 0 + 0 + AC + AB̅C + ABC
+  <span style="float:right;">[∵ A A̅ = 0]</span>
+
+  <br><br>
+  = AC + AB̅C + ABC
+
+  <br><br>
+  = AC + AC(B̅ + B)
+
+  <br><br>
+  = AC + AC
+  <span style="float:right;">[∵ B̅ + B = 1]</span>
+
+  <br><br>
+  = ∴ Y = AC
+  <span style="float:right;">[∵ A + A = A]</span>
+
+  <br><br>
+   Y-এর সরলীকৃত মান থেকে দেখা যাচ্ছে যে, বুলিয়ান অ্যালজেবরার সাহায্যে সরলীকরণ করার ফলে বর্তনী বাস্তবায়ন করা সহজ হয়েছে। বর্তনীটি হলো—
+
+  <br><br>
+  <img src="https://github.com/user-attachments/assets/7ca13446-4356-4625-922e-a2ddf19f9ced"
+       style="width:100%;height:auto;display:block;">
+
+  <br><br>
+`
+},
+{
+  title: "সৃজনশীল প্রশ্ন ২৩",
+  board: "Rajshahi - 2024",
+
+  stimulus: `
+    P = (36)₈ এবং Q = (2F)₁₆
+  `,
+
+  aQuestion: `ক. কোড কী?`,
+
+  bQuestion: `খ. 11 + 1 = 100 হতে পারে- ব্যাখ্যা কর।`,
+
+  cQuestion: `গ. P ও Q এর মানকে দশমিক সংখ্যা পদ্ধতিতে প্রকাশ কর।`,
+
+  dQuestion: `ঘ. (P - Q) গাণিতিক প্রক্রিয়াটি যোগের মাধ্যমে করা যায়— গাণিতিক বিশ্লেষণ কর।`,
+
+  aAnswer: `
+    কম্পিউটারে বর্ণ, অক্ষর, শব্দ বা চিহ্নকে বাইনারিতে রূপান্তর করার প্রক্রিয়াই হচ্ছে কোড।
+    <br><br>
+  `,
+
+  bAnswer: `
+    11 + 1 = 100 হতে পারে। কারণ এটি বাইনারি সংখ্যার যোগ। বাইনারিতে শুধুমাত্র 0 ও 1 দুটি সংখ্যা রয়েছে। বাইনারি যোগের ক্ষেত্রে 1 + 1 = 0 হয় এবং ক্যারি 1 থাকে যা পরবর্তী সংখ্যা 1 এর সাথে যোগ হয়ে 0 হবে এবং ক্যারি 1 সামনে বসবে। নিচে যোগটি দেখানো হলো—
+    <br><br>
+    <img src="https://github.com/user-attachments/assets/2c14fe4d-b0a5-4c82-adeb-f6ebb24f3727"
+         style="width:100%;height:auto;display:block;">
+    <br><br>
+  `,
+
+  cAnswer: `
+    P ও Q এর মান দশমিক সংখ্যা পদ্ধতিতে প্রকাশ করা হলো—
+
+    <br><br>
+    P = (36)₈ = (?)₁₀
+    <br><br>
+    ∴ (36)₈ = 3 × 8¹ + 6 × 8⁰
+    <br>
+    = 3 × 8 + 6 × 1
+    <br>
+    = 24 + 6
+    <br>
+    = 30
+    <br><br>
+    ∴ (36)₈ = (30)₁₀
+    <br><br>
+    Q = (2F)₁₆ = (?)₁₀
+    <br><br>
+    ∴ (2F)₁₆ = 2 × 16¹ + F(15) × 16⁰
+    <br>
+    = 2 × 16 + 15 × 1
+    <br>
+    = 32 + 15
+    <br>
+    = 47
+    <br><br>
+    ∴ (2F)₁₆ = (47)₁₀
+    <br><br>
+    ∴ P ও Q এর মান দশমিক সংখ্যা পদ্ধতিতে যথাক্রমে (30)₁₀ ও (47)₁₀।
+    <br><br>
+  `,
+
+  dAnswer: `
+    (P - Q) গাণিতিক প্রক্রিয়াটি যোগের মাধ্যমে অর্থাৎ ২'এর পরিপূরক পদ্ধতিতে করা যায়। নিচে তা গাণিতিকভাবে বিশ্লেষণ করা হলো—
+
+    <br><br>
+    P = (36)₈ = (30)₁₀ [গ নং হতে পাই]
+    <br>
+    Q = (2F)₁₆ = (47)₁₀ [গ নং হতে পাই]
+    <br><br>
+    ∴ (P - Q) = (30)₁₀ - (47)₁₀
+    <br><br>
+    প্রথমে দশমিক সংখ্যাগুলোকে বাইনারিতে রূপান্তর করি—
+    <br><br>
+    (30)₁₀ = (?)₂
+    <br>
+    <img src="https://github.com/user-attachments/assets/4dbddeff-c44b-46d2-846e-1b7d0d914fb4"
+         style="width:100%;height:auto;display:block;">
+    <br>
+    ∴ (30)₁₀ = (11110)₂ = (00011110)₂ [৮ বিট রেজিস্টারে]
+    <br><br>
+    (47)₁₀ = (?)₂
+    <br>
+    <img src="https://github.com/user-attachments/assets/1fae7fd3-8835-45a9-9276-b501226c89c8"
+         style="width:100%;height:auto;display:block;">
+    <br>
+    ∴ (47)₁₀ = (101111)₂ = (00101111)₂ [৮ বিট রেজিস্টারে]
+    <br><br>
+        এখন,
+    <br><br>
+
+    <div style="width:100%; overflow-x:auto;">
+      <table style="width:100%; border-collapse:collapse; font-family:monospace; font-size:16px; color:inherit;">
+        <tr>
+          <td style="padding:5px 2px; white-space:nowrap;">(47)₁₀ =</td>
+          <td style="padding:5px 2px; text-align:right; white-space:nowrap;">00101111</td>
+        </tr>
+        <tr>
+          <td style="padding:5px 2px;">১ এর পরিপূরক</td>
+          <td style="padding:5px 2px; text-align:right;">11010000</td>
+        </tr>
+        <tr>
+          <td style="padding:5px 2px;">১ যোগ</td>
+          <td style="padding:5px 2px; text-align:right;">1</td>
+        </tr>
+        <tr>
+          <td colspan="2" style="border-top:2px solid currentColor; padding:5px 0;"></td>
+        </tr>
+        <tr>
+          <td style="padding:5px 2px; white-space:nowrap;">২ এর পরিপূরক (-47)₁₀ =</td>
+          <td style="padding:5px 2px; text-align:right; white-space:nowrap;">11010001</td>
+        </tr>
+      </table>
+
+      <table style="width:100%; border-collapse:collapse; font-family:monospace; font-size:16px; color:inherit; margin-top:8px;">
+        <tr>
+          <td style="padding:5px 2px;">(30)₁₀ =</td>
+          <td style="padding:5px 2px; text-align:right;">00011110</td>
+        </tr>
+        <tr>
+          <td style="padding:5px 2px;">(-47)₁₀ =</td>
+          <td style="padding:5px 2px; text-align:right;">11010001</td>
+        </tr>
+        <tr>
+          <td colspan="2" style="border-top:2px solid currentColor; padding:5px 0;"></td>
+        </tr>
+        <tr>
+          <td style="padding:5px 2px;">যোগফল (-17)₁₀ =</td>
+          <td style="padding:5px 2px; text-align:right;">11101111</td>
+        </tr>
+      </table>
+    </div>
+
+    <br>
+    ∴ (P - Q) এর মান (-17)₁₀ = (11101111)₂।
+    <br><br>
+    `
+},
+{
+  title: "সৃজনশীল প্রশ্ন ২৪",
+  board: "Rajshahi - 2024",
+
+  stimulus: `
+    <img src="https://github.com/user-attachments/assets/1cb355be-23bd-44d6-ab36-b7ea5a640be8"
+         style="width:100%;height:auto;display:block;">
+  `,
+
+  aQuestion: `ক. সত্যক সারণি কী?`,
+
+  bQuestion: `খ. 2) A(A + A) = A ব্যাখ্যা কর।`,
+
+  cQuestion: `গ. K-এর মান লেখ এবং সরল কর।`,
+
+  dQuestion: `ঘ. উদ্দীপকের চিত্র-১ এ নির্দেশিত গেইটটি দিয়ে XOR এর সমতুল্য সার্কিট বাস্তবায়ন কর।`,
+
+  aAnswer: `
+    একটি বিশেষ প্রক্রিয়ায় কোন ইনপুটের জন্য কোন আউটপুট পাওয়া যায় সেটি যদি একটি সারণি বা টেবিল দিয়ে পুরোপুরিভাবে প্রকাশ করা হয় সেটি হচ্ছে সত্যক সারণি বা ট্রুথ টেবিল।
+    <br><br>
+  `,
+
+  bAnswer: `
+    বুলিয়ান অ্যালজেবরায় A(A + A) = A সম্পর্কটি আইডেমপোটেন্ট উপপাদ্য (Idempotent Law) এর মাধ্যমে প্রমাণ করা যায়। আইডেমপোটেন্ট উপপাদ্য অনুসারে, A + A = A এবং A · A = A।
+
+    <br><br>
+    বামপক্ষ = A(A + A)
+    <br>
+    = A · A [∵ A + A = A]
+    <br>
+    = A [∵ A · A = A]
+    <br>
+    = ডানপক্ষ
+
+    <br><br>
+    সত্যক সারণির মাধ্যমে যাচাই:
+    <br><br>
+    <table style="width:100%;border-collapse:collapse;text-align:center;">
+      <tr>
+        <th style="border:1px solid;padding:6px;">A</th>
+        <th style="border:1px solid;padding:6px;">A + A</th>
+        <th style="border:1px solid;padding:6px;">A(A + A)</th>
+      </tr>
+      <tr>
+        <td style="border:1px solid;padding:6px;">0</td>
+        <td style="border:1px solid;padding:6px;">0</td>
+        <td style="border:1px solid;padding:6px;">0</td>
+      </tr>
+      <tr>
+        <td style="border:1px solid;padding:6px;">1</td>
+        <td style="border:1px solid;padding:6px;">1</td>
+        <td style="border:1px solid;padding:6px;">1</td>
+      </tr>
+    </table>
+
+    <br>
+    সারণিতে দেখা যায়, A এর মান 0 হলে A(A + A) এর মান 0 এবং A এর মান 1 হলে A(A + A) এর মান 1। অর্থাৎ A(A + A) এর মান সর্বসময় A এর মানের সমান।
+
+    <br><br>
+    ∴ A(A + A) = A (প্রমাণিত)
+    <br><br>
+  `,
+
+  cAnswer: `
+    সত্যক সারণি-১ এ আউটপুট K = 1 হয় তিনটি ক্ষেত্রে—
+
+    <br><br>
+    X = 0, Y = 0 হলে → X̅Y̅
+    <br>
+    X = 1, Y = 0 হলে → XY̅
+    <br>
+    X = 1, Y = 1 হলে → XY
+
+    <br><br>
+    ∴ K = X̅Y̅ + XY̅ + XY
+
+    <br><br>
+    সরলীকরণ:
+    <br>
+    K = Y̅(X̅ + X) + XY
+    <br>
+    = Y̅ · 1 + XY [∵ X̅ + X = 1]
+    <br>
+    = Y̅ + XY
+    <br>
+    = (Y̅ + X)(Y̅ + Y) [বিভাজন উপপাদ্য]
+    <br>
+    = (Y̅ + X) · 1 [∵ Y̅ + Y = 1]
+    <br>
+    = X + Y̅
+
+    <br><br>
+    ∴ K এর সরলীকৃত মান = X + Y̅
+    <br><br>
+  `,
+
+  dAnswer: `
+    উদ্দীপকের চিত্র-১ এ নির্দেশিত গেইটটি হলো NOR গেইট। NOR গেইট দিয়ে XOR এর সমতুল্য সার্কিট নিচে বাস্তবায়ন করে দেখানো হলো—
+
+    <br><br>
+    আমরা জানি, XOR গেইটের সমীকরণ,
+    <br><br>
+    <img src="https://github.com/user-attachments/assets/d51c9cd0-47a8-4dd8-b5d3-0b949388f132"
+         style="width:100%;height:auto;display:block;">
+
+    <br><br>
+    অতএব, NOR গেইটের সাহায্যে XOR গেইটের সমতুল্য সার্কিট বাস্তবায়ন করা সম্ভব।
+    <br><br>
+  `
+},
+{
+  title: "সৃজনশীল প্রশ্ন ২৫",
+  board: "Jessore - 2024",
+
+  stimulus: `
+    (i) (1 A5)₁₆,
+    <br>
+    (ii) (65)₈,
+    <br>
+    (iii) (11010)₂
+  `,
+
+  aQuestion: `ক. অ্যাসকি কোড কী?`,
+
+  bQuestion: `খ. 10 + 10 = 100 সম্ভব কী? দেখাও।`,
+
+  cQuestion: `গ. উদ্দীপকে (i) ও (ii) এর যোগফল বাইনারিতে প্রকাশ কর।`,
+
+  dQuestion: `ঘ. উদ্দীপকে (ii) ও (iii) এর মানের পার্থক্য যোগের মাধ্যমে বের করা সম্ভব— দেখাও।`,
+
+  aAnswer: `
+    ASCII একটি বহুল প্রচলিত 7 বিট কোড। ASCII এর পূর্ণনাম American Standard Code for Information Interchange।
+    <br><br>
+  `,
+
+  bAnswer: `
+    বাইনারি সংখ্যা পদ্ধতিতে 10 + 10 = 100 সম্ভব।
+    <br>
+    কারণ, এই সংখ্যা পদ্ধতিতে দুটি অঙ্ক 0 ও 1 ব্যবহার করা হয়।
+    <br>
+    বাইনারি পদ্ধতিতে যোগের নিয়ম অনুযায়ী, 0+0 = 0 এবং 1+1 = 0, হাতে 1 এখন,
+    <br><br>
+    10₂ + 10₂ = 100₂
+    <br><br>
+  `,
+
+  cAnswer: `
+  (i) ও (ii) এর যোগফল বাইনারিতে প্রকাশ করতে প্রথমে সংখ্যা দুটিকে বাইনারিতে রূপান্তর করতে হবে।
+
+  <br><br>
+  (1 A5)₁₆ = (?)₂
+
+  <br><br>
+  এখন,
+  <br><br>
+
+  <div style="width:100%; overflow-x:auto;">
+    <table style="
+      width:100%;
+      border-collapse:collapse;
+      table-layout:fixed;
+      font-family:monospace;
+      font-size:17px;
+      color:inherit;
+      text-align:center;
+      line-height:1.7;
+    ">
+      <colgroup>
+        <col style="width:25%;">
+        <col style="width:12%;">
+        <col style="width:12%;">
+        <col style="width:12%;">
+        <col style="width:39%;">
+      </colgroup>
+      <tr>
+        <td style="white-space:nowrap;">(1 A5)₁₆ =</td>
+        <td>0001</td>
+        <td>1010</td>
+        <td>0101</td>
+        <td style="white-space:nowrap;">= 000110100101</td>
+      </tr>
+      <tr>
+        <td></td>
+        <td>1</td>
+        <td>A</td>
+        <td>5</td>
+        <td></td>
+      </tr>
+    </table>
+  </div>
+
+  <br>
+  ∴ (1 A5)₁₆ = (000110100101)₂
+
+  <br><br>
+  (65)₈ = (?)₂
+
+  <br><br>
+  এখন,
+  <br><br>
+
+  <div style="width:100%; overflow-x:auto;">
+    <table style="
+      width:100%;
+      border-collapse:collapse;
+      table-layout:fixed;
+      font-family:monospace;
+      font-size:19px;
+      color:inherit;
+      text-align:center;
+      line-height:1.7;
+    ">
+      <colgroup>
+        <col style="width:28%;">
+        <col style="width:18%;">
+        <col style="width:18%;">
+        <col style="width:36%;">
+      </colgroup>
+      <tr>
+        <td style="white-space:nowrap;">(65)₈ =</td>
+        <td>110</td>
+        <td>101</td>
+        <td style="white-space:nowrap;">= 110101</td>
+      </tr>
+      <tr>
+        <td></td>
+        <td>6</td>
+        <td>5</td>
+        <td></td>
+      </tr>
+    </table>
+  </div>
+
+  <br>
+  ∴ (65)₈ = (110101)₂
+
+  <br><br>
+  (i) ও (ii) এর যোগফল
+
+  <br><br>
+  <div style="width:100%;overflow-x:auto;">
+    <table style="width:100%;border-collapse:collapse;font-family:monospace;font-size:19px;color:inherit;">
+      <tr>
+        <td style="width:25%;padding:5px 2px;"></td>
+        <td style="padding:5px 4px;text-align:right;white-space:nowrap;">110100101</td>
+      </tr>
+      <tr>
+        <td style="padding:5px 2px;text-align:center;">(+)</td>
+        <td style="padding:5px 4px;text-align:right;white-space:nowrap;border-bottom:2px solid currentColor;">110101</td>
+      </tr>
+      <tr>
+        <td style="padding:7px 2px;"></td>
+        <td style="padding:7px 4px;text-align:right;white-space:nowrap;font-weight:bold;">111011010</td>
+      </tr>
+    </table>
+  </div>
+
+  <br>
+  ∴ (i) ও (ii) এর যোগফল বাইনারিতে (111011010)₂।
+  <br><br>
+`,
+
+  dAnswer: `
+    (ii) ও (iii) এর মানের পার্থক্য 2-এর পরিপূরকের সাহায্যে যোগের মাধ্যমে নির্ণয় করা সম্ভব। নিচে দেখানো হলো—
+
+    <br><br>
+    (ii) এর মান (65)₈ = (?)₁₀
+    <br>
+    (65)₈ = 6 × 8¹ + 5 × 8⁰
+    <br>
+    = 6 × 8 + 5 × 1
+    <br>
+    = 48 + 5
+    <br>
+    = (53)₁₀
+
+    <br><br>
+    এখন, (53)₁₀ = (?)₂
+    <br>
+    <img src="https://github.com/user-attachments/assets/28801f1c-0ab5-4110-880f-57e26cf61dc8"
+         style="width:100%;height:auto;display:block;">
+    <br>
+    ∴ (53)₁₀ = (110101)₂
+
+    <br><br>
+    (iii) এর মান (11010)₂ = (26)₁₀
+
+    <br><br>
+    এখন, 26₁₀ এর 2-এর পরিপূরক নির্ণয় করি—
+
+    <div style="width:100%; overflow-x:auto;">
+  <table style="
+    width:100%;
+    border-collapse:collapse;
+    font-family:monospace;
+    font-size:17px;
+    color:inherit;
+    line-height:1.8;
+  ">
+    <colgroup>
+      <col style="width:43%;">
+      <col style="width:5%;">
+      <col style="width:32%;">
+      <col style="width:20%;">
+    </colgroup>
+
+    <tr>
+      <td style="white-space:nowrap;">এখন, 26₁₀</td>
+      <td>=</td>
+      <td style="white-space:nowrap;">00011010</td>
+      <td style="white-space:nowrap;">[৮ বিট রেজিস্টারে]</td>
+    </tr>
+
+    <tr>
+      <td style="padding-left:25px;white-space:nowrap;">১ এর পরিপূরক</td>
+      <td>=</td>
+      <td style="white-space:nowrap;">11100101</td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td style="padding-left:25px;">১ যোগ</td>
+      <td></td>
+      <td style="text-align:right;padding-right:12px;">1</td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td colspan="4" style="border-bottom:2px solid currentColor;height:8px;"></td>
+    </tr>
+
+    <tr>
+      <td style="white-space:nowrap;">২ এর পরিপূরক (−26)₁₀</td>
+      <td>=</td>
+      <td style="white-space:nowrap;">11100110</td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td style="text-align:right;white-space:nowrap;">∴ (53)₁₀</td>
+      <td>=</td>
+      <td style="white-space:nowrap;">00110101</td>
+      <td style="white-space:nowrap;">[৮ বিট রেজিস্টারে]</td>
+    </tr>
+
+    <tr>
+      <td style="text-align:right;white-space:nowrap;">(−26)₁₀</td>
+      <td>=</td>
+      <td style="white-space:nowrap;">11100110</td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td colspan="4" style="border-bottom:2px solid currentColor;height:8px;"></td>
+    </tr>
+
+    <tr>
+      <td style="white-space:nowrap;font-weight:bold;">যোগফল = (27)₁₀</td>
+      <td>=</td>
+      <td colspan="2" style="white-space:nowrap;font-weight:bold;">
+        <span style="display:inline-block;border:2px solid currentColor;padding:0px 7px;margin-right:3px;">1</span>00011011
+      </td>
+    </tr>
+  </table>
+</div>
+<br><br>
+    যোগফলের নবম বিট [1] অংশটি ওভারফ্লো হিসেবে চলে এসেছে। তাই এটি বিবেচনা করা হয় না।
+
+    <br><br>
+    (ii) ও (iii) এর মানের পার্থক্য 2-এর পরিপূরকের সাহায্যে যোগের মাধ্যমে নির্ণয় করা সম্ভব এবং ফলাফল হবে (11011)₂ বা (27)₁₀।
+
+    <br><br>
+  `
 }
 
 ],
@@ -104359,6 +105308,64 @@ dQuestion: `ঘ. উপরের অনুচ্ছেদের ‘লক্ষ 
 ]
   
 };
+
+// ===============================
+// কলেজ জ্ঞানমূলক প্রশ্ন ব্যাংক
+// ===============================
+
+const collegeKnowledgeBank = {
+
+  "তথ্য ও যোগাযোগ প্রযুক্তি|তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত": [
+
+    {
+      q: "তথ্য ও যোগাযোগ প্রযুক্তি কী?",
+      a: "তথ্য সংগ্রহ, সংরক্ষণ, প্রক্রিয়াকরণ ও আদান-প্রদানের প্রযুক্তিকে তথ্য ও যোগাযোগ প্রযুক্তি বলে।"
+    }
+
+  ]
+
+
+};
+
+
+// ===============================
+// কলেজ অনুধাবনমূলক প্রশ্ন ব্যাংক
+// ===============================
+
+const collegeUnderstandingBank = {
+
+  // উদাহরণ:
+  // "তথ্য ও যোগাযোগ প্রযুক্তি|তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত": [
+  //   { q: "প্রশ্ন লিখবে", a: "উত্তর লিখবে" }
+  // ]
+
+};
+
+
+// ===============================
+// কলেজ সৃজনশীল প্রশ্ন ব্যাংক
+// ===============================
+
+const collegeCreativeBank = {
+
+  // উদাহরণ:
+  // "তথ্য ও যোগাযোগ প্রযুক্তি|তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত": [
+  //   {
+  //     title: "প্রশ্নের শিরোনাম",
+  //     board: "কলেজের নাম",
+  //     stimulus: "উদ্দীপক লিখবে",
+  //     aQuestion: "ক নম্বর প্রশ্ন",
+  //     bQuestion: "খ নম্বর প্রশ্ন",
+  //     cQuestion: "গ নম্বর প্রশ্ন",
+  //     dQuestion: "ঘ নম্বর প্রশ্ন",
+  //     aAnswer: "ক নম্বর উত্তর",
+  //     bAnswer: "খ নম্বর উত্তর",
+  //     cAnswer: "গ নম্বর উত্তর",
+  //     dAnswer: "ঘ নম্বর উত্তর"
+  //   }
+  // ]
+
+};
   
 let selectedStream="";
 let selectedSubject=null;
@@ -104383,9 +105390,46 @@ const pages=[
 "termsPage",
 ];
 
-
 let appLoadingTimer = null;
 
+// ADMIN PANEL OPEN SYSTEM
+let previousAdminPage = "homePage";
+
+window.showAdminPanel = function() {
+
+  if (!window.isAdminUser || !window.isAdminUser()) {
+    alert("তোমার Admin অনুমতি নেই!");
+    return;
+  }
+
+  previousAdminPage = pages.find(p => {
+    const page = document.getElementById(p);
+    return page && !page.classList.contains("hidden");
+  }) || "homePage";
+
+  pages.forEach(p => {
+    document.getElementById(p)?.classList.add("hidden");
+  });
+
+  document.getElementById("profilePage")?.classList.add("hidden");
+
+  const adminPage = document.getElementById("adminPage");
+
+  if (!adminPage) {
+    alert("Admin Page পাওয়া যায়নি!");
+    return;
+  }
+
+  adminPage.classList.remove("hidden");
+
+  history.pushState({appPage:"adminPage"}, "", location.href);
+
+  window.scrollTo(0, 0);
+
+  if (typeof window.loadAdminQuestionList === "function") {
+    window.loadAdminQuestionList();
+  }
+};
 
 // প্রথম পেজের History তৈরি
 const firstPage = pages.find(p =>
@@ -104452,11 +105496,18 @@ function showPage(id, addHistory = true){
   pages.forEach(p=>{
     document.getElementById(p).classList.toggle("hidden",p!==id);
   });
+
+  // অন্য পেজে গেলে Admin Panel বন্ধ হবে
+  if(id !== "adminPage"){
+    document.getElementById("adminPage")?.classList.add("hidden");
+  }
+
   const supportButton = document.querySelector(".whatsapp-support");
 
-if (supportButton) {
-  supportButton.style.display = "flex";
-}
+  if (supportButton) {
+    supportButton.style.display = "flex";
+  }
+
   window.scrollTo(0,0);
 }
 
@@ -104606,9 +105657,77 @@ item.style.setProperty(
   `linear-gradient(145deg, ${subjectColors[0]} 0%, ${subjectColors[1]} 45%, ${subjectColors[2]} 100%)`,
   "important"
 );
-item.innerHTML=`<div><h3>${sub.name}</h3>
-<p>${sub.books.length}টি বই · ১ম ও ২য় পত্র</p></div>
-<span class="arrow">›</span>`;
+// ===== গ্রুপের বিষয়ের লোগো =====
+const groupSubjectIcon = sub.name === "পৌরনীতি ও সুশাসন"
+  ? `<img
+      src="https://github.com/user-attachments/assets/ab4594c7-7657-4367-becb-07eba74a11eb"
+      class="book-subject-icon"
+      alt="পৌরনীতি ও সুশাসন"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+
+ : sub.name === "অর্থনীতি"
+  ? `<img
+      src="https://github.com/user-attachments/assets/5a921668-7215-40a9-8ac6-97887a0326de"
+      class="book-subject-icon economics-icon"
+      alt="অর্থনীতি"
+      loading="eager"
+      decoding="async"
+      width="85"
+      height="85">`
+
+ : sub.name === "ইতিহাস"
+  ? `<img
+      src="https://github.com/user-attachments/assets/e5630a5d-055e-4340-beb0-afeb07890e12"
+      class="book-subject-icon history-icon"
+      alt="ইতিহাস"
+      loading="eager"
+      decoding="async"
+      width="90"
+      height="90">`
+      
+ : sub.name === "ইসলামের ইতিহাস ও সংস্কৃতি"
+  ? `<img
+      src="https://github.com/user-attachments/assets/bbf02e30-bc7e-4870-acbf-86b0243a42e7"
+      class="islam-history-logo"
+      alt="ইসলামের ইতিহাস ও সংস্কৃতি"
+      loading="eager"
+      decoding="async"
+      width="85"
+      height="85">`
+
+ : sub.name === "ভূগোল"
+  ? `<img
+      src="https://github.com/user-attachments/assets/bd168903-6af8-4835-9553-b32123216ce7"
+      class="book-subject-icon"
+      alt="ভূগোল"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+      
+    
+  : "";
+
+// ===== ঐচ্ছিক বিষয়ের লোগো =====
+const optionalSubjectIcon = "";
+
+// ===== চূড়ান্ত লোগো =====
+const finalSubjectIcon =
+  container === "optionalSubjectList"
+    ? optionalSubjectIcon
+    : groupSubjectIcon;
+
+item.innerHTML=`
+  <div>
+    ${finalSubjectIcon}
+    <h3>${sub.name}</h3>
+    <p>${sub.books.length}টি বই · ১ম ও ২য় পত্র</p>
+  </div>
+  <span class="arrow">›</span>
+`;
 item.onclick=()=>openBooks(sub);
 list.appendChild(item);
 });
@@ -104625,10 +105744,84 @@ commonBooks.forEach(b=>{
 const item=document.createElement("div");
 item.className="item common-book";
 item.style.setProperty("--color","#087a42");
-item.innerHTML=`<div><h3>${b.name}</h3>
-<p>আবশ্যিক বই · ${b.chapters.length}টি অধ্যায়/টপিক</p></div>
+
+const bookIcon = b.name === "তথ্য ও যোগাযোগ প্রযুক্তি"
+? `<img
+    src="https://github.com/user-attachments/assets/5a0d908d-308a-4b03-9276-c0a212b6b666"
+    class="book-subject-icon"
+    style="transform: translateY(10px);"
+    alt="তথ্য ও যোগাযোগ প্রযুক্তি"
+    loading="eager"
+    fetchpriority="high"
+    decoding="async"
+    width="110"
+    height="110">`
+
+: b.name === "বাংলা প্রথম পত্র"
+
+? `<img
+  src="https://github.com/user-attachments/assets/89d53cf2-6db2-4d52-9385-2ccec2d61356"
+  class="book-subject-icon"
+  alt="Bangla 1st Paper"
+  loading="eager"
+  fetchpriority="high"
+  decoding="async"
+  width="110"
+  height="110">`
+
+: b.name === "বাংলা দ্বিতীয় পত্র"
+
+? `<img
+  src="https://github.com/user-attachments/assets/912aae1e-00fd-40e5-a8cc-ef4513caf31d"
+  class="book-subject-icon"
+  alt="Bangla 2nd Paper"
+  loading="eager"
+  fetchpriority="high"
+  decoding="async"
+  width="110"
+  height="110">`
+
+: b.name === "English 1st Paper"
+
+? `<img
+  src="https://github.com/user-attachments/assets/b7f79645-7f0e-4729-a743-dd17468f7605"
+  class="book-subject-icon"
+  alt="English 1st Paper"
+  loading="eager"
+  fetchpriority="high"
+  decoding="async"
+  width="110"
+  height="110">`
+
+: b.name === "English 2nd Paper"
+
+? `<img
+  src="https://github.com/user-attachments/assets/c99ebc0f-1525-4e8e-b125-d08350baaa6a"
+  class="book-subject-icon"
+  alt="English 2nd Paper"
+  loading="eager"
+  fetchpriority="high"
+  decoding="async"
+  width="110"
+  height="110">`
+: "";
+
+const finalSubjectIcon = bookIcon;
+
+const unitName = b.name === "তথ্য ও যোগাযোগ প্রযুক্তি"
+                 ? "অধ্যায়"
+                 : "টপিক";
+
+item.innerHTML=`
+<div>
+${finalSubjectIcon}
+<h3>${b.name}</h3>
+<p>আবশ্যিক বই · ${b.chapters.length}টি ${unitName}</p>
+</div>
 <span class="arrow">›</span>`;
+
 item.onclick=()=>openBook(b,true);
+
 common.appendChild(item);
 });
 
@@ -105237,8 +106430,8 @@ function openBanglaCategory(category){
       "English 2nd Paper"
     ];
 
-    if(specialBooks.includes(selectedBook)){
-
+    if(specialBooks.includes(selectedBook) || selectedBook === "বাংলা প্রথম পত্র"){
+    
       // শুধু তিনটি বিশেষ বইয়ের জন্য দুটি বাটন
 item.innerHTML = `<div class="chapter-card-main">
   <h3>${heading}</h3>
@@ -106016,30 +107209,168 @@ async function startTest(full){
   }
 
 function renderTest(){
-  const area=document.getElementById("testQuestions");
+  const area = document.getElementById("testQuestions");
 
-  const html=activeQuestions.map((q,i)=>{
-    const options=q.options.map((o,j)=>`
-      <label class="choice">
-        <input type="radio" name="q${i}" value="${j}"
-          onchange="saveAnswer(${i},${j})">
-        ${String.fromCharCode(65+j)}. ${o}
-      </label>
-    `).join("");
+  // পরীক্ষার প্রশ্নগুলো ২০টি করে লোড
+  renderMCQInBatches(
+    area,
+    activeQuestions,
+    (q, i) => {
 
-    return `
-      <div class="question">
-        <h3>${i+1}. ${q.q}</h3>
-        ${options}
-      </div>
-    `;
-  }).join("");
+      const options = q.options.map((o, j) => `
+        <label class="choice">
+          <input type="radio" name="q${i}" value="${j}"
+            onchange="saveAnswer(${i},${j})">
+          ${String.fromCharCode(65+j)}. ${o}
+        </label>
+      `).join("");
 
-  area.innerHTML=html;
+      return `
+        <div class="question">
+          <h3>${i+1}. ${q.q}</h3>
+          ${options}
+        </div>
+      `;
+    }
+  );
 }
 
 practiceSelections = {};
 practiceRevealAll = false;
+
+let mcqBatchObserver = null;
+const MCQ_BATCH_SIZE = 20;
+
+function renderMCQInBatches(area, items, createHTML, prefixHTML = "") {
+  if (mcqBatchObserver) {
+    mcqBatchObserver.disconnect();
+    mcqBatchObserver = null;
+  }
+
+  area.innerHTML = prefixHTML;
+
+  const list = document.createElement("div");
+  const sentinel = document.createElement("div");
+
+  sentinel.style.padding = "15px";
+  sentinel.style.textAlign = "center";
+  sentinel.innerText = "আরও প্রশ্ন লোড হচ্ছে...";
+
+  area.appendChild(list);
+  area.appendChild(sentinel);
+
+  let rendered = 0;
+
+  function loadNext() {
+    const end = Math.min(rendered + MCQ_BATCH_SIZE, items.length);
+
+    let html = "";
+
+    for (let i = rendered; i < end; i++) {
+      html += createHTML(items[i], i);
+    }
+
+    list.insertAdjacentHTML("beforeend", html);
+    rendered = end;
+
+    if (rendered >= items.length) {
+      if (mcqBatchObserver) {
+        mcqBatchObserver.disconnect();
+        mcqBatchObserver = null;
+      }
+
+      sentinel.remove();
+    }
+  }
+
+  loadNext();
+
+  if (rendered < items.length) {
+    mcqBatchObserver = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        loadNext();
+      }
+    }, {
+      rootMargin: "300px"
+    });
+
+    mcqBatchObserver.observe(sentinel);
+  }
+
+  return {
+    getRendered: () => rendered
+  };
+}
+// ===== CQ QUESTIONS BATCH LOADING =====
+
+let cqBatchObserver = null;
+
+function renderCQInBatches(area, items, createHTML, batchSize) {
+
+  if (cqBatchObserver) {
+    cqBatchObserver.disconnect();
+    cqBatchObserver = null;
+  }
+
+  area.innerHTML = "";
+
+  const list = document.createElement("div");
+  const sentinel = document.createElement("div");
+
+  sentinel.style.padding = "15px";
+  sentinel.style.textAlign = "center";
+  sentinel.innerText = "আরও প্রশ্ন লোড হচ্ছে...";
+
+  area.appendChild(list);
+  area.appendChild(sentinel);
+
+  let rendered = 0;
+
+  function loadNext() {
+
+    const end = Math.min(
+      rendered + batchSize,
+      items.length
+    );
+
+    let html = "";
+
+    for (let i = rendered; i < end; i++) {
+      html += createHTML(items[i], i);
+    }
+
+    list.insertAdjacentHTML("beforeend", html);
+
+    rendered = end;
+
+    if (rendered >= items.length) {
+
+      if (cqBatchObserver) {
+        cqBatchObserver.disconnect();
+        cqBatchObserver = null;
+      }
+
+      sentinel.remove();
+    }
+  }
+
+  loadNext();
+
+  if (rendered < items.length) {
+
+    cqBatchObserver = new IntersectionObserver(entries => {
+
+      if (entries.some(entry => entry.isIntersecting)) {
+        loadNext();
+      }
+
+    }, {
+      rootMargin: "300px"
+    });
+
+    cqBatchObserver.observe(sentinel);
+  }
+}
 
 function renderPractice() {
   const area = document.getElementById("practiceQuestions");
@@ -106047,7 +107378,7 @@ function renderPractice() {
   practiceSelections = {};
   practiceRevealAll = false;
 
-  let html = `
+  const prefixHTML = `
     <div class="practice-tools">
       <button class="practice-toggle" id="practiceToggle">
         উত্তর দেখুন
@@ -106055,35 +107386,41 @@ function renderPractice() {
     </div>
   `;
 
-  activeQuestions.forEach((q, i) => {
-    html += `
-      <div class="question">
-        <h3>${i + 1}. ${q.q}</h3>
-    `;
+  // একসঙ্গে সব প্রশ্ন তৈরি না করে ২০টি করে লোড
+  renderMCQInBatches(
+    area,
+    activeQuestions,
+    (q, i) => {
+      let html = `
+        <div class="question">
+          <h3>${i + 1}. ${q.q}</h3>
+      `;
 
-    q.options.forEach((o, j) => {
+      q.options.forEach((o, j) => {
+        html += `
+          <div class="choice practice-choice"
+               data-question="${i}"
+               data-option="${j}">
+            ${String.fromCharCode(65 + j)}. ${o}
+          </div>
+        `;
+      });
+
       html += `
-        <div class="choice practice-choice"
-             data-question="${i}"
-             data-option="${j}">
-          ${String.fromCharCode(65 + j)}. ${o}
+          <div class="answer practice-answer"
+               id="practiceAnswer${i}">
+            <b>সঠিক উত্তর:</b> ${q.options[q.answer]}
+            <br>
+            <b>ব্যাখ্যা:</b>
+            ${q.explain || "ব্যাখ্যা যুক্ত করা হয়নি।"}
+          </div>
         </div>
       `;
-    });
 
-    html += `
-        <div class="answer practice-answer"
-             id="practiceAnswer${i}">
-          <b>সঠিক উত্তর:</b> ${q.options[q.answer]}
-          <br>
-          <b>ব্যাখ্যা:</b>
-          ${q.explain || "ব্যাখ্যা যুক্ত করা হয়নি।"}
-        </div>
-      </div>
-    `;
-  });
-
-  area.innerHTML = html;
+      return html;
+    },
+    prefixHTML
+  );
 
   // উত্তর দেখুন / লুকান
   document.getElementById("practiceToggle")
@@ -106095,33 +107432,42 @@ function renderPractice() {
         ? "উত্তর লুকান"
         : "উত্তর দেখুন";
 
-      activeQuestions.forEach((q, i) => {
+      // বর্তমানে লোড হওয়া প্রশ্নগুলোর উত্তর আপডেট
+      const loadedQuestions = new Set();
+
+      area.querySelectorAll(".practice-choice")
+        .forEach(choice => {
+          loadedQuestions.add(Number(choice.dataset.question));
+        });
+
+      loadedQuestions.forEach(i => {
         updatePracticeQuestion(i);
       });
     });
 
-  // অপশনে ক্লিক
-  area.querySelectorAll(".practice-choice")
-    .forEach(choice => {
+  // অপশনে ক্লিক — Event Delegation
+  area.onclick = function(event) {
 
-      choice.addEventListener("click", function() {
-        const i = Number(this.dataset.question);
-        const j = Number(this.dataset.option);
+    const choice = event.target.closest(".practice-choice");
 
-        // একই প্রশ্নে দ্বিতীয়বার উত্তর দেওয়া যাবে না
-        if (Object.prototype.hasOwnProperty.call(
-          practiceSelections, i
-        )) return;
+    if (!choice || !area.contains(choice)) return;
 
-        practiceSelections[i] = j;
+    const i = Number(choice.dataset.question);
+    const j = Number(choice.dataset.option);
 
-        const correct = j === activeQuestions[i].answer;
+    // একই প্রশ্নে দ্বিতীয়বার উত্তর দেওয়া যাবে না
+    if (Object.prototype.hasOwnProperty.call(
+      practiceSelections, i
+    )) return;
 
-        playPracticeSound(correct);
+    practiceSelections[i] = j;
 
-        updatePracticeQuestion(i);
-      });
-    });
+    const correct = j === activeQuestions[i].answer;
+
+    playPracticeSound(correct);
+
+    updatePracticeQuestion(i);
+  };
 }
 
 function updatePracticeQuestion(i) {
@@ -106150,9 +107496,12 @@ function updatePracticeQuestion(i) {
     }
   });
 
-  const answerBox = document.getElementById(
+    const answerBox = document.getElementById(
     "practiceAnswer" + i
   );
+
+  // প্রশ্নটি এখনো লোড না হলে কাজ বন্ধ করবে
+  if (!answerBox) return;
 
   if (practiceRevealAll || selected !== undefined) {
     answerBox.classList.add("show");
@@ -106160,33 +107509,39 @@ function updatePracticeQuestion(i) {
     answerBox.classList.remove("show");
   }
 }
+
 function renderAllAnswers(){
   const area = document.getElementById("practiceQuestions");
 
-  const html = activeQuestions.map((q, i) => {
-    const options = q.options.map((o, j) => `
-      <div class="choice ${j === q.answer ? "correct" : ""}">
-        ${String.fromCharCode(65 + j)}. ${o}
-        ${j === q.answer ? "✓" : ""}
-      </div>
-    `).join("");
+  // ২০টি করে সকল প্রশ্ন ও উত্তর লোড
+  renderMCQInBatches(
+    area,
+    activeQuestions,
+    (q, i) => {
 
-    return `
-      <div class="question">
-        <h3>${i + 1}. ${q.q}</h3>
-        ${options}
-        <div class="answer">
-          <b>সঠিক উত্তর:</b> ${q.options[q.answer]}
-          <br>
-          <b>ব্যাখ্যা:</b>
-          ${q.explain || "ব্যাখ্যা যুক্ত করা হয়নি।"}
+      const options = q.options.map((o, j) => `
+        <div class="choice ${j === q.answer ? "correct" : ""}">
+          ${String.fromCharCode(65 + j)}. ${o}
+          ${j === q.answer ? "✓" : ""}
         </div>
-      </div>
-    `;
-  }).join("");
+      `).join("");
 
-  area.innerHTML = html;
+      return `
+        <div class="question">
+          <h3>${i + 1}. ${q.q}</h3>
+          ${options}
+          <div class="answer">
+            <b>সঠিক উত্তর:</b> ${q.options[q.answer]}
+            <br>
+            <b>ব্যাখ্যা:</b>
+            ${q.explain || "ব্যাখ্যা যুক্ত করা হয়নি।"}
+          </div>
+        </div>
+      `;
+    }
+  );
 }
+  
 function saveAnswer(i,j){
 userAnswers[i]=j;
 }
@@ -106214,22 +107569,34 @@ let html=`<div class="result">
 <p>ভুল বা উত্তর না দেওয়া: ${activeQuestions.length-score} টি</p>
 </div>`;
 
-activeQuestions.forEach((q,i)=>{
-html+=`<div class="question"><h3>${i+1}. ${q.q}</h3>`;
+const resultArea = document.getElementById("resultContent");
+
+// ফলাফলের প্রশ্নগুলো ২০টি করে লোড
+renderMCQInBatches(
+resultArea,
+activeQuestions,
+(q,i)=>{
+let questionHTML=`<div class="question"><h3>${i+1}. ${q.q}</h3>`;
+
 q.options.forEach((o,j)=>{
 let cls=j===q.answer?"correct":(j===userAnswers[i]?"wrong":"");
-html+=`<div class="choice ${cls}">
+questionHTML+=`<div class="choice ${cls}">
 ${String.fromCharCode(65+j)}. ${o}
 ${j===q.answer?"✓":(j===userAnswers[i]?"✗":"")}
 </div>`;
 });
-html+=`<div class="answer"><b>সঠিক উত্তর:</b> ${q.options[q.answer]}
-<br><b>ব্যাখ্যা:</b> ${q.explain||"ব্যাখ্যা যুক্ত করা হয়নি।"}</div></div>`;
-});
 
-document.getElementById("resultContent").innerHTML=html;
+questionHTML+=`<div class="answer"><b>সঠিক উত্তর:</b> ${q.options[q.answer]}
+<br><b>ব্যাখ্যা:</b> ${q.explain||"ব্যাখ্যা যুক্ত করা হয়নি।"}</div></div>`;
+
+return questionHTML;
+},
+html
+);
+
 navigateToPage("resultPage");
 }
+
 
 
 function showCQ(){
@@ -106237,12 +107604,14 @@ navigateToPage("cqPage");
 }
 
 
-function showCQType(type){
+function showCQType(type, source = "board"){
 
 if(type==="knowledge"){
 
 const key=selectedBook+"|"+selectedChapterName;
-const questions=knowledgeBank[key] || [];
+const questions = source === "college"
+  ? (collegeKnowledgeBank[key] || [])
+  : (knowledgeBank[key] || []);
 
 document.getElementById("knowledgeHeading").innerText=
 selectedChapterName;
@@ -106251,24 +107620,25 @@ let html="";
 
 if(questions.length===0){
 
-html="<div class='empty'><h3>কোনো প্রশ্ন পাওয়া যায়নি</h3><p>এই অধ্যায়ে এখনো জ্ঞানমূলক প্রশ্ন যোগ করা হয়নি।</p></div>";
+document.getElementById("knowledgeQuestions").innerHTML=
+"<div class='empty'><h3>কোনো প্রশ্ন পাওয়া যায়নি</h3><p>এই অধ্যায়ে এখনো জ্ঞানমূলক প্রশ্ন যোগ করা হয়নি।</p></div>";
 
 }else{
 
-questions.forEach((item,index)=>{
-
-html+=`
+renderCQInBatches(
+document.getElementById("knowledgeQuestions"),
+questions,
+(item,index)=>`
 <div class="option">
 <h3>${index+1}. ${item.q}</h3>
 <p><b>উত্তর:</b> ${item.a}</p>
 </div>
-`;
-
-});
+`,
+10
+);
 
 }
 
-document.getElementById("knowledgeQuestions").innerHTML=html;
 document.querySelector("#knowledgePage .chapter-heading").style.background =
     bookColors[selectedBook] || "#008577";
 navigateToPage("knowledgePage");
@@ -106278,7 +107648,9 @@ navigateToPage("knowledgePage");
 else if(type==="understanding"){
 
 const key=selectedBook+"|"+selectedChapterName;
-const questions=understandingBank[key] || [];
+const questions = source === "college"
+  ? (collegeUnderstandingBank[key] || [])
+  : (understandingBank[key] || []);
 
 document.getElementById("understandingHeading").innerText=
 selectedChapterName;
@@ -106288,24 +107660,24 @@ let html="";
 
 if(questions.length===0){
 
-html="<div class='empty'><h3>কোনো প্রশ্ন পাওয়া যায়নি</h3></div>";
+document.getElementById("understandingQuestions").innerHTML=
+"<div class='empty'><h3>কোনো প্রশ্ন পাওয়া যায়নি</h3></div>";
 
 }else{
 
-questions.forEach((item,index)=>{
-
-html+=`
+renderCQInBatches(
+document.getElementById("understandingQuestions"),
+questions,
+(item,index)=>`
 <div class="option">
 <h3>${item.q}</h3>
 <p><b>উত্তর:</b> ${item.a}</p>
 </div>
-`;
-
-});
+`,
+5
+);
 
 }
-
-document.getElementById("understandingQuestions").innerHTML=html;
 
 navigateToPage("understandingPage");
 
@@ -106315,7 +107687,9 @@ navigateToPage("understandingPage");
 else if(type==="creative"){
 
 const key=selectedBook+"|"+selectedChapterName;
-const questions=creativeBank[key] || [];
+const questions = source === "college"
+  ? (collegeCreativeBank[key] || [])
+  : (creativeBank[key] || []);
 
 document.getElementById("creativeHeading").innerText=
 selectedChapterName;
@@ -106325,13 +107699,16 @@ let html="";
 
 if(questions.length===0){
 
-html="<div class='empty'><h3>কোনো সৃজনশীল প্রশ্ন পাওয়া যায়নি</h3></div>";
+document.getElementById("creativeQuestions").innerHTML=
+"<div class='empty'><h3>কোনো সৃজনশীল প্রশ্ন পাওয়া যায়নি</h3></div>";
 
 }else{
 
-questions.forEach((item,index)=>{
+renderCQInBatches(
+document.getElementById("creativeQuestions"),
+questions,
+(item,index)=>`
 
-html+=`
 <div class="option">
 
 <h3>${item.title} — ${item.board}</h3>
@@ -106384,13 +107761,11 @@ html+=`
 </div>
 
 </div>
-`;
-
-});
+`,
+3
+);
 
 }
-
-document.getElementById("creativeQuestions").innerHTML=html;
 
 navigateToPage("creativePage");
 
@@ -129208,6 +130583,10 @@ const ADMIN_UIDS = new Set([
   "xLTEICMzzFUILIdNWpGg12yh9wG3",
   "AXbi0eZN4oP4mCTSLPVeGFmZoZ33"
 ]);
+window.isAdminUser = function() {
+  return !!auth.currentUser &&
+         ADMIN_UIDS.has(auth.currentUser.uid);
+};
 // =================================
 // ADMIN ONLY COPY PERMISSION
 // =================================
@@ -129908,26 +131287,109 @@ window.loadFirestoreQuestions = async function(subjectId, chapterId = null) {
   }
 };
 </script>
-<script>
-let previousAdminPage = "homePage";
 
-function showAdminPanel() { 
+<script id="water-bubble-click-script">
+(() => {
+  if (window.__waterBubbleClickInstalled) return;
+  window.__waterBubbleClickInstalled = true;
 
-  previousAdminPage = pages.find(p => {
-    const page = document.getElementById(p);
-    return page && !page.classList.contains("hidden");
-  }) || "homePage";
+  let audioContext = null;
+  let lastSoundAt = 0;
 
-  pages.forEach(p => {
-    document.getElementById(p).classList.add("hidden");
-  });
+  function playWaterBubbleSound() {
+    const AudioContextClass =
+      window.AudioContext || window.webkitAudioContext;
 
-  document.getElementById("adminPage").classList.remove("hidden");
+    if (!AudioContextClass) return;
 
-  if (window.loadAdminQuestionList) {
-    window.loadAdminQuestionList();
+    try {
+      if (!audioContext) {
+        audioContext = new AudioContextClass();
+      }
+
+      if (audioContext.state === "suspended") {
+        audioContext.resume();
+      }
+
+      const now = audioContext.currentTime;
+
+      if (now - lastSoundAt < 0.045) return;
+      lastSoundAt = now;
+
+      [0, 0.105].forEach((offset, index) => {
+        const start = now + offset;
+
+        const osc = audioContext.createOscillator();
+        const filter = audioContext.createBiquadFilter();
+        const gain = audioContext.createGain();
+
+        osc.type = "sine";
+
+        const high = index === 0 ? 440 : 590;
+        const low = index === 0 ? 155 : 205;
+
+        osc.frequency.setValueAtTime(high, start);
+        osc.frequency.exponentialRampToValueAtTime(
+          low, start + 0.16
+        );
+
+        filter.type = "lowpass";
+        filter.frequency.setValueAtTime(1050, start);
+        filter.frequency.exponentialRampToValueAtTime(
+          430, start + 0.18
+        );
+        filter.Q.value = 5;
+
+        gain.gain.setValueAtTime(0.0001, start);
+        gain.gain.exponentialRampToValueAtTime(
+          index === 0 ? 0.12 : 0.075,
+          start + 0.012
+        );
+        gain.gain.exponentialRampToValueAtTime(
+          0.0001, start + 0.2
+        );
+
+        osc.connect(filter);
+        filter.connect(gain);
+        gain.connect(audioContext.destination);
+
+        osc.start(start);
+        osc.stop(start + 0.22);
+      });
+
+    } catch (error) {
+      console.log("Water sound unavailable:", error);
+    }
   }
+
+  function showWaterRipple(x, y) {
+    const ripple = document.createElement("span");
+
+    ripple.className = "water-click-ripple";
+    ripple.style.left = x + "px";
+    ripple.style.top = y + "px";
+
+    document.body.appendChild(ripple);
+
+    setTimeout(() => {
+      ripple.remove();
+    }, 600);
   }
+
+  document.addEventListener("click", event => {
+
+  showWaterRipple(event.clientX, event.clientY);
+
+  // MCQ উত্তরের অপশনে সাধারণ বাটন সাউন্ড বন্ধ
+  if (event.target.closest(".practice-choice, .choice")) {
+    return;
+  }
+
+  playWaterBubbleSound();
+
+}, true);
+
+})();
 </script>
 </body>
 </html>
