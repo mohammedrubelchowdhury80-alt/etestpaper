@@ -856,12 +856,31 @@ button:active,
   
 .headline {
   width: 100%;
+  display: flex;
+  align-items: center;
   overflow: hidden;
   white-space: nowrap;
   margin-top: 12px;
-  padding: 8px 0;
   background: #ffffff20;
   border-radius: 6px;
+}
+
+.notice-label {
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+  background: transparent;
+  color: white;
+  font-size: 14px;
+  font-weight: 900;
+  padding: 10px 12px;
+  white-space: nowrap;
+}
+
+.notice-scroll {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .headline-text {
@@ -873,9 +892,9 @@ button:active,
   white-space: nowrap;
   will-change: transform;
   backface-visibility: hidden;
--webkit-backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
   -webkit-font-smoothing: antialiased;
-text-rendering: geometricPrecision;
+  text-rendering: geometricPrecision;
   animation: headlineMove 30s linear infinite;
 }
 
@@ -883,10 +902,11 @@ text-rendering: geometricPrecision;
   0% {
     transform: translate3d(0, 0, 0);
   }
+
   100% {
     transform: translate3d(-100%, 0, 0);
   }
-}
+  }
 
   #forgotPasswordBtn {
   display: block;
@@ -1124,138 +1144,6 @@ text-rendering: geometricPrecision;
     1px 2px 2px rgba(0,0,0,0.25),
     0 0 5px rgba(8,122,66,0.2);
 }
-/* ===== ANIMATED WELCOME BANNER ===== */
-
-.banner {
-  background: linear-gradient(
-    120deg,
-    #e8fff1,
-    #e8f3ff,
-    #fff0f5,
-    #f2edff,
-    #fff9e8,
-    #e8fff1
-  ) !important;
-
-  background-size: 400% 400% !important;
-
-  animation: welcomeColorAnimation 12s ease infinite;
-
-  border: 1px solid rgba(255,255,255,0.8);
-
-  box-shadow:
-    0 5px 18px rgba(0,0,0,0.08),
-    0 0 12px rgba(100,180,150,0.10);
-}
-
-@keyframes welcomeColorAnimation {
-  0% {
-    background-position: 0% 50%;
-  }
-
-  25% {
-    background-position: 50% 100%;
-  }
-
-  50% {
-    background-position: 100% 50%;
-  }
-
-  75% {
-    background-position: 50% 0%;
-  }
-
-  100% {
-    background-position: 0% 50%;
-  }
-}
-
-/* DARK MODE ANIMATION */
-
-@media (prefers-color-scheme: dark) {
-  .banner {
-    background: linear-gradient(
-      120deg,
-      #172c25,
-      #192b42,
-      #382333,
-      #29213f,
-      #3b3320,
-      #172c25
-    ) !important;
-
-    background-size: 400% 400% !important;
-  }
- }
-  
-/* ===== LIGHT MULTICOLOR ANIMATION FIX ===== */
-
-.banner {
-  background: linear-gradient(
-    120deg,
-    #eafff0,
-    #eaf4ff,
-    #fff0f6,
-    #f3edff,
-    #fff8e5,
-    #eafff0
-  ) !important;
-
-  background-size: 400% 400% !important;
-  animation: softBannerMove 6s ease infinite !important;
-}
-
-@keyframes softBannerMove {
-  0% {
-    background-position: 0% 50%;
-  }
-  25% {
-    background-position: 50% 100%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-  75% {
-    background-position: 50% 0%;
-  }
-  100% {
-    background-position: 0% 50%;
-  }
-}
-
-/* ===== SOFT SMOOTH COLOR ANIMATION ===== */
-
-.banner {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  background: transparent !important;
-  animation: none !important;
-}
-
-.banner::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-radius: inherit;
-  background: #45b982;
-  animation: softBannerColors 8s ease-in-out infinite;
-}
-
-@keyframes softBannerColors {
-  0%   { background: #45b982; }
-  20%  { background: #579de0; }
-  40%  { background: #dc79a5; }
-  60%  { background: #9b7bd5; }
-  80%  { background: #e5ad58; }
-  100% { background: #45b982; }
-}
-
-.banner > * {
-  position: relative;
-  z-index: 1;
-}
 
   
 /* ===== EXTRA DARK TEXT SHADOW ===== */
@@ -1310,110 +1198,27 @@ text-rendering: geometricPrecision;
   stroke: #FF168A !important;
 }
 
-/* EXTRA BRIGHT COLORS */
+/* ছয়টি লেখার আলাদা রঙিন বক্স বন্ধ */
 
-.feature-item:nth-child(1) span {
-  color: #00CFFF !important;
+#homePage .welcome-features .feature-item,
+#homePage .welcome-features .feature-item span {
+  background: transparent !important;
+  animation: none !important;
 }
 
-.feature-item:nth-child(2) span {
-  color: #FFE000 !important;
-}
+/* ফিচারের লেখাগুলো সাদা */
 
-.feature-item:nth-child(3) span {
-  color: #00F5A0 !important;
-}
+#homePage .welcome-features .feature-item span {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: 0 1px 3px #00000080 !important;
 
-.feature-item:nth-child(4) span {
-  color: #D18AFF !important;
-}
-
-.feature-item:nth-child(5) span {
-  color: #FF80B5 !important;
-}
-
-/* ===== FEATURE TEXT SAME AS STREAM CARD TEXT ===== */
-
-.feature-item span {
-  -webkit-text-fill-color: unset !important;
-
-  font-weight: 900 !important;
-
-  -webkit-text-stroke: 0.7px #000000 !important;
-  paint-order: stroke fill;
-
-  text-shadow:
-    1px 2px 2px #000000,
-    -1px -1px 1px #000000,
-    1px -1px 1px #000000,
-    -1px 1px 1px #000000 !important;
-
-  filter: none !important;
-}
-
-
-
-/* ===== WELCOME TITLE MULTICOLOR ANIMATION ===== */
-
-#homePage .banner h2.welcome-title {
-    font-size: 30px !important;
-    font-weight: 1000 !important;
-    -webkit-text-stroke:0.8px    #000000 !important;
-    paint-order: stroke fill !important;
-
-    text-shadow:
-        0.5px 0 0 currentColor,
-        -0.5px 0 0 currentColor,
-        0 0.5px 0 currentColor,
-        0 -0.5px 0 currentColor !important;
-
-    background-image: linear-gradient(
-      120deg,
-      #00a844,
-      #d90020,
-      #008fc4,
-      #7900bd,
-      #c66a00,
-      #ff3d91,
-      #477cff,
-      #800020,
-      #A5BE00,
-      #00e0c3,
-      #00d4ff,
-      #735bff,
-      #00a844
-    ) !important;
-
-    background-size: 600% 600% !important;
-    background-clip: text !important;
-    -webkit-background-clip: text !important;
-
-    color: transparent !important;
-    -webkit-text-fill-color: transparent !important;
-
-    animation: welcomeGradientMove 8s linear infinite !important;
-    
-}
-
-  
-@keyframes welcomeGradientMove {
-    0% {
-        background-position: 0% 50%;
-    }
-    50% {
-        background-position: 100% 50%;
-    }
-    100% {
-        background-position: 0% 50%;
-    }
+  padding: 0 !important;
+  border-radius: 0 !important;
 }
 
 /* ===== TECHNIQUE TEXT & ICON COLOR ===== */
-
-.technique-item span {
-  color: #FB923C !important;
-  -webkit-text-fill-color: #FB923C !important;
-}
 
 .technique-item svg {
   stroke: #FB923C !important;
@@ -1830,15 +1635,15 @@ body.admin-copy-enabled * {
 
     /* সঠিক উত্তর - কোমল সবুজ */
     .practice-choice.correct {
-        background: #45B96C !important;
-        border: 2px solid #08752f !important;
+        background: #12973e !important;
+        border: 2px solid #0ef360 !important;
         color: #10251A !important;
     }
 
     /* ভুল উত্তর - কোমল গাঢ় লাল */
     .practice-choice.wrong {
-        background: #A94A4A !important;
-        border: 2px solid #873333 !important;
+        background: #7d0101 !important;
+        border: 2px solid #e10e0e !important;
         color: #FFFFFF !important;
     }
 
@@ -2004,13 +1809,13 @@ body.admin-copy-enabled * {
   }
 }
   .book-subject-icon.economics-icon {
-  width: 90px;
-  height: 90px;
+  width: 93px;
+  height: 93px;
   object-fit: contain;
   }
   .book-subject-icon.history-icon {
-  width: 100px;
-  height: 100px;
+  width: 90px;
+  height: 90px;
   object-fit: contain;
   }
   .islam-history-logo {
@@ -2019,7 +1824,274 @@ body.admin-copy-enabled * {
   object-fit: contain;
   transform: translateY(-4px);
   }
+  img.book-subject-icon[alt="সমাজবিজ্ঞান"] {
+    width: 100px !important;
+    height: 100px !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: contain !important;
+  }
+  img.book-subject-icon[alt="যুক্তিবিদ্যা"] {
+    width: 85px !important;
+    height: 85px !important;
+    max-width: 85px !important;
+    max-height: 85px !important;
+    object-fit: contain !important;
+  }
+  img.book-subject-icon[alt="সমাজকর্ম"] {
+    width: 85px !important;
+    height: 85px !important;
+    max-width: 85px !important;
+    max-height: 85px !important;
+    object-fit: contain !important;
+  }
+  img.book-subject-icon[alt="হিসাববিজ্ঞান"] {
+    width: 85px !important;
+    height: 85px !important;
+    max-width: 85px !important;
+    max-height: 85px !important;
+    object-fit: contain !important;
+  }
+  img.book-subject-icon[alt="তথ্য ও যোগাযোগ প্রযুক্তি"] {
+    width: 95px !important;
+    height: 95px !important;
+    object-fit: contain !important;
+    transform: translateY(-9px);
+  }
+  img.book-subject-icon[alt="ব্যবসায় সংগঠন ও ব্যবস্থাপনা"] {
+    width: 90px !important;
+    height: 90px !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    transform: translateY(10px) !important;
+  }
+  img.book-subject-icon[alt="ফিন্যান্স, ব্যাংকিং ও বিমা"] {
+    width: 85px !important;
+    height: 85px !important;
+    max-width: 85px !important;
+    max-height: 85px !important;
+    object-fit: contain !important;
+    }
+  img.book-subject-icon[alt="পদার্থবিজ্ঞান"] {
+    width: 85px !important;
+    height: 85px !important;
+    object-fit: contain !important;
+    transform: translateY(-2px);
+    }
+  img.book-subject-icon[alt="রসায়ন"] {
+    width: 83px !important;
+    height: 83px !important;
+    object-fit: contain !important;
+    transform: translateY(-2px);
+  }
+  img.book-subject-icon[alt="জীববিজ্ঞান"] {
+    width: 87px !important;
+    height: 87px !important;
+    object-fit: contain !important;
+    transform: translateY(-2px);
+    }
+  img.book-subject-icon[alt="উচ্চতর গণিত"] {
+    width: 95px !important;
+    height: 95px !important;
+    object-fit: contain !important;
+    transform: translateY(-2px);
+  }
+  img.book-subject-icon[alt="মনোবিজ্ঞান"] {
+    width: 87px !important;
+    height: 87px !important;
+    object-fit: contain !important;
+    transform: translateY(-2px);
+  }
+  img.book-subject-icon[alt="গার্হস্থ্য বিজ্ঞান"] {
+    width: 90px !important;
+    height: 90px !important;
+    object-fit: contain !important;
+    transform: translateY(-2px);
+    }
+  img.book-subject-icon[alt="পরিসংখ্যান"] {
+    width: 90px !important;
+    height: 90px !important;
+    object-fit: contain !important;
+    transform: translateY(-2px);
+  }
+  img.book-subject-icon[alt="কৃষিশিক্ষা"] {
+    width: 90px !important;
+    height: 90px !important;
+    object-fit: contain !important;
+    transform: translateY(-2px);
+  }
+  img.book-subject-icon[alt="ভূগোল"] {
+    width: 90px !important;
+    height: 90px !important;
+    object-fit: contain !important;
+    transform: translateY(-2px);
+  }
+  img.book-subject-icon[alt="অর্থনীতি"] {
+    width: 90px !important;
+    height: 90px !important;
+    object-fit: contain !important;
+    transform: translateY(-2px);
+  }
+  img.book-subject-icon[alt="বাংলা দ্বিতীয় পত্র"] {
+    width: 118px !important;
+    height: 118px !important;
+    object-fit: contain !important;
+    transform: translateY(-2px);
+  }
+  
+/* ===== PREMIUM WELCOME BANNER ANIMATION ===== */
+
+#homePage .banner {
+    position: relative;
+    overflow: hidden;
+
+    background-image: linear-gradient(
+        120deg,
+        #00a844,
+        #d90020,
+        #008fc4,
+        #7900bd,
+        #c66a00,
+        #ff3d91,
+        #477cff,
+        #800020,
+        #A5BE00,
+        #00e0c3,
+        #00d4ff,
+        #735bff,
+        #00a844
+    );
+
+    background-size: 600% 600%;
+    background-position: 0% 50%;
+
+    animation: welcomeBannerMove 8s linear infinite;
+}
+
+/* ===== WELCOME BANNER COLOR MOVEMENT ===== */
+
+@keyframes welcomeBannerMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+
+/* ===== PREMIUM MULTICOLOR WELCOME TITLE ===== */
+
+#homePage .banner h2.welcome-title {
+    display: inline-block !important;
+
+    font-size: 30px !important;
+    font-weight: 1000 !important;
+
+    background-image: linear-gradient(
+        120deg,
+        #00ff75,
+        #ff1744,
+        #00d4ff,
+        #bd00ff,
+        #ffd000,
+        #ff3d91,
+        #477cff,
+        #00ff75
+    ) !important;
+
+    background-size: 600% 600% !important;
+    background-position: 0% 50%;
+
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+
+    color: transparent !important;
+    -webkit-text-fill-color: transparent !important;
+
+    -webkit-text-stroke: 0.7px #222222 !important;
+    paint-order: stroke fill !important;
+
+    text-shadow: none !important;
+
+    animation: welcomeTitleMove 8s linear infinite !important;
+}
+
+/* ===== TITLE GRADIENT MOVEMENT ===== */
+
+@keyframes welcomeTitleMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* ===== TITLE COLOR MOVEMENT ===== */
+
+@keyframes welcomeTitleMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* ===== WELCOME FEATURES SOFT TEXT COLORS ===== */
+
+#homePage .welcome-features .feature-item:nth-child(1) span {
+    color: #8EDFFF !important;
+    -webkit-text-fill-color: #8EDFFF !important;
+}
+
+#homePage .welcome-features .feature-item:nth-child(2) span {
+    color: #FFE08A !important;
+    -webkit-text-fill-color: #FFE08A !important;
+}
+
+#homePage .welcome-features .feature-item:nth-child(3) span {
+    color: #8AF0C8 !important;
+    -webkit-text-fill-color: #8AF0C8 !important;
+}
+
+#homePage .welcome-features .feature-item:nth-child(4) span {
+    color: #D6B8FF !important;
+    -webkit-text-fill-color: #D6B8FF !important;
+}
+
+#homePage .welcome-features .feature-item:nth-child(5) span {
+    color: #FFB5D8 !important;
+    -webkit-text-fill-color: #FFB5D8 !important;
+}
+
+#homePage .welcome-features .feature-item:nth-child(6) span {
+    color: #FFD0A0 !important;
+    -webkit-text-fill-color: #FFD0A0 !important;
+}
+  
 </style>
+<link rel="preconnect" href="https://github.com">
+<link rel="preconnect" href="https://private-user-images.githubusercontent.com">
 </head>
 <body>
 
@@ -2096,8 +2168,12 @@ animation: premiumLoginGlow 8s ease infinite;
 </div>
 <h1>HSC E-Test Paper</h1>
 <div class="headline">
-  <div class="headline-text">
-    এইচএসসি পরীক্ষার প্রস্তুতি নিন সহজে ✦ বোর্ড পরীক্ষার গুরুত্বপূর্ণ প্রশ্ন ও উত্তর ✦ সকল বিষয়ের অধ্যায়ভিত্তিক প্রস্তুতি ✦ নিয়মিত নতুন প্রশ্ন যুক্ত হচ্ছে ✦ ঘরে বসেই নিন পরীক্ষার প্রস্তুতি ✦
+  <div class="notice-label">📢 নোটিশ :</div>
+
+  <div class="notice-scroll">
+    <div class="headline-text">
+      এইচএসসি পরীক্ষার প্রস্তুতি নিন সহজে ✦ বোর্ড পরীক্ষার গুরুত্বপূর্ণ প্রশ্ন ও উত্তর ✦ সকল বিষয়ের অধ্যায়ভিত্তিক প্রস্তুতি ✦ নিয়মিত নতুন প্রশ্ন যুক্ত হচ্ছে ✦ ঘরে বসেই নিন পরীক্ষার প্রস্তুতি ✦
+    </div>
   </div>
 </div>
 
@@ -105670,7 +105746,7 @@ const groupSubjectIcon = sub.name === "পৌরনীতি ও সুশাস
 
  : sub.name === "অর্থনীতি"
   ? `<img
-      src="https://github.com/user-attachments/assets/5a921668-7215-40a9-8ac6-97887a0326de"
+      src="https://github.com/user-attachments/assets/ee76f578-6498-41e5-8137-6fcfb763a4b0"
       class="book-subject-icon economics-icon"
       alt="অর্থনীতি"
       loading="eager"
@@ -105680,7 +105756,7 @@ const groupSubjectIcon = sub.name === "পৌরনীতি ও সুশাস
 
  : sub.name === "ইতিহাস"
   ? `<img
-      src="https://github.com/user-attachments/assets/e5630a5d-055e-4340-beb0-afeb07890e12"
+      src="https://github.com/user-attachments/assets/ef47dfe0-e70e-4d47-bd5a-4267ebcace93"
       class="book-subject-icon history-icon"
       alt="ইতিহাস"
       loading="eager"
@@ -105690,7 +105766,7 @@ const groupSubjectIcon = sub.name === "পৌরনীতি ও সুশাস
       
  : sub.name === "ইসলামের ইতিহাস ও সংস্কৃতি"
   ? `<img
-      src="https://github.com/user-attachments/assets/bbf02e30-bc7e-4870-acbf-86b0243a42e7"
+      src="https://github.com/user-attachments/assets/74c75296-025c-4c8e-8858-45d95f59c822"
       class="islam-history-logo"
       alt="ইসলামের ইতিহাস ও সংস্কৃতি"
       loading="eager"
@@ -105700,7 +105776,7 @@ const groupSubjectIcon = sub.name === "পৌরনীতি ও সুশাস
 
  : sub.name === "ভূগোল"
   ? `<img
-      src="https://github.com/user-attachments/assets/bd168903-6af8-4835-9553-b32123216ce7"
+      src="https://github.com/user-attachments/assets/aadca5b6-2828-4173-a27d-f95a69a7ae2c"
       class="book-subject-icon"
       alt="ভূগোল"
       loading="eager"
@@ -105708,11 +105784,190 @@ const groupSubjectIcon = sub.name === "পৌরনীতি ও সুশাস
       width="110"
       height="110">`
       
-    
+ : sub.name === "যুক্তিবিদ্যা"
+  ? `<img
+      src="https://github.com/user-attachments/assets/370894cc-a953-4538-82a8-8f2b4093260d"
+      class="book-subject-icon"
+      alt="যুক্তিবিদ্যা"
+      loading="eager"
+      decoding="async"
+      width="90"
+      height="90">`
+
+  : sub.name === "সমাজবিজ্ঞান"
+  ? `<img
+      src="https://github.com/user-attachments/assets/524b88ef-947e-4eef-bfdd-a5eb90caf27e"
+      class="book-subject-icon"
+      alt="সমাজবিজ্ঞান"
+      loading="eager"
+      decoding="async"
+      width="125"
+      height="125">`
+
+  : sub.name === "সমাজকর্ম"
+  ? `<img
+      src="https://github.com/user-attachments/assets/5a780ef6-f299-4696-8efa-d40f4103fcf8"
+      class="book-subject-icon"
+      alt="সমাজকর্ম"
+      loading="eager"
+      decoding="async"
+      width="125"
+      height="125">`
+
+  : sub.name === "ইসলাম শিক্ষা"
+  ? `<img
+      src="https://github.com/user-attachments/assets/7db7c6fe-7a59-4709-aeb6-6da47fb3fc62"
+      class="book-subject-icon"
+      alt="ইসলাম শিক্ষা"
+      loading="eager"
+      decoding="async"
+      width="125"
+      height="125">`
+
+  : sub.name === "হিসাববিজ্ঞান"
+  ? `<img
+      src="https://github.com/user-attachments/assets/4088e2fd-6cdb-4645-ad11-6aec63a021d7"
+      class="book-subject-icon"
+      alt="হিসাববিজ্ঞান"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+
+  : sub.name === "ব্যবসায় সংগঠন ও ব্যবস্থাপনা"
+  ? `<img
+      src="https://github.com/user-attachments/assets/53c04a12-3104-4d51-b74c-d1c26941dfe1"
+      class="book-subject-icon"
+      alt="ব্যবসায় সংগঠন ও ব্যবস্থাপনা"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+
+  : sub.name === "ফিন্যান্স, ব্যাংকিং ও বিমা"
+  ? `<img
+      src="https://github.com/user-attachments/assets/874966cc-1dd1-4457-92bb-d16883935943"
+      class="book-subject-icon"
+      alt="ফিন্যান্স, ব্যাংকিং ও বিমা"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+
+  : sub.name === "উৎপাদন ব্যবস্থাপনা ও বিপণন"
+  ? `<img
+      src="https://github.com/user-attachments/assets/ffddb81a-9a34-41a3-abe7-aa3c45cf29ac"
+      class="book-subject-icon"
+      alt="উৎপাদন ব্যবস্থাপনা ও বিপণন"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+
+  : sub.name === "পদার্থবিজ্ঞান"
+  ? `<img
+      src="https://github.com/user-attachments/assets/413ce80a-a025-4e9d-b0bb-f24465c4eb1a"
+      class="book-subject-icon"
+      alt="পদার্থবিজ্ঞান"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+
+  : sub.name === "রসায়ন"
+  ? `<img
+      src="https://github.com/user-attachments/assets/e25ad560-17e8-49ed-adf2-ce61855e7e4c"
+      class="book-subject-icon"
+      alt="রসায়ন"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+
+  : sub.name === "জীববিজ্ঞান"
+  ? `<img
+      src="https://github.com/user-attachments/assets/8ac855dd-67e9-433b-b928-e935e2b1a918"
+      class="book-subject-icon"
+      alt="জীববিজ্ঞান"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+
+  : sub.name === "উচ্চতর গণিত"
+  ? `<img
+      src="https://github.com/user-attachments/assets/7d7c4105-f67f-404c-acf9-59dc8297fd08"
+      class="book-subject-icon"
+      alt="উচ্চতর গণিত"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+      
   : "";
 
 // ===== ঐচ্ছিক বিষয়ের লোগো =====
-const optionalSubjectIcon = "";
+const optionalSubjectIcon = sub.name === "মনোবিজ্ঞান"
+  ? `<img
+      src="https://github.com/user-attachments/assets/a8f5fc0a-e383-43c5-9021-38dd19f707e0"
+      class="book-subject-icon"
+      alt="মনোবিজ্ঞান"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+
+  : sub.name === "গার্হস্থ্য বিজ্ঞান"
+  ? `<img
+      src="https://github.com/user-attachments/assets/5c34b07f-ffe3-423a-9430-ee75dbfc68d2"
+      class="book-subject-icon"
+      alt="গার্হস্থ্য বিজ্ঞান"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+
+  : sub.name === "পরিসংখ্যান"
+  ? `<img
+      src="https://github.com/user-attachments/assets/f627d2e7-ae58-4220-8c5d-d66d510b179a"
+      class="book-subject-icon"
+      alt="পরিসংখ্যান"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+
+  : sub.name === "কৃষিশিক্ষা"
+  ? `<img
+      src="https://github.com/user-attachments/assets/b4d01f28-8a53-4a89-ab6a-d5fea0a57d7a"
+      class="book-subject-icon"
+      alt="কৃষিশিক্ষা"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+
+  : sub.name === "অর্থনীতি"
+  ? `<img
+      src="https://github.com/user-attachments/assets/ee76f578-6498-41e5-8137-6fcfb763a4b0"
+      class="book-subject-icon"
+      alt="অর্থনীতি"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+
+  : sub.name === "ভূগোল"
+  ? `<img
+      src="https://github.com/user-attachments/assets/aadca5b6-2828-4173-a27d-f95a69a7ae2c"
+      class="book-subject-icon"
+      alt="ভূগোল"
+      loading="eager"
+      decoding="async"
+      width="110"
+      height="110">`
+            
+  : "";
 
 // ===== চূড়ান্ত লোগো =====
 const finalSubjectIcon =
@@ -105762,7 +106017,7 @@ const bookIcon = b.name === "তথ্য ও যোগাযোগ প্রয
 ? `<img
   src="https://github.com/user-attachments/assets/89d53cf2-6db2-4d52-9385-2ccec2d61356"
   class="book-subject-icon"
-  alt="Bangla 1st Paper"
+  alt="বাংলা প্রথম পত্র"
   loading="eager"
   fetchpriority="high"
   decoding="async"
@@ -105774,7 +106029,7 @@ const bookIcon = b.name === "তথ্য ও যোগাযোগ প্রয
 ? `<img
   src="https://github.com/user-attachments/assets/912aae1e-00fd-40e5-a8cc-ef4513caf31d"
   class="book-subject-icon"
-  alt="Bangla 2nd Paper"
+  alt="বাংলা দ্বিতীয় পত্র"
   loading="eager"
   fetchpriority="high"
   decoding="async"
@@ -130396,13 +130651,13 @@ const firebaseConfig = {
 }
 
 .practice-choice.correct {
-  background: #80e69b;
-  border: 2px solid #08752f;
+  background: #05cc3a;
+  border: 2px solid #006424;
 }
 
 .practice-choice.wrong {
-  background: #ff9999;
-  border: 2px solid #b30000;
+  background: #ff3434;
+  border: 2px solid #930000;
   }
 
 .practice-answer {
@@ -131389,6 +131644,57 @@ window.loadFirestoreQuestions = async function(subjectId, chapterId = null) {
 
 }, true);
 
+})();
+</script>
+<script>
+(function () {
+  const logoUrls = new Set();
+
+  const pattern =
+    /https:\/\/github\.com\/user-attachments\/assets\/[a-zA-Z0-9-]+/g;
+
+  // HTML ও JavaScript থেকে লোগোর লিংক সংগ্রহ
+  const matches =
+    document.documentElement.innerHTML.match(pattern) || [];
+
+  matches.forEach(url => logoUrls.add(url));
+
+  const urls = Array.from(logoUrls);
+  const loadedLogos = [];
+
+  let index = 0;
+  const concurrency = 4;
+
+  function loadNextLogo() {
+    if (index >= urls.length) return;
+
+    const img = new Image();
+    img.decoding = "async";
+    img.fetchPriority = "low";
+
+    img.onload = img.onerror = function () {
+      loadNextLogo();
+    };
+
+    loadedLogos.push(img);
+    img.src = urls[index++];
+  }
+
+  function startPreload() {
+    for (let i = 0; i < concurrency; i++) {
+      loadNextLogo();
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener(
+      "DOMContentLoaded",
+      startPreload,
+      { once: true }
+    );
+  } else {
+    startPreload();
+  }
 })();
 </script>
 </body>
