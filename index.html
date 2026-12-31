@@ -147752,6 +147752,74 @@ const firebaseConfig = {
     background: transparent !important;
     object-fit: contain !important;
   }
+  
+/* ==========================================
+   HSC E-TEST PAPER
+   APK + WEBSITE COLOR CONSISTENCY
+   SVG / ICON / IMAGE PROTECTION
+========================================== */
+
+/* ১. SVG-এর নিজস্ব রং সংরক্ষণ */
+svg,
+svg * {
+    forced-color-adjust: none !important;
+}
+
+/* ২. SVG-এর ফিল্টার পরিবর্তন বন্ধ */
+svg {
+    filter: none !important;
+    -webkit-filter: none !important;
+}
+
+/* ৩. সাধারণ ছবি ও লোগোর আসল রং সংরক্ষণ */
+img,
+picture,
+picture img {
+    forced-color-adjust: none !important;
+    filter: none !important;
+    -webkit-filter: none !important;
+    opacity: 1;
+}
+
+/* ৪. SVG ও ছবিতে Blend পরিবর্তন বন্ধ */
+img,
+svg,
+picture {
+    mix-blend-mode: normal !important;
+}
+
+/* ৫. Icon-এর আসল Fill ও Stroke অক্ষুণ্ণ */
+svg [fill]:not([fill="none"]),
+svg [stroke]:not([stroke="none"]) {
+    forced-color-adjust: none !important;
+}
+
+/* ৬. Emoji ও Icon-এর রং সংরক্ষণ */
+.icon,
+[class*="icon"],
+[class*="Icon"] {
+    forced-color-adjust: none !important;
+}
+
+/* ৭. প্রোফাইল ছবির সুরক্ষা */
+#profilePage img,
+#profilePage svg {
+    filter: none !important;
+    -webkit-filter: none !important;
+    forced-color-adjust: none !important;
+}
+
+/* ৮. লোগোর সুরক্ষা */
+.logo img,
+.subject-icon,
+.book-icon {
+    filter: none !important;
+    -webkit-filter: none !important;
+    forced-color-adjust: none !important;
+}
+
+/* ========== END ========== */
+
 
 </style>
   
