@@ -147703,6 +147703,55 @@ const firebaseConfig = {
     }
 
 }
+  
+/* ==========================================
+   PROFILE IMAGES — PRESERVE ORIGINAL COLORS
+   ANDROID APK / WEBVIEW DARK MODE FIX
+========================================== */
+
+#profilePage .avatar-choice-img,
+#profilePage .profile-avatar-main,
+#profilePage .profile-photo,
+#logoutBtn .profile-button-icon {
+
+    color-scheme: only light !important;
+    forced-color-adjust: none !important;
+
+    filter: none !important;
+    -webkit-filter: none !important;
+
+    mix-blend-mode: normal !important;
+    opacity: 1 !important;
+}
+
+/* মূল প্রোফাইল ছবির সঠিক মাপ */
+
+#profilePage .profile-avatar-main {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+    border-radius: 50% !important;
+}
+
+/* ছবির প্যারেন্টে অটো ডার্ক কালার বন্ধ */
+
+#profilePage .profile-avatar,
+#profilePage .profile-avatar-choice {
+    color-scheme: only light !important;
+    forced-color-adjust: none !important;
+}
+/* APK ও WebView — Profile Selection Image Fix */
+
+#profilePage .profile-avatar-choice img.avatar-choice-img {
+    filter: none !important;
+    -webkit-filter: none !important;
+    opacity: 1 !important;
+    mix-blend-mode: normal !important;
+    forced-color-adjust: none !important;
+    background: transparent !important;
+    object-fit: contain !important;
+  }
 
 </style>
   
