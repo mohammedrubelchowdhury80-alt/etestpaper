@@ -4,12 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#030611">
-<title>আলোর বাণী</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>HSC E-TEST PAPER | Milky Way</title>
 
 <style>
 * {
@@ -18,54 +13,59 @@
   box-sizing: border-box;
 }
 
-html, body {
-  width: 100%;
-  min-height: 100%;
-  background: #030611;
-  font-family: 'Noto Sans Bengali', sans-serif;
-}
-
 body {
   min-height: 100vh;
+  background: #02030a;
   display: flex;
-  align-items: center;
   justify-content: center;
-  padding: 10px;
+  align-items: center;
+  padding: 12px;
+  font-family: "Noto Serif Bengali", "Nirmala UI", serif;
 }
-
-/* =================================
-   REAL MILKY WAY BACKGROUND
-================================= */
 
 .galaxy-card {
   position: relative;
-  width: 100%;
-  max-width: 1100px;
+  width: min(100%, 1100px);
   aspect-ratio: 16 / 9;
   overflow: hidden;
   isolation: isolate;
-  border-radius: 14px;
+  border-radius: 15px;
+  background: #030611;
+  box-shadow: 0 0 35px rgba(0, 0, 0, .65);
+}
 
-  background-color: #030611;
+/* ধীরে ঘূর্ণায়মান মিল্কিওয়ে ব্যাকগ্রাউন্ড */
 
-  /* ESO Milky Way photographic panorama */
+.galaxy-card::before {
+  content: "";
+  position: absolute;
+  inset: -38%;
+  z-index: 0;
+
   background-image:
     linear-gradient(
-      rgba(1, 5, 17, .25),
-      rgba(1, 5, 17, .38)
+      180deg,
+      rgba(1, 4, 15, .12),
+      rgba(1, 3, 12, .25) 55%,
+      rgba(1, 3, 10, .48)
     ),
-    url("https://commons.wikimedia.org/wiki/Special:FilePath/ESO_-_Milky_Way.jpg?width=2400");
+    url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2400&q=90");
 
   background-size: cover;
   background-position: center;
 
-  border: 1px solid rgba(255,255,255,.13);
-  box-shadow: 0 12px 35px rgba(0,0,0,.5);
+  transform-origin: center;
+  animation: galaxyRotation 240s linear infinite;
 }
 
-/* =================================
-   NATURAL STAR FIELD
-================================= */
+@keyframes galaxyRotation {
+  from {
+    transform: rotate(0deg) scale(1.12);
+  }
+  to {
+    transform: rotate(360deg) scale(1.12);
+  }
+}
 
 #starCanvas {
   position: absolute;
@@ -76,195 +76,82 @@ body {
   pointer-events: none;
 }
 
-/* =================================
-   MESSAGE AREA
-================================= */
-
 .message-area {
   position: absolute;
   inset: 0;
-  z-index: 4;
+  z-index: 3;
+  overflow: hidden;
+  pointer-events: none;
+}
 
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+/* নিচের মাঝখানে পরিষ্কার সোনালি লেখা */
+
+.star-message {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: min(88%, 750px);
 
   text-align: center;
-  padding: 7%;
-  pointer-events: none;
-}
-
-.message {
-  width: 100%;
-  max-width: 900px;
-
-  color: #ffe6a0;
-  font-size: clamp(15px, 2.65vw, 30px);
-  font-weight: 700;
-  line-height: 1.9;
-
-  opacity: 0;
-  transform: scale(.48);
-  filter: blur(5px);
-
-  text-shadow:
-    0 2px 5px rgba(0,0,0,.98),
-    0 0 12px rgba(255,210,115,.25);
-
-  transition:
-    opacity 1.5s ease,
-    transform 2.3s cubic-bezier(.2,.7,.2,1),
-    filter 1.8s ease;
-}
-
-.message.visible {
-  opacity: 1;
-  transform: scale(1);
-  filter: blur(0);
-}
-
-.reference {
-  margin-top: 13px;
-
-  color: #fff1cf;
-  font-size: clamp(9px, 1.3vw, 14px);
-  font-weight: 600;
-  line-height: 1.8;
-
-  opacity: 0;
-  transform: translateY(7px);
-
-  text-shadow:
-    0 2px 5px rgba(0,0,0,.98);
-
-  transition:
-    opacity 1.3s ease,
-    transform 1.3s ease;
-}
-
-.reference.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* =================================
-   STAR PARTICLES FROM 64 LOCATIONS
-================================= */
-
-.star-particle {
-  position: absolute;
-  z-index: 3;
-
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-
-  background: #fff9e8;
-
-  box-shadow:
-    0 0 5px 2px rgba(255,245,205,.95),
-    0 0 13px 5px rgba(255,216,130,.65),
-    0 0 23px 8px rgba(255,190,80,.25);
-
-  pointer-events: none;
+  color: #FFD700;
   opacity: 0;
 
-  will-change: transform, opacity;
+  transform: translate(-50%, -50%) scale(.006);
+  transform-origin: center center;
+
+  text-shadow: none;
+  filter: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+
+  will-change: left, top, transform, opacity;
 }
 
-.star-particle::after {
-  content: "";
-  position: absolute;
+.star-message .quote {
+  font-size: clamp(10px, 1.55vw, 18px);
+  line-height: 1.75;
+  font-weight: 900;
+  letter-spacing: .1px;
 
-  width: 22px;
-  height: 1px;
-
-  left: -9px;
-  top: 1.5px;
-
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255,239,190,.8),
-    transparent
-  );
-
-  transform: rotate(-25deg);
+  color: #FFD700;
+  text-shadow: none;
+  filter: none;
 }
 
-/* Slow journey from individual stars */
+.star-message .source {
+  display: block;
+  margin-top: 7px;
 
-.star-particle.travel {
-  animation: starToText var(--duration) cubic-bezier(.2,.65,.25,1) forwards;
-  animation-delay: var(--delay);
+  font-family: "Noto Sans Bengali", "Nirmala UI", sans-serif;
+  font-size: clamp(8px, .95vw, 11px);
+  line-height: 1.6;
+
+  color: #FFE8A3;
+  font-weight: 800;
+
+  text-shadow: none;
+  filter: none;
 }
 
-@keyframes starToText {
-
-  0% {
-    opacity: 0;
-    transform: translate(0,0) scale(.55);
-  }
-
-  12% {
-    opacity: 1;
-  }
-
-  72% {
-    opacity: .95;
-  }
-
-  90% {
-    opacity: .85;
-    transform:
-      translate(
-        calc(var(--dx) * .92),
-        calc(var(--dy) * .92)
-      )
-      scale(1.8);
-  }
-
-  100% {
-    opacity: 0;
-    transform:
-      translate(var(--dx),var(--dy))
-      scale(2.5);
-  }
-}
-
-/* =================================
-   RESPONSIVE
-================================= */
-
-@media(max-width:600px) {
-
+@media (max-width: 600px) {
   body {
     padding: 5px;
   }
 
   .galaxy-card {
-    border-radius: 8px;
+    border-radius: 9px;
   }
 
-  .message-area {
-    padding: 5%;
+  .star-message {
+    width: 90%;
   }
 
-  .reference {
-    margin-top: 6px;
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-
-  .message,
-  .reference {
-    transition-duration: .3s;
+  .star-message .quote {
+    line-height: 1.55;
   }
 
-  .star-particle.travel {
-    animation-duration: 1s;
+  .star-message .source {
+    margin-top: 4px;
   }
 }
 </style>
@@ -273,385 +160,474 @@ body {
 <body>
 
 <div class="galaxy-card" id="galaxyCard">
-
   <canvas id="starCanvas"></canvas>
-
-  <div class="message-area">
-
-    <div class="message" id="message"></div>
-
-    <div class="reference" id="reference"></div>
-
-  </div>
-
+  <div class="message-area" id="messageArea"></div>
 </div>
 
 <script>
+(() => {
+  "use strict";
 
-/* =========================================
-   1. REALISTIC TWINKLING STAR FIELD
-========================================= */
+  const canvas = document.getElementById("starCanvas");
+  const ctx = canvas.getContext("2d");
+  const card = document.getElementById("galaxyCard");
+  const messageArea = document.getElementById("messageArea");
 
-const card = document.getElementById("galaxyCard");
-const canvas = document.getElementById("starCanvas");
-const ctx = canvas.getContext("2d");
+  const messages = [
+    {
+      quote: "নিশ্চয়ই কষ্টের সাথেই স্বস্তি রয়েছে।",
+      source: "সূরা আশ-শারহ | আয়াত ৫–৬"
+    },
+    {
+      quote: "আল্লাহ কোনো ব্যক্তিকে তার সাধ্যের বাইরে দায়িত্ব দেন না।",
+      source: "সূরা আল-বাকারা | আয়াত ২৮৬"
+    },
+    {
+      quote: "জেনে রাখো, আল্লাহর স্মরণেই অন্তরসমূহ প্রশান্তি লাভ করে।",
+      source: "সূরা আর-রাদ | আয়াত ২৮"
+    },
+    {
+      quote: "হে আমার বান্দারা! তোমরা আল্লাহর রহমত থেকে নিরাশ হয়ো না।",
+      source: "সূরা আয-যুমার | আয়াত ৫৩"
+    },
+    {
+      quote: "হে মুমিনগণ! তোমরা ধৈর্য ও সালাতের মাধ্যমে সাহায্য প্রার্থনা করো। নিশ্চয়ই আল্লাহ ধৈর্যশীলদের সাথে আছেন।",
+      source: "সূরা আল-বাকারা | আয়াত ১৫৩"
+    },
+    {
+      quote: "তোমরা দুর্বল হয়ো না এবং দুঃখিত হয়ো না; যদি তোমরা মুমিন হও, তবে তোমরাই বিজয়ী হবে।",
+      source: "সূরা আলে ইমরান | আয়াত ১৩৯"
+    },
+    {
+      quote: "তোমরা আমাকে স্মরণ করো, আমিও তোমাদের স্মরণ করব।",
+      source: "সূরা আল-বাকারা | আয়াত ১৫২"
+    },
+    {
+      quote: "আর যে আল্লাহর ওপর ভরসা করে, তার জন্য আল্লাহই যথেষ্ট।",
+      source: "সূরা আত-তালাক | আয়াত ৩"
+    },
+    {
+      quote: "নিশ্চয়ই সকল কাজ নিয়তের ওপর নির্ভরশীল।",
+      source: "সহিহ আল-বুখারি | হাদিস ১"
+    },
+    {
+      quote: "যে ব্যক্তি জ্ঞান অর্জনের উদ্দেশ্যে কোনো পথ অবলম্বন করে, আল্লাহ তার জন্য জান্নাতের পথ সহজ করে দেন।",
+      source: "সহিহ মুসলিম | হাদিস ২৬৯৯"
+    },
+    {
+      quote: "যে ব্যক্তি আল্লাহ ও শেষ দিনের প্রতি ঈমান রাখে, সে যেন ভালো কথা বলে অথবা নীরব থাকে।",
+      source: "সহিহ আল-বুখারি | হাদিস ৬০১৮"
+    },
+    {
+      quote: "তোমাদের মধ্যে সর্বোত্তম সেই ব্যক্তি, যে কুরআন শেখে এবং অন্যকে শেখায়।",
+      source: "সহিহ আল-বুখারি | হাদিস ৫০২৭"
+    }
+  ];
 
-let backgroundStars = [];
-let sourceStars = [];
+  const TOTAL_STARS = 1000;
 
-function random(min, max) {
-  return Math.random() * (max - min) + min;
-}
+  const GROW_DURATION = 6500;
+  const HOLD_DURATION = 3000;
+  const TEXT_FADE_DURATION = 1400;
 
-function createStarField() {
+  // বিভিন্ন রঙের নক্ষত্র
+  const STAR_COLORS = [
+    "220, 235, 255",  // নীলাভ সাদা
+    "170, 205, 255",  // নীল
+    "255, 255, 245",  // উজ্জ্বল সাদা
+    "255, 225, 165",  // সোনালি
+    "255, 190, 115",  // কমলা
+    "255, 145, 125",  // লালচে
+    "205, 175, 255",  // বেগুনি
+    "160, 230, 255"   // আকাশি
+  ];
 
-  const width = card.clientWidth;
-  const height = card.clientHeight;
+  let width = 0;
+  let height = 0;
+  let stars = [];
 
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  let selectedStar = -1;
+  let lastStarIndex = -1;
+  let messageIndex = -1;
 
-  canvas.width = width * dpr;
-  canvas.height = height * dpr;
+  let activeMessage = null;
+  let animationFrame = null;
+  let messageTimer = null;
+  let firstMessageTimer = null;
 
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-  backgroundStars = [];
-  sourceStars = [];
-
-  /* Small distant stars */
-
-  for (let i = 0; i < 180; i++) {
-
-    backgroundStars.push({
-      x: random(0, width),
-      y: random(0, height),
-      radius: random(.25, .85),
-      opacity: random(.2, .75),
-      phase: random(0, Math.PI * 2),
-      speed: random(.0004, .0018)
-    });
-
+  // লেখার শেষ অবস্থান: একদম নিচের মাঝামাঝি
+  function getMessageTargetY() {
+    return height * 0.84;
   }
 
-  /* 72 individual source stars */
+  function resizeCanvas() {
+    const rect = card.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
-  for (let i = 0; i < 72; i++) {
+    width = rect.width;
+    height = rect.height;
 
-    sourceStars.push({
-      x: random(10, width - 10),
-      y: random(10, height - 10),
+    canvas.width = Math.round(width * dpr);
+    canvas.height = Math.round(height * dpr);
 
-      radius: random(.8, 1.6),
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      opacity: random(.45, .95),
-
-      phase: random(0, Math.PI * 2),
-
-      speed: random(.0005, .0015)
-    });
-
+    createStars();
   }
 
-}
+  /*
+    ১০০০টি বিভিন্ন রঙের অতি ক্ষুদ্র তারা।
+    প্রত্যেকটি নিজ নিজ স্থানে থাকবে।
+  */
 
-/* =========================================
-   2. DRAW THE STARS
-========================================= */
+  function createStars() {
+    stars = [];
 
-function drawStarField(time) {
+    for (let i = 0; i < TOTAL_STARS; i++) {
+      const size = Math.random();
 
-  const width = card.clientWidth;
-  const height = card.clientHeight;
+      stars.push({
+        x: Math.random() * width,
+        y: Math.random() * height,
 
-  ctx.clearRect(0, 0, width, height);
+        radius: 0.18 + size * 0.48,
+        baseAlpha: 0.25 + Math.random() * 0.55,
 
-  /* Distant stars */
+        speed: 0.3 + Math.random() * 1.2,
+        phase: Math.random() * Math.PI * 2,
 
-  backgroundStars.forEach(star => {
+        color: STAR_COLORS[
+          Math.floor(Math.random() * STAR_COLORS.length)
+        ]
+      });
+    }
+  }
 
-    const alpha =
-      star.opacity +
-      Math.sin(time * star.speed + star.phase) * .18;
+  function easeInOut(t) {
+    return t < 0.5
+      ? 4 * t * t * t
+      : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  }
 
-    ctx.beginPath();
+  /*
+    নির্বাচিত তারা নিজের রঙ বজায় রেখে
+    নিচের মাঝখানে চলে আসবে।
+  */
 
-    ctx.arc(
-      star.x,
-      star.y,
-      star.radius,
-      0,
-      Math.PI * 2
-    );
+  function getStarAnimation(time) {
+    if (!activeMessage) return null;
 
-    ctx.fillStyle =
-      `rgba(255,248,230,${Math.max(.04, alpha)})`;
+    const elapsed = time - activeMessage.startTime;
+    const progress = Math.min(elapsed / GROW_DURATION, 1);
+    const eased = easeInOut(progress);
 
-    ctx.fill();
+    const x =
+      activeMessage.startX +
+      (width / 2 - activeMessage.startX) * eased;
 
-  });
+    const targetY = getMessageTargetY();
 
-  /* 72 larger source stars */
+    const y =
+      activeMessage.startY +
+      (targetY - activeMessage.startY) * eased;
 
-  sourceStars.forEach((star, index) => {
+    const radius = 0.5 + eased * 3.8;
 
-    const alpha =
-      star.opacity +
-      Math.sin(time * star.speed + star.phase) * .2;
+    let starOpacity = 1;
 
-    ctx.beginPath();
+    if (progress > 0.84) {
+      starOpacity = 1 - (progress - 0.84) / 0.16;
+    }
 
-    ctx.arc(
-      star.x,
-      star.y,
-      star.radius,
-      0,
-      Math.PI * 2
-    );
+    return {
+      x,
+      y,
+      radius,
+      progress,
+      opacity: Math.max(0, starOpacity)
+    };
+  }
 
-    ctx.fillStyle =
-      `rgba(255,248,220,${Math.max(.1, alpha)})`;
+  function drawStars(time) {
+    ctx.clearRect(0, 0, width, height);
 
-    ctx.fill();
+    const movingStar = getStarAnimation(time);
 
-    /* Tiny natural star sparkle */
+    for (let i = 0; i < stars.length; i++) {
+      const star = stars[i];
 
-    if (index % 5 === 0) {
+      const twinkle =
+        (Math.sin(time * 0.001 * star.speed + star.phase) + 1) / 2;
+
+      const alpha =
+        star.baseAlpha * (0.55 + twinkle * 0.45);
+
+      if (i === selectedStar) {
+        continue;
+      }
 
       ctx.beginPath();
+      ctx.arc(
+        star.x,
+        star.y,
+        star.radius,
+        0,
+        Math.PI * 2
+      );
 
-      ctx.moveTo(star.x - 3, star.y);
-      ctx.lineTo(star.x + 3, star.y);
-
-      ctx.moveTo(star.x, star.y - 3);
-      ctx.lineTo(star.x, star.y + 3);
-
-      ctx.strokeStyle =
-        `rgba(255,235,190,${Math.max(.05, alpha * .45)})`;
-
-      ctx.lineWidth = .45;
-      ctx.stroke();
-
+      ctx.fillStyle = `rgba(${star.color}, ${alpha})`;
+      ctx.fill();
     }
 
-  });
+    // নির্বাচিত রঙিন তারা
+    if (movingStar && movingStar.opacity > 0) {
+      const glow = movingStar.opacity;
+      const pulse = 0.85 + Math.sin(time * 0.008) * 0.15;
+      const radius = movingStar.radius;
 
-  requestAnimationFrame(drawStarField);
+      const selected = stars[selectedStar];
+      const starColor = selected ? selected.color : "255, 255, 255";
 
-}
+      const gradient = ctx.createRadialGradient(
+        movingStar.x,
+        movingStar.y,
+        0,
+        movingStar.x,
+        movingStar.y,
+        radius * 5
+      );
 
-createStarField();
-requestAnimationFrame(drawStarField);
+      gradient.addColorStop(
+        0,
+        `rgba(255, 255, 255, ${glow * pulse})`
+      );
 
-window.addEventListener("resize", createStarField);
+      gradient.addColorStop(
+        0.2,
+        `rgba(${starColor}, ${glow * 0.9})`
+      );
 
+      gradient.addColorStop(
+        0.55,
+        `rgba(${starColor}, ${glow * 0.35})`
+      );
 
-/* =========================================
-   3. ONLY QURAN AND HADITH
-========================================= */
+      gradient.addColorStop(
+        1,
+        `rgba(${starColor}, 0)`
+      );
 
-const messages = [
+      ctx.beginPath();
+      ctx.arc(
+        movingStar.x,
+        movingStar.y,
+        radius * 5,
+        0,
+        Math.PI * 2
+      );
 
-  {
-    text: "নিশ্চয়ই কষ্টের সাথে স্বস্তি রয়েছে।",
-    reference: "সূরা আশ-শারহ • আয়াত ৫–৬"
-  },
+      ctx.fillStyle = gradient;
+      ctx.fill();
 
-  {
-    text: "আল্লাহ কোনো প্রাণের ওপর তার সাধ্যের বাইরে দায়িত্ব চাপিয়ে দেন না।",
-    reference: "সূরা আল-বাকারা • আয়াত ২৮৬"
-  },
+      // তারার উজ্জ্বল কেন্দ্র
+      ctx.beginPath();
+      ctx.arc(
+        movingStar.x,
+        movingStar.y,
+        radius,
+        0,
+        Math.PI * 2
+      );
 
-  {
-    text: "তোমরা আমাকে স্মরণ করো, আমিও তোমাদের স্মরণ করব।",
-    reference: "সূরা আল-বাকারা • আয়াত ১৫২"
-  },
+      ctx.fillStyle = `rgba(255, 255, 245, ${glow})`;
+      ctx.fill();
 
-  {
-    text: "নিশ্চয়ই আল্লাহ ধৈর্যশীলদের সঙ্গে আছেন।",
-    reference: "সূরা আল-বাকারা • আয়াত ১৫৩"
-  },
+      // তারার নিজস্ব রঙের আলোর বৃত্ত
+      ctx.beginPath();
+      ctx.arc(
+        movingStar.x,
+        movingStar.y,
+        radius * 1.8,
+        0,
+        Math.PI * 2
+      );
 
-  {
-    text: "তোমরা নিরাশ হয়ো না এবং দুঃখিত হয়ো না।",
-    reference: "সূরা আলে ইমরান • আয়াত ১৩৯"
-  },
+      ctx.strokeStyle = `rgba(${starColor}, ${glow * 0.55})`;
+      ctx.lineWidth = 0.7;
+      ctx.stroke();
+    }
 
-  {
-    text: "জেনে রাখো, আল্লাহর স্মরণেই অন্তরসমূহ প্রশান্তি লাভ করে।",
-    reference: "সূরা আর-রাদ • আয়াত ২৮"
-  },
-
-  {
-    text: "হে আমার বান্দারা! তোমরা আল্লাহর রহমত থেকে নিরাশ হয়ো না।",
-    reference: "সূরা আয-যুমার • আয়াত ৫৩"
-  },
-
-  {
-    text: "নিশ্চয়ই সব কাজ নিয়তের ওপর নির্ভরশীল।",
-    reference: "সহিহ বুখারি • হাদিস ১"
-  },
-
-  {
-    text: "যে ব্যক্তি জ্ঞান অর্জনের পথে চলে, আল্লাহ তার জন্য জান্নাতের পথ সহজ করে দেন।",
-    reference: "সহিহ মুসলিম • হাদিস ২৬৯৯"
-  },
-
-  {
-    text: "তোমাদের মধ্যে সর্বোত্তম সেই ব্যক্তি, যে কোরআন শেখে এবং অন্যকে শেখায়।",
-    reference: "সহিহ বুখারি • হাদিস ৫০২৭"
-  },
-
-  {
-    text: "যে ব্যক্তি আল্লাহ ও পরকালে বিশ্বাস করে, সে যেন ভালো কথা বলে অথবা নীরব থাকে।",
-    reference: "সহিহ বুখারি • হাদিস ৬০১৮"
+    animationFrame = requestAnimationFrame(drawStars);
   }
 
-];
+  // প্রতিবার নতুন অবস্থানের তারা নির্বাচন
+  function chooseStar() {
+    let index;
 
-
-/* =========================================
-   4. CREATE PARTICLES FROM 64 STAR SOURCES
-========================================= */
-
-function launchParticles() {
-
-  const width = card.clientWidth;
-  const height = card.clientHeight;
-
-  /*
-    Use 64 different source stars.
-    The stars are spread over the entire card.
-  */
-
-  const selected = [...sourceStars]
-    .sort(() => Math.random() - .5)
-    .slice(0, 64);
-
-  selected.forEach((source, index) => {
-
-    const particle = document.createElement("div");
-
-    particle.className = "star-particle";
-
-    /* Start from the actual source-star position */
-
-    particle.style.left = source.x + "px";
-    particle.style.top = source.y + "px";
-
-    /*
-      Distribute destination points over
-      the whole text area, not one center point.
-    */
-
-    const column = index % 16;
-    const row = Math.floor(index / 16);
-
-    const targetX =
-      width * (.17 + column * .044 + random(-.012, .012));
-
-    const targetY =
-      height * (.39 + row * .075 + random(-.025, .025));
-
-    const dx = targetX - source.x;
-    const dy = targetY - source.y;
-
-    particle.style.setProperty("--dx", dx + "px");
-    particle.style.setProperty("--dy", dy + "px");
-
-    particle.style.setProperty(
-      "--delay",
-      random(0, 1.15) + "s"
+    do {
+      index = Math.floor(Math.random() * stars.length);
+    } while (
+      index === lastStarIndex &&
+      stars.length > 1
     );
 
-    particle.style.setProperty(
-      "--duration",
-      random(2.5, 3.1) + "s"
+    lastStarIndex = index;
+    return index;
+  }
+
+  function chooseMessage() {
+    let index;
+
+    do {
+      index = Math.floor(Math.random() * messages.length);
+    } while (
+      index === messageIndex &&
+      messages.length > 1
     );
 
-    card.appendChild(particle);
-
-    requestAnimationFrame(() => {
-      particle.classList.add("travel");
-    });
-
-    setTimeout(() => {
-      particle.remove();
-    }, 4600);
-
-  });
-
-}
-
-
-/* =========================================
-   5. MESSAGE EMERGES FROM STAR LIGHT
-========================================= */
-
-const messageElement =
-  document.getElementById("message");
-
-const referenceElement =
-  document.getElementById("reference");
-
-let currentIndex = 0;
-
-function showNextMessage() {
-
-  messageElement.classList.remove("visible");
-  referenceElement.classList.remove("visible");
-
-  /* 64 stars send their light */
-
-  launchParticles();
+    messageIndex = index;
+    return messages[index];
+  }
 
   /*
-    Wait for the slow-moving light particles.
-    Then the words grow from a small point.
+    নতুন বাণী তৈরি।
+    প্রতিবার ভিন্ন রঙের ও ভিন্ন অবস্থানের তারা।
   */
 
-  setTimeout(() => {
+  function showNextMessage() {
+    if (!stars.length || !messages.length) return;
 
-    const item = messages[currentIndex];
+    clearTimeout(messageTimer);
 
-    messageElement.textContent = item.text;
-    referenceElement.textContent = item.reference;
+    selectedStar = chooseStar();
 
-    messageElement.classList.add("visible");
+    const star = stars[selectedStar];
+    const message = chooseMessage();
 
-    setTimeout(() => {
-      referenceElement.classList.add("visible");
-    }, 1100);
+    const element = document.createElement("div");
+    element.className = "star-message";
 
-    currentIndex++;
+    const quote = document.createElement("div");
+    quote.className = "quote";
+    quote.textContent = message.quote;
 
-    if (currentIndex >= messages.length) {
-      currentIndex = 0;
+    const source = document.createElement("span");
+    source.className = "source";
+    source.textContent = message.source;
+
+    element.appendChild(quote);
+    element.appendChild(source);
+
+    messageArea.replaceChildren(element);
+
+    activeMessage = {
+      element: element,
+      startX: star.x,
+      startY: star.y,
+      startTime: performance.now()
+    };
+
+    animateMessage();
+  }
+
+  /*
+    তারা ও লেখা একই সঙ্গে বড় হবে।
+    শেষ অবস্থান হবে নিচের মাঝখানে।
+  */
+
+  function animateMessage() {
+    if (!activeMessage) return;
+
+    const elapsed =
+      performance.now() - activeMessage.startTime;
+
+    const progress = Math.min(
+      elapsed / GROW_DURATION,
+      1
+    );
+
+    const eased = easeInOut(progress);
+
+    const currentX =
+      activeMessage.startX +
+      (width / 2 - activeMessage.startX) * eased;
+
+    const targetY = getMessageTargetY();
+
+    const currentY =
+      activeMessage.startY +
+      (targetY - activeMessage.startY) * eased;
+
+    const scale = 0.006 + eased * 0.994;
+    const opacity = Math.min(1, progress * 5);
+
+    const element = activeMessage.element;
+
+    element.style.left = currentX + "px";
+    element.style.top = currentY + "px";
+
+    element.style.transform =
+      `translate(-50%, -50%) scale(${scale})`;
+
+    element.style.opacity = opacity;
+
+    // পরিষ্কার সোনালি লেখা, কোনো ব্লার নেই।
+
+    if (progress < 1) {
+      requestAnimationFrame(animateMessage);
+    } else {
+      messageTimer = setTimeout(
+        fadeMessage,
+        HOLD_DURATION
+      );
     }
-
-  }, 4200);
-
-}
-
-
-/* =========================================
-   6. AUTOMATIC SLOW SEQUENCE
-========================================= */
-
-function cycleMessages() {
-
-  showNextMessage();
+  }
 
   /*
-    Each message stays visible for several seconds.
-    Then the next star-to-text sequence begins.
+    প্রথমে তারা মিলিয়ে যাবে।
+    তারপর লেখাটি মিলিয়ে যাবে।
   */
 
-  setTimeout(cycleMessages, 10500);
+  function fadeMessage() {
+    if (!activeMessage) return;
 
-}
+    const element = activeMessage.element;
 
-cycleMessages();
+    element.style.transition =
+      `opacity ${TEXT_FADE_DURATION}ms ease`;
 
+    element.style.opacity = "0";
+
+    messageTimer = setTimeout(() => {
+      messageArea.replaceChildren();
+
+      activeMessage = null;
+      selectedStar = -1;
+
+      messageTimer = setTimeout(
+        showNextMessage,
+        1000
+      );
+
+    }, TEXT_FADE_DURATION);
+  }
+
+  window.addEventListener("resize", resizeCanvas);
+
+  resizeCanvas();
+
+  if (animationFrame) {
+    cancelAnimationFrame(animationFrame);
+  }
+
+  animationFrame = requestAnimationFrame(drawStars);
+
+  firstMessageTimer = setTimeout(
+    showNextMessage,
+    1800
+  );
+
+})();
 </script>
 
 </body>
