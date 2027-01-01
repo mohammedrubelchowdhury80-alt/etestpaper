@@ -1,87 +1,423 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="bn">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Deep Ocean Environment</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#02040c">
+<title>আলোর পথে</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
-  html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#001b35}
-  #ocean{position:fixed;inset:0;overflow:hidden;background:
-    radial-gradient(ellipse at 52% 15%,rgba(53,174,224,.34),transparent 48%),
-    linear-gradient(180deg,#0878a8 0%,#075078 32%,#032d4e 65%,#001426 100%)}
-  #ocean:before{content:"";position:absolute;inset:0;opacity:.32;pointer-events:none;
-    background:repeating-linear-gradient(105deg,transparent 0 35px,rgba(125,225,255,.08) 37px,transparent 45px);
-    animation:waterDrift 18s linear infinite}
-  #light{position:absolute;inset:-20%;pointer-events:none;opacity:.55;
-    background:repeating-conic-gradient(from 180deg at 50% 0%,transparent 0deg 5deg,rgba(153,231,255,.10) 6deg 7deg,transparent 9deg 15deg);
-    filter:blur(18px);animation:lightShift 13s ease-in-out infinite alternate}
-  #caustics{position:absolute;inset:0;width:100%;height:100%;opacity:.20;mix-blend-mode:screen}
-  #floor{position:absolute;left:-5%;right:-5%;bottom:-2%;height:34%;
-    background:radial-gradient(ellipse at 50% 0%,#1c6680 0%,#0a3b53 42%,#061f32 75%);
-    clip-path:polygon(0 34%,12% 20%,22% 28%,35% 10%,48% 24%,60% 12%,73% 29%,86% 14%,100% 27%,100% 100%,0 100%)}
-  .rock{position:absolute;bottom:7%;border-radius:48% 52% 20% 20%;
-    background:linear-gradient(145deg,#24556a,#09283b 70%);filter:drop-shadow(0 8px 8px #00101c)}
-  .rock.r1{left:4%;width:18%;height:17%;transform:rotate(-8deg)}
-  .rock.r2{right:7%;width:23%;height:20%;transform:rotate(9deg)}
-  .rock.r3{left:42%;width:12%;height:10%;bottom:5%}
-  .plant{position:absolute;bottom:23%;width:9px;height:100px;border-radius:100%;
-    background:linear-gradient(90deg,#075c61,#39a58d,#064451);transform-origin:bottom;
-    animation:sway 5s ease-in-out infinite alternate}
-  .plant.p1{left:24%;height:125px}.plant.p2{left:27%;height:86px;animation-delay:-2s}
-  .plant.p3{right:25%;height:110px;animation-delay:-1s}.plant.p4{right:28%;height:75px;animation-delay:-3s}
-  .bubble{position:absolute;bottom:-30px;border:1px solid rgba(205,245,255,.55);border-radius:50%;
-    background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.55),rgba(112,219,255,.06) 55%,transparent 70%);
-    animation:rise linear infinite;pointer-events:none}
-  #grain{position:absolute;inset:0;pointer-events:none;opacity:.32;
-    background-image:radial-gradient(rgba(210,245,255,.5) .7px,transparent .9px);
-    background-size:37px 41px;animation:grainMove 24s linear infinite}
-  #hint{position:absolute;left:12px;bottom:10px;color:rgba(220,245,255,.55);
-    font:12px system-ui,sans-serif;letter-spacing:.04em}
-  @keyframes waterDrift{to{transform:translateX(80px)}}
-  @keyframes lightShift{from{transform:translateX(-2%) rotate(-2deg)}to{transform:translateX(2%) rotate(2deg)}}
-  @keyframes sway{from{transform:rotate(-8deg)}to{transform:rotate(9deg)}}
-  @keyframes rise{0%{transform:translate3d(0,0,0) scale(.7);opacity:0}10%{opacity:.65}90%{opacity:.45}100%{transform:translate3d(25px,-110vh,0) scale(1.2);opacity:0}}
-  @keyframes grainMove{to{background-position:100px -150px}}
-  @media(prefers-reduced-motion:reduce){*,*:before{animation:none!important}}
+*{margin:0;padding:0;box-sizing:border-box}
+
+html,body{
+  width:100%;
+  height:100%;
+  overflow:hidden;
+  background:#02040c;
+  font-family:"Noto Sans Bengali",sans-serif;
+}
+
+.sky{
+  position:fixed;
+  inset:0;
+  overflow:hidden;
+  background-image:
+    linear-gradient(rgba(1,3,12,.30),rgba(1,3,12,.48)),
+    url("https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=2400&q=90");
+  background-size:cover;
+  background-position:center center;
+  background-repeat:no-repeat;
+  transform:scale(1.02);
+}
+
+/* হালকা সিনেমাটিক অন্ধকার */
+.sky::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(ellipse at center,
+      transparent 15%,rgba(0,0,0,.20) 100%),
+    linear-gradient(180deg,
+      rgba(0,0,0,.18),transparent 30%,rgba(0,0,0,.32));
+  pointer-events:none;
+}
+
+/* ছবির ওপর অতিরিক্ত ছোট ঝিকিমিকি তারা */
+#stars{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:1;
+}
+
+/* উপরের শিরোনাম */
+.heading{
+  position:absolute;
+  z-index:3;
+  top:7%;
+  width:100%;
+  text-align:center;
+  padding:0 12px;
+}
+
+.heading h1{
+  color:#fff3d0;
+  font-size:clamp(19px,3.5vw,27px);
+  font-weight:700;
+  text-shadow:0 0 15px rgba(255,220,140,.5);
+}
+
+.heading p{
+  color:rgba(255,255,255,.78);
+  font-size:clamp(11px,2vw,14px);
+  margin-top:7px;
+  letter-spacing:2px;
+}
+
+/* তারা */
+.source-star{
+  position:fixed;
+  z-index:5;
+  width:4px;
+  height:4px;
+  border-radius:50%;
+  background:#fff;
+  box-shadow:
+    0 0 7px 3px #fff,
+    0 0 18px 8px rgba(255,225,150,.9),
+    0 0 35px 12px rgba(255,190,80,.4);
+  pointer-events:none;
+}
+
+/* বার্তার অবস্থান */
+.message-area{
+  position:fixed;
+  z-index:6;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  width:min(88%,850px);
+  text-align:center;
+  padding:22px 12px;
+  pointer-events:none;
+}
+
+/* সোনালি লেখা */
+.message-text{
+  display:block;
+  color:#ffe39a;
+  font-size:clamp(23px,4.2vw,42px);
+  font-weight:800;
+  line-height:1.85;
+  letter-spacing:.1px;
+  opacity:0;
+  transform:scale(.12);
+  filter:blur(5px);
+  text-shadow:
+    0 1px 2px #3b2600,
+    0 0 5px rgba(255,240,190,.95),
+    0 0 13px rgba(255,201,83,.95),
+    0 0 27px rgba(255,172,38,.75),
+    0 0 48px rgba(255,157,20,.35);
+}
+
+.message-text.show{
+  animation:textIn 1.8s cubic-bezier(.18,.75,.25,1) forwards;
+}
+
+.message-text.hide{
+  animation:textOut 1.2s ease forwards;
+}
+
+@keyframes textIn{
+  0%{
+    opacity:0;
+    transform:scale(.12);
+    filter:blur(8px);
+  }
+  65%{
+    opacity:1;
+    transform:scale(1.08);
+    filter:blur(0);
+  }
+  100%{
+    opacity:1;
+    transform:scale(1);
+    filter:blur(0);
+  }
+}
+
+@keyframes textOut{
+  to{
+    opacity:0;
+    transform:scale(.85);
+    filter:blur(7px);
+  }
+}
+
+/* সূত্র */
+.message-source{
+  display:block;
+  margin-top:16px;
+  color:#fff0c6;
+  font-size:clamp(12px,2.1vw,17px);
+  font-weight:600;
+  line-height:1.7;
+  opacity:0;
+  text-shadow:0 0 10px rgba(255,200,90,.8);
+}
+
+.message-source.show{
+  animation:sourceIn 1s ease .6s forwards;
+}
+
+@keyframes sourceIn{
+  to{opacity:1}
+}
+
+/* নিচের লেখা */
+.footer{
+  position:absolute;
+  z-index:3;
+  bottom:5%;
+  width:100%;
+  text-align:center;
+  color:rgba(255,255,255,.68);
+  font-size:clamp(9px,1.5vw,12px);
+  letter-spacing:1.5px;
+  padding:0 10px;
+}
+
+/* মোবাইল */
+@media(max-width:600px){
+  .heading{top:8%}
+  .message-area{width:92%;padding:15px 8px}
+  .message-text{font-size:clamp(21px,5.4vw,30px);line-height:1.9}
+  .message-source{font-size:12px}
+  .footer{bottom:4%}
+}
+
+/* অ্যানিমেশন বন্ধ থাকলে */
+@media(prefers-reduced-motion:reduce){
+  .heading{animation:none}
+}
 </style>
 </head>
+
 <body>
-<div id="ocean" aria-label="Animated underwater environment">
-  <div id="light"></div><canvas id="caustics"></canvas><div id="floor"></div>
-  <div class="rock r1"></div><div class="rock r2"></div><div class="rock r3"></div>
-  <div class="plant p1"></div><div class="plant p2"></div><div class="plant p3"></div><div class="plant p4"></div>
-  <div id="grain"></div><div id="hint">DEEP OCEAN • FIXED CAMERA ENVIRONMENT</div>
+
+<div class="sky">
+  <canvas id="stars"></canvas>
 </div>
+
+<header class="heading">
+  <h1>আলোর পথে</h1>
+  <p>জ্ঞান • বিশ্বাস • অনুপ্রেরণা</p>
+</header>
+
+<main class="message-area">
+  <div class="message-text" id="messageText"></div>
+  <div class="message-source" id="messageSource"></div>
+</main>
+
+<footer class="footer">
+  HSC E-TEST PAPER · LEARN • GROW • ACHIEVE
+</footer>
+
 <script>
-(() => {
- const root=document.getElementById('ocean');
- for(let i=0;i<30;i++){
-   const b=document.createElement('i'); b.className='bubble';
-   const s=3+Math.random()*10;
-   b.style.width=s+'px'; b.style.height=s+'px';
-   b.style.left=(Math.random()*100)+'%';
-   b.style.animationDuration=(9+Math.random()*19)+'s';
-   b.style.animationDelay=(-Math.random()*25)+'s';
-   root.appendChild(b);
- }
- const c=document.getElementById('caustics'),ctx=c.getContext('2d');
- let w=0,h=0,t=0;
- function resize(){w=c.width=innerWidth*devicePixelRatio;h=c.height=innerHeight*devicePixelRatio}
- addEventListener('resize',resize);resize();
- function draw(){
-   t+=.008;ctx.clearRect(0,0,w,h);
-   for(let i=0;i<42;i++){
-     const x=(Math.sin(t+i*1.7)*.5+.5)*w;
-     const y=(Math.cos(t*.7+i*2.1)*.5+.5)*h*.72;
-     const r=(18+Math.sin(t+i)*14)*devicePixelRatio;
-     const g=ctx.createRadialGradient(x,y,0,x,y,r);
-     g.addColorStop(0,'rgba(155,235,255,.13)');g.addColorStop(1,'rgba(155,235,255,0)');
-     ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();
-   }
-   requestAnimationFrame(draw);
- }
- draw();
-})();
+/* অতিরিক্ত তারার ঝিকিমিকি */
+
+const canvas=document.getElementById("stars");
+const ctx=canvas.getContext("2d");
+
+let stars=[];
+let W=0,H=0;
+
+function resize(){
+  const dpr=Math.min(devicePixelRatio||1,2);
+  W=innerWidth;
+  H=innerHeight;
+
+  canvas.width=W*dpr;
+  canvas.height=H*dpr;
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+
+  stars=[];
+
+  const count=Math.min(350,Math.max(130,Math.floor(W*H/2600)));
+
+  for(let i=0;i<count;i++){
+    stars.push({
+      x:Math.random()*W,
+      y:Math.random()*H,
+      r:Math.random()*1.1+.25,
+      a:Math.random()*.65+.2,
+      speed:Math.random()*.0015+.0004,
+      phase:Math.random()*6.28
+    });
+  }
+}
+
+function draw(time){
+  ctx.clearRect(0,0,W,H);
+
+  for(const s of stars){
+    const alpha=s.a+Math.sin(time*s.speed+s.phase)*.22;
+
+    ctx.beginPath();
+    ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+    ctx.fillStyle=`rgba(255,255,255,${Math.max(.1,alpha)})`;
+    ctx.fill();
+
+    if(s.r>1){
+      ctx.beginPath();
+      ctx.arc(s.x,s.y,s.r*3,0,Math.PI*2);
+      ctx.fillStyle=`rgba(220,225,255,${Math.max(.03,alpha*.12)})`;
+      ctx.fill();
+    }
+  }
+
+  requestAnimationFrame(draw);
+}
+
+window.addEventListener("resize",resize);
+resize();
+requestAnimationFrame(draw);
+
+
+/* বার্তার তালিকা */
+
+const messages=[
+  {
+    text:"নিশ্চয়ই কষ্টের সাথে স্বস্তি রয়েছে।",
+    source:"আল-কুরআন · সূরা আশ-শারহ · ৯৪:৫–৬"
+  },
+  {
+    text:"আল্লাহ কোনো ব্যক্তির উপর তার সাধ্যের বাইরে দায়িত্ব চাপিয়ে দেন না।",
+    source:"আল-কুরআন · সূরা আল-বাকারা · ২:২৮৬"
+  },
+  {
+    text:"যারা আমার পথে চেষ্টা করে, আমি অবশ্যই তাদের আমার পথ দেখাব।",
+    source:"আল-কুরআন · সূরা আল-আনকাবুত · ২৯:৬৯"
+  },
+  {
+    text:"যে ব্যক্তি জ্ঞান অর্জনের পথে চলে, আল্লাহ তার জন্য জান্নাতের পথ সহজ করে দেন।",
+    source:"সহিহ মুসলিম · হাদিস ২৬৯৯"
+  },
+  {
+    text:"নিশ্চয়ই কাজের ফলাফল নিয়তের উপর নির্ভরশীল।",
+    source:"সহিহ বুখারি · হাদিস ১"
+  },
+  {
+    text:"আজকের অধ্যবসায়ই আগামী দিনের সাফল্যের ভিত্তি।",
+    source:"শিক্ষামূলক অনুপ্রেরণা"
+  },
+  {
+    text:"সময়কে কাজে লাগাও, কারণ হারানো সময় আর ফিরে আসে না।",
+    source:"শিক্ষামূলক অনুপ্রেরণা"
+  },
+  {
+    text:"ব্যর্থতা শেষ নয়; এটি নতুন করে শেখার সুযোগ।",
+    source:"শিক্ষামূলক অনুপ্রেরণা"
+  },
+  {
+    text:"জ্ঞান অর্জন করো, নিজের জীবনকে আলোকিত করো।",
+    source:"শিক্ষামূলক অনুপ্রেরণা"
+  }
+];
+
+const textEl=document.getElementById("messageText");
+const sourceEl=document.getElementById("messageSource");
+
+const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+
+function randomPosition(){
+  return{
+    x:30+Math.random()*(W-60),
+    y:30+Math.random()*(H-60)
+  };
+}
+
+async function showMessage(index){
+  const item=messages[index];
+
+  textEl.className="message-text";
+  sourceEl.className="message-source";
+  textEl.textContent="";
+  sourceEl.textContent="";
+
+  await wait(500);
+
+  const p=randomPosition();
+  const star=document.createElement("div");
+
+  star.className="source-star";
+  star.style.left=p.x+"px";
+  star.style.top=p.y+"px";
+
+  document.body.appendChild(star);
+
+  const animation=star.animate([
+    {
+      left:p.x+"px",
+      top:p.y+"px",
+      transform:"translate(-50%,-50%) scale(1)",
+      opacity:1
+    },
+    {
+      left:W/2+"px",
+      top:H/2+"px",
+      transform:"translate(-50%,-50%) scale(9)",
+      opacity:1
+    },
+    {
+      left:W/2+"px",
+      top:H/2+"px",
+      transform:"translate(-50%,-50%) scale(15)",
+      opacity:0
+    }
+  ],{
+    duration:2300,
+    easing:"cubic-bezier(.2,.65,.25,1)",
+    fill:"forwards"
+  });
+
+  await animation.finished.catch(()=>{});
+  star.remove();
+
+  textEl.textContent=item.text;
+  sourceEl.textContent=item.source;
+
+  textEl.className="message-text show";
+  sourceEl.className="message-source show";
+
+  await wait(6500);
+
+  textEl.className="message-text hide";
+  sourceEl.className="message-source";
+
+  await wait(1250);
+}
+
+async function start(){
+  let index=0;
+
+  while(true){
+    await showMessage(index);
+    index=(index+1)%messages.length;
+    await wait(700);
+  }
+}
+
+start();
 </script>
+
 </body>
 </html>
